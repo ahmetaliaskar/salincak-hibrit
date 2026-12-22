@@ -54,3 +54,5 @@ if (root/'index.html').exists():
  payload=dict(**lib,reportCases=json.loads(read("data/reportCases.json")),examples=[dict(name=c['name'],record=c['record']) for c in cases],papers=json.loads(read('data/yayinlar.json')))
  out=read('index.html').replace('/*STYLE*/',read('style.css')).replace('/*PAYLOAD*/',encode(payload)).replace('/*APP*/','\n'.join(read(f+'.js') for f in ['engine','language','guard','clinical','synthesis','ai','compose','word','app']))
  (root/'Salincak-Hibrit.html').write_text(out,encoding='utf-8')
+ (root/'docs').mkdir(exist_ok=True)
+ (root/'docs/index.html').write_text(out,encoding='utf-8')

@@ -3,6 +3,8 @@
 Codex'in çevrimdışı pilotu 0.4 üzerine Gemini desteği eklenmiş sürüm. Yalnızca kurgusal eğitim vakaları içindir. Uzman değerlendirmesinden geçmedi. Canlı Salıncak sitesinden bağımsızdır.
 
 ## Kullanım
+Site: https://ahmetaliaskar.github.io/salincak-hibrit/
+
 1. `Salincak-Hibrit.html` dosyasını tarayıcıda açın. Sağ üstteki **Gemini** düğmesinden anahtarı girin.
 2. Notları yazın. **Rapor hazırla > Gemini ile taslak** deyin.
 3. Her yorumu altındaki dayanak cümleleriyle karşılaştırın, düzeltin, uygun olanları işaretleyip rapora ekleyin.
@@ -20,4 +22,4 @@ Bu denetimler yorumun klinik olarak doğru olduğunu göstermez. Güvenlik liste
 Yaş, öncelik, ortam, araçlar, güçlü yönler, önceki durum, öykü ve gözlem Google'a gider. Vaka kodu ve tarih gitmez. Anahtar yalnızca tarayıcıda, şifrelenmeden saklanır.
 
 ## Geliştirme
-`python3 build.py` HTML dosyasını üretir. `./test.sh` birim ve tarayıcı testlerini aynı anda çalıştırır. Testler sahte Gemini yanıtı kullanır.
+`python3 build.py` HTML dosyasını ve yayınlanan `docs/index.html` kopyasını üretir. `./test.sh` birim ve tarayıcı testlerini aynı anda çalıştırır. Testler sahte Gemini yanıtı kullanır.
