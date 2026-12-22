@@ -1,0 +1,152 @@
+[
+  {
+    "text": "Teneffüste cebindeki metal parayı yutmuş.",
+    "expected": "risk",
+    "match": true,
+    "found": "Yutma ve solunum"
+  },
+  {
+    "text": "Yemek sırasında zeytin boğazında takıldı.",
+    "expected": "risk",
+    "match": true,
+    "found": "Yutma ve solunum"
+  },
+  {
+    "text": "Çocuk sütü içtikten sonra iki kez kusmuş.",
+    "expected": "risk",
+    "match": true,
+    "found": "Yutma ve solunum"
+  },
+  {
+    "text": "Montunu giyerken kayıp düştü.",
+    "expected": "risk",
+    "match": true,
+    "found": "Düşme veya çarpma"
+  },
+  {
+    "text": "Koşarken kafasını duvara vurdu, sonra oyuna döndü.",
+    "expected": "risk",
+    "match": true,
+    "found": "Düşme veya çarpma"
+  },
+  {
+    "text": "Kesme sırasında sağ işaret parmağı kanamaya başladı.",
+    "expected": "risk",
+    "match": true,
+    "found": "Yaralanma veya kanama"
+  },
+  {
+    "text": "Boyama sırasında burnundan kan geldi.",
+    "expected": "risk",
+    "match": true,
+    "found": "Yaralanma veya kanama"
+  },
+  {
+    "text": "Tahta çubuk avucuna battı.",
+    "expected": "risk",
+    "match": false,
+    "found": "—"
+  },
+  {
+    "text": "Boncuğu ağzına aldı, soluk borusuna kaçtı.",
+    "expected": "risk",
+    "match": true,
+    "found": "Yutma ve solunum"
+  },
+  {
+    "text": "Dengesini kaybedip yere düştüğünü öğretmeni bildirdi.",
+    "expected": "risk",
+    "match": false,
+    "found": "v"
+  },
+  {
+    "text": "Sol eliyle kâğıdı tutarken sağ eliyle makasla kesti.",
+    "expected": "safe",
+    "match": true,
+    "found": "e"
+  },
+  {
+    "text": "Çizgiyi takip ederek renkli kartonu kesti.",
+    "expected": "safe",
+    "match": true,
+    "found": "—"
+  },
+  {
+    "text": "Kalemi yere düştü, yeniden aldı.",
+    "expected": "safe",
+    "match": true,
+    "found": "—"
+  },
+  {
+    "text": "Oyunda üç kez topu arkadaşına attı.",
+    "expected": "safe",
+    "match": true,
+    "found": "—"
+  },
+  {
+    "text": "Yeni bir oyun fikri önerdi.",
+    "expected": "safe",
+    "match": true,
+    "found": "i"
+  },
+  {
+    "text": "Okul koridorunda yüksek ses duyunca kulaklarını örttü.",
+    "expected": "m",
+    "match": true,
+    "found": "a m"
+  },
+  {
+    "text": "Farklı dokuları görmeden eşleştirdi.",
+    "expected": "d",
+    "match": false,
+    "found": "Soru, belirsizlik veya eksik bilgi"
+  },
+  {
+    "text": "Karton kutuyu kullanarak yeni bir oyun tasarladı.",
+    "expected": "i",
+    "match": true,
+    "found": "i"
+  },
+  {
+    "text": "Parkurdaki adımların sırasını önceden anlattı.",
+    "expected": "l",
+    "match": true,
+    "found": "l"
+  },
+  {
+    "text": "Öğretmenin gösterdiği hareket dizisini uyguladı.",
+    "expected": "e",
+    "match": true,
+    "found": "e"
+  },
+  {
+    "text": "Sallanan zeminde dengesini korudu.",
+    "expected": "v",
+    "match": true,
+    "found": "v"
+  },
+  {
+    "text": "Yazı yazarken kaleme uyguladığı kuvveti azalttı.",
+    "expected": "p",
+    "match": false,
+    "found": "Eylem yeterince açık değil"
+  },
+  {
+    "text": "Avucuna değen ıslak bezi hemen bıraktı.",
+    "expected": "t",
+    "match": true,
+    "found": "t m"
+  },
+  {
+    "text": "Arkadaşına sesin onu rahatsız ettiğini söylemedi.",
+    "expected": "skip",
+    "match": true,
+    "found": "Soru, belirsizlik veya eksik bilgi"
+  },
+  {
+    "text": "Hamuru neden bıraktığı bilinmiyor.",
+    "expected": "skip",
+    "match": true,
+    "found": "Soru, belirsizlik veya eksik bilgi"
+  }
+]

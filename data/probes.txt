@@ -1,0 +1,24 @@
+K01|Kabanının fermuarını denemedi.
+K01|Sürgüyü tek başına yukarı alamadı.
+K02|Gömleğin en üst düğmesini çözdü.
+K03|Botlarını kendi başına çıkardı.
+K04|Diş fırçasını eline aldı.
+K05|Tuvalet için sözel hatırlatma aldı.
+K07|Elma dilimini kokladı, ısırmadı.
+K08|Yutma hakkında bilgi verilmedi.
+K09|Adını deftere geçirdi.
+K10|Kalemi sıranın üzerine bıraktı.
+K11|Makasla çizgiyi takip etti.
+K12|Ödevi başlatmak için hatırlatma aldı.
+K13|Yapbozun son parçasını taktı.
+K14|Akranı oyuna katılınca sırasını bekledi.
+K16|Hamak hafifçe salındığında inmek istedi.
+K17|Tek ayakta gözleri açık bekledi.
+K19|Merdiveni çıkarken korkuluğu tuttu.
+K20|Gösterilen üç hareketi aynı sırayla yaptı.
+K23|Zil çalınca kulaklarını kapattı.
+K26|Gece üç kez uyandı.
+-|Günlük dosyası masanın üzerinde durdu.
+-|Denge adlı kitabı raftan aldı.
+-|Zil isimli kedisini anlattı.
+-|Test kitapçığını çantasına koydu.

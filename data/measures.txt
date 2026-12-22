@@ -1,0 +1,10 @@
+Boncuk dizme|adet|6|9|El desteği|Desteksiz|İki el|Ahşap masa|İki dakika|Önceki ölçümde ip tutuldu.|10
+Tahtadan kopyalama|sözcük|3|2|Desteksiz|Desteksiz|Sağ|Sıra|Bir dakika|Aynı yazı modeli kullanıldı.|5
+Tek ayakta duruş|saniye|4|7|Desteksiz|Desteksiz|Sağ|Sert zemin|İlk deneme|Taraflar farklı.|6
+Sofrada kalma|dakika|6,5|8|Desteksiz|Desteksiz|Uygulanmaz|Mutfak masası|Molaya kadar|İlk molaya kadar geçen süre ölçüldü.|10
+Düğme açma|adet|2|3|Sözel ipucu|Sözel ipucu|İki el|Okul önlüğü|Bir dakika|Bir sözel ipucu kullanıldı.|4
+Sıra alma|kez|2|2|Desteksiz|Desteksiz|Uygulanmaz|Oyun masası|Dört tur|Zar oyunu kullanıldı.|
+Kısa kesik|adet|1|2|El desteği|Desteksiz|İki el|İnce kâğıt|Bir deneme|Önceki ölçümde kağıt sabitlendi.|
+Merdiven inişi|basamak|5|4|Korkuluk|Korkuluk|Uygulanmaz|Taş basamak|Tek geçiş|Önceki yüzey bilinmiyor.|
+Pedal çevirme|tur|4|6|Desteksiz|Desteksiz|İki ayak|Düz zemin|İlk deneme|Aynı bisiklet kullanıldı.|6
+Sembol seçme|kez|2|3|Desteksiz|Desteksiz|Uygulanmaz|Sınıf panosu|Üç fırsat|Aynı iki simge sunuldu.|3

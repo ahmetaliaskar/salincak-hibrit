@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Okul bahçesinde zil çalınca iki kulağını da elleriyle örttü.",
+    "expected": "İşitsel yanıt",
+    "actual": "-",
+    "match": false
+  },
+  {
+    "text": "Salıncaktan ilk dönüşte inmek istedi.",
+    "expected": "Hareket ve postür",
+    "actual": "Hareket ve postür",
+    "match": true
+  },
+  {
+    "text": "Parmak boyası eline değince elini hemen sildi.",
+    "expected": "Dokunsal yanıt",
+    "actual": "Dokunsal yanıt",
+    "match": true
+  },
+  {
+    "text": "Hırkasının düğmelerini tek başına ilikleyemedi.",
+    "expected": "İki taraflı koordinasyon",
+    "actual": "İki taraflı koordinasyon",
+    "match": true
+  },
+  {
+    "text": "Sol ayağının üstünde beş saniye durdu.",
+    "expected": "Denge ve postüral kontrol",
+    "actual": "-",
+    "match": false
+  },
+  {
+    "text": "Arka arkaya gösterdiğim iki hareketi taklit etti.",
+    "expected": "Praksi ve hareket sırası",
+    "actual": "Praksi ve hareket sırası",
+    "match": true
+  },
+  {
+    "text": "Yazı yazarken kalemi öyle bastırdı ki kâğıt yırtıldı.",
+    "expected": "Kuvvet ayarı",
+    "actual": "Kuvvet ayarı",
+    "match": true
+  },
+  {
+    "text": "Öğretmen çocuğun sesten rahatsız olduğunu söylemedi.",
+    "expected": "-",
+    "actual": "-",
+    "match": true
+  },
+  {
+    "text": "Seansa gelmediği için tek ayak dengesi değerlendirilemedi.",
+    "expected": "-",
+    "actual": "-",
+    "match": true
+  },
+  {
+    "text": "Hızlı sallanmak istiyor mu bilmiyorum.",
+    "expected": "-",
+    "actual": "-",
+    "match": true
+  },
+  {
+    "text": "Annesi evde su içerken öksürdüğünü aktardı.",
+    "expected": "-",
+    "actual": "-",
+    "match": true
+  },
+  {
+    "text": "Zil kelimesini duyunca defterine yazdı.",
+    "expected": "-",
+    "actual": "-",
+    "match": true
+  }
+]

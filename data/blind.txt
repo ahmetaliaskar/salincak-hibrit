@@ -1,0 +1,30 @@
+Düğme|Hırkanın iki düğmesi kapalıydı. Birini açtı.
+Çorap|Çorabın topuğa denk gelen bölümünü annesi düzeltti.
+Fermuar|Çekme ucunu tek başına tutabildiği belirtilmiş.
+Sabun kullanımı|Pompalı sabunluğu yardım almadan kullandı.
+Diş fırçalama|Dişlerini temizlerken babasının yanında durmasını istedi.
+Yiyecekle etkileşim|İlk lokmayı geri bıraktı. İkinci kez sunulmadı.
+Bardaktan içme|Su bardağını ağzına götürmeden tezgâha geri koydu.
+Kaşık|Öğretmeni çorbayı kaşığa kendisinin aldığını söyledi.
+Ödev teslimi|Matematik çalışmasını teslim edip sınıftan çıktı.
+Yazı ve kopyalama|Örneğe bakarak harflerin üçünü yazdı.
+Silgi|Silgisini sınıf arkadaşına verdi.
+İki elin görevi|Sol eli sayfanın kenarındayken sağ eliyle kesmeye başladı.
+Hamur şekillendirme|Oyun hamurunu ikiye ayırdı.
+Mandal|Mandalları ipten sırayla çıkardı.
+Kural takibi|Yeni bir kural eklenince arkadaşından açıklamasını istedi.
+Sembolik oyun|Oyuncak hayvanları uyutuyormuş gibi yaptı.
+Oyun parkı|Tahterevalliden hemen indi. İkinci deneme teklif edilmedi.
+Ayak teması|Tabanları zeminden ayrılmadı.
+Yer değiştirme|İki minderin arasında yürüdü ve durdu.
+Tek ayak ve denge|Tek ayakta durma sırasında bir elini duvara dayadı.
+Ses|Saç kurutma makinesi çalışınca odadan çıktı.
+Doku ve dokunma|Islak kumaşı parmaklarının ucuyla tuttu.
+Görsel çevre|Beyaz ışıkta gözlerini kısarak başını çevirdi.
+Uyku|Uykuya geçiş saati evde kaydedilmedi.
+Mola ve dönüş|Kısa moladan sonra resme devam etti.
+-|İkinci sayım henüz yapılmadı.
+-|Çocuğun adı kayıtta kullanılmadı.
+-|Bugün matematik dersi okul yönetimi tarafından ertelendi.
+-|Zil adlı köpeğin fotoğrafı dosyada duruyor.
+-|Dosyanın kapağı yeşil renkteydi.

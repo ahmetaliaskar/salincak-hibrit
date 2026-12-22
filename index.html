@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Salıncak · Çevrimdışı pilot</title>
+<style>/*STYLE*/</style>
+</head>
+<body><div id="previewHelp" class="warning">Etkileşimli pilot yüklenmediyse bu dosyayı önizleme yerine bir tarayıcıda açın. iPad için paket içindeki Safari kılavuzuna bakın.</div>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<symbol id="swing" viewBox="0 0 42 42"><path d="M9 4v19m24-19v19" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="21" cy="14" r="4.7" fill="currentColor"/><path d="M13.8 27q1-7 7.2-7t7.2 7M9 25q12 7 24 0l2 4q-14 10-28 0Z" fill="currentColor"/></symbol>
+</defs></svg>
+<header class="top"><div class="wrap topline"><button id="home" class="brand" title="Vaka raporuna dön"><span><svg viewBox="0 0 42 42"><use href="#swing"/></svg></span>Salıncak <small>PİLOT</small></button>
+<nav id="nav" aria-label="Modüller">
+<button data-page="case" data-icon="page" class="active">Vaka raporu</button>
+<button data-page="cards" data-icon="grid">Kitaplık</button>
+<button data-page="papers" data-icon="book">Literatür</button>
+<button data-page="archive" data-icon="folder">Arşiv</button>
+</nav><span class="offline" title="Raporlama için ağ veya API anahtarı gerekmez"><i></i>Çevrimdışı</span></div></header>
+<main class="wrap">
+<section id="case">
+<div class="pagehead"><div><h1>Vaka raporu</h1><p id="current"></p></div><div class="actions"><button id="samples" data-icon="layers">Örnek vakalar <small>30</small></button><button class="primary" id="new" data-icon="plus">Yeni vaka</button></div></div>
+<div class="reportBar"><div><b>Gözlemden rapora</b><small id="draftStatus" role="status"></small></div><div class="actions"><button id="labTest">Cümle testi</button><button id="reports" data-icon="layers">4 rapor örneği</button><button id="writeReport" class="primary" data-icon="page">Rapor hazırla</button></div></div>
+<p id="safety" role="alert" hidden></p><p id="changedSummary" class="warning" hidden>Kayıt değişti. Önceki bütüncül yorum ve hedef çıktıdan çıkarıldı. Raporu yeniden hazırlayın.</p>
+<div class="workspace">
+<div class="input-side">
+<div class="panel mainform">
+<div class="seg" id="steps">
+<button class="active" data-step="notes" data-icon="edit">Notlar</button><button data-step="metric" data-icon="ruler">Ölçümler</button><button data-step="interpret" data-icon="bulb">Yorum ve plan</button>
+</div>
+<form id="entry" autocomplete="off">
+<textarea name="synthesis" hidden></textarea><textarea name="original" hidden></textarea><textarea name="reviews" hidden></textarea><div id="notes">
+<div class="row three">
+<label>Rapor türü<select name="kind"><option>İlk değerlendirme</option><option>İlerleme</option><option>Sonlandırma</option></select></label>
+<label>Vaka kodu<input name="code" placeholder="P-01" maxlength="60" required></label>
+<label>Yaş<input name="age" placeholder="6 yaş 2 ay"></label>
+</div>
+<div class="row"><label>Kayıt tarihi<input name="date" type="date"></label><label>Ortam<input name="context" placeholder="Örn. okul bahçesi"></label></div>
+<label>Öykü ve aktarılan bilgiler<textarea name="history" rows="2" placeholder="Bilgiyi kimin verdiğini koruyun."></textarea></label>
+<label id="priorBox" hidden>Önceki durum<textarea name="prior" rows="2" placeholder="Karşılaştırılacak önceki kayıt"></textarea></label>
+<div class="lab"><label for="obs">Gözlem notları</label><div class="actions"><button type="button" class="link" data-icon="plus" id="compose">Cümle kur</button><button type="button" class="link" data-icon="grid" id="choose">Karttan ekle</button></div></div>
+<textarea id="obs" name="obs" rows="5" placeholder="Yalnızca kaydettiğiniz eylemleri, sözleri ve ölçümleri yazın." required></textarea>
+<div class="actions revise"><button type="button" id="rewrite" data-icon="edit">Türkçeyi düzenle</button><button type="button" id="clinical" data-icon="bulb">Klinik yorum</button><button type="button" class="link" id="restoreNote" hidden>İlk nota dön</button></div>
+<button type="button" class="warning" id="stale" hidden>Not değişti. Bekleyen yorumları inceleyin.</button>
+<div id="tags"></div>
+<label>Çocuk ve aile öncelikleri<textarea name="priority" rows="2" placeholder="Hangi etkinlik kimin için önemli?"></textarea></label>
+<details id="extra"><summary>Güçlü yönler ve değerlendirme araçları</summary>
+<label>İlgi ve güçlü yönler<textarea name="strength" rows="2"></textarea></label>
+<label>Uygulanan test ve araçlar<textarea name="tool" rows="2" placeholder="Varsa aracın adını, sürümünü ve uygulama durumunu belirtin."></textarea></label></details>
+</div>
+<div id="metric" hidden>
+<h2>İki ölçümü karşılaştır</h2>
+<p>Yalnızca aynı görev, birim, destek, taraf, ortam ve ölçüm biçimi için fark hesaplanır. Bir fark tek başına gelişim anlamına gelmez.</p>
+<label class="tick"><input name="measure" type="checkbox"> Ölçümleri rapora dahil et</label>
+<div id="pairs" hidden><div class="lab"><b>İlk kayıt</b><b>İkinci kayıt</b></div><div id="pairFields"></div>
+<label>İkinci kayıt için referans değer <small>İsteğe bağlı</small><input name="target" inputmode="decimal" placeholder="Aynı birimde sayı"></label>
+<div id="diff" role="status"></div></div>
+</div>
+<div id="interpret" hidden>
+<h2>Gözleme dayalı yorumlar</h2><p>ASI, görev analizi ve diğer yaklaşımları inceleyin. Her yorum ayrı düzenlenebilir. Sistem tanı, puan veya tedavi belirlemez.</p>
+<button type="button" id="assist" class="primary" data-icon="plus">Yorum taslağı oluştur</button>
+<div id="reviewList"></div>
+<h2 style="margin-top:20px">Kendi yorumunuz</h2>
+<label>İşlevsel yorum veya ASI hipotezi<textarea name="hypothesis" rows="3" placeholder="Varsa uzman tarafından yazılmış değerlendirme"></textarea></label>
+<label>Yorumun dayanağı<textarea name="basis" rows="2" placeholder="İlgili gözlem veya değerlendirme kaydı"></textarea></label>
+<label>Olası diğer açıklamalar<textarea name="alternative" rows="2"></textarea></label>
+<div class="lab" style="margin-top:14px"><label for="goalText">Belirlenen hedefler</label><button type="button" class="link" data-icon="plus" id="goalBuilder">Hedef oluştur</button></div><textarea id="goalText" name="goal" rows="3" placeholder="Kimin hedefi, hangi koşulda ve hangi ölçütle?"></textarea>
+<label>Kararlaştırılan plan<textarea name="plan" rows="3" placeholder="Yalnızca kayda geçmiş kararlar"></textarea></label>
+<div id="closeFields" hidden><label>Sonlandırma gerekçesi<textarea name="reason" rows="2"></textarea></label><label>İzlem bilgisi<textarea name="follow" rows="2"></textarea></label></div>
+</div>
+</form>
+</div>
+<div class="savebar"><button class="plain" id="backup" data-icon="download">Dosyaya kaydet</button><button id="save" data-icon="folder">Arşivle</button></div>
+<p class="fine" id="where">Yalnızca hayali vakalar kullanın. Kayıt için arşivleyin veya dosyaya kaydedin.</p>
+</div>
+<div class="preview-side">
+<div class="paperbox">
+<div class="tools"><b><i></i> Canlı önizleme</b><div class="actions"><button id="copy" data-icon="copy" title="Raporu kopyala" aria-label="Raporu kopyala"></button><button id="word" data-icon="page">Word</button><button id="pdf" data-icon="print">PDF</button></div></div>
+<article id="paper"></article>
+</div>
+<div id="checks"></div></div>
+</div>
+<button id="mobile" class="primary" data-icon="page">Önizlemeye git</button>
+</section>
+<section id="cards" hidden>
+<div class="pagehead"><div><h1>Gözlem kitaplığı</h1><p>150 kart, 300 örnek cümle ve 42 kaynak notu</p></div><button id="refs" data-icon="book">Kaynak notları</button></div>
+<div class="filters"><input id="cardQuery" type="search" placeholder="Görev, terim veya kart ara" aria-label="Kitaplıkta ara"><select id="cardGroup" aria-label="Kart alanı"></select></div>
+<p class="fine" id="cardCount"></p><div id="cardResults" class="grid"></div>
+</section>
+<section id="papers" hidden>
+<div class="pagehead"><div><h1>Literatür</h1><p>711 PubMed kaydı · 22 Aralık 2026 tarihli çevrimdışı dizin</p></div><button data-icon="download" id="exportPubs">Listemi indir</button></div>
+<div class="filters"><input type="search" id="pubQuery" aria-label="Dizinde ara" placeholder="Başlık, yazar, konu, DOI veya PMID"><select id="pubGroup" aria-label="Yayın alanı"></select><label class="tick"><input id="pmc" type="checkbox"> PMC kayıtları</label><button id="favorites">Okuma listem</button></div>
+<p class="fine">Sorgular rapordan ayrı tutulur. Kaynak bağlantıları internet gerektirir. Dizin otomatik derlenmiştir, yayınların uygunluğunu ayrıca değerlendirin.</p>
+<div class="lab"><span id="pubCount"></span><a id="online" target="_blank" rel="noreferrer">PubMed’de ara ↗</a></div><div id="pubResults"></div><button id="more">Daha fazla göster</button>
+</section>
+<section id="archive" hidden>
+<div class="pagehead"><div><h1>Pilot arşivi</h1><p>Bu tarayıcıda saklanan bağımsız vaka kopyaları</p></div><button id="import" data-icon="folder">Dosyadan aç</button><input type="file" accept=".json,application/json" hidden id="file"></div>
+<p class="fine">Arşiv bu dosyanın tarayıcı depolamasına bağlıdır. Taşımak için vaka dosyasını indirin. Yeni bir kayıt önceki sürümü değiştirmez.</p><div id="archives"></div>
+</section>
+<footer>Salıncak · 0.4　/　Eğitim amaçlı pilot　·　Gerçek kişisel bilgi girmeyin.</footer>
+</main>
+<dialog id="dialog" aria-labelledby="dialogTitle"><div class="dialoghead"><h2 id="dialogTitle"></h2><button id="dismiss" data-icon="close" aria-label="Kapat"></button></div><div id="inside"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script>const DATA=/*PAYLOAD*/;
+ /*APP*/</script>
+</body></html>

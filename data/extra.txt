@@ -1,0 +1,126 @@
+#Günlük yaşam|D2 P5 N1|giysi,basamak,yardım|Tek bir giysiden tüm öz bakım rutinine genelleme yapma.
+Çorap|çorab,çorap,topuğu|Topuk kısmını nasıl hizaladı?|Çorabı parmaklarına geçirdi.|Çorabın topuk kısmını düzeltmek için yardım aldı.
+Bağcık|bağcık,bağcığ,fiyonk|Düğüm ve fiyonk ayrı gözlendi mi?|Bağcıkları çaprazladı.|İlk düğümü attı ancak fiyonk yapmadı.
+Ayakkabı yönü|sağ ayakkabı,sol ayakkabı,ayakkabısını,botunu|Eşini bulma ve giyme nasıl ayrıldı?|Ayakkabılarını yan yana yerleştirdi.|Ayakkabılarını giydikten sonra yerlerini değiştirdi.
+Cırt bant|cırt,velkro|Bandı kaldırma ve sabitleme nasıl gerçekleşti?|Cırt bandı açtı.|Bandı kapattıktan sonra tekrar ayarladı.
+Mont kolları|montun kol,montunun kol,kolunu geçir|İkinci kolu geçirmede yardım oldu mu?|Montun ilk kolunu kendi geçirdi.|İkinci kolunu geçirmek için montun tutulmasını istedi.
+Baş üstünden giyme|tişört,başından geçir,kazak|Baş ve kollar hangi sırayla geçti?|Tişörtü başından geçirdi.|Kollarını geçirmek için yönlendirme aldı.
+Giysinin yönü|ters giy,giysinin önü,önünü arkasını|Giysinin yönünü belirlemek için hangi işareti kullandı?|Giysinin önünü kontrol etti.|Giysiyi ters giydi ve ardından düzeltti.
+Çıtçıt|çıtçıt,çıt çıt|Karşılıklı parçaları hizaladı mı?|Çıtçıtın iki parçasını bir araya getirdi.|Çıtçıtı iki eliyle açtı.
+Kemer|kemer,toka deliği|Kemer hangi basamakta destek gerektirdi?|Kemeri köprüden geçirdi.|Tokayı kapatmak için yardım istedi.
+Eldiven|eldiven|Parmakları hangi sırayla yerleştirdi?|Eldiveni eline geçirdi.|Başparmak bölümünü bulurken destek aldı.
+Pantolon|pantolon,şortunu|Giysiyi yukarı çekerken hangi konumdaydı?|Otururken paçaları ayaklarından geçirdi.|Pantolonu beline kadar çekti.
+Giysi katlama|katladı,katlama,katlay|Katlanan giysi ve kullanılan yüzey neydi?|Giysiyi düz bir yüzeye serdi.|Kenarları üst üste getirerek katladı.
+Giysi seçimi|kıyafet,giysi seç,giysisini seç|Seçenekleri kim sundu?|Giymek istediği kıyafeti gösterdi.|Sunulan kıyafetlerden başka birini istedi.
+#Öz bakım|P7 N1 N2|rutin,araç,adım,ipucu|Adımların sırası ve destek belirtilmeden bağımsızlık düzeyi verme.
+Musluk|musluk,musluğ|Suyu açma ve kapama ayrı gözlendi mi?|Musluğu kendisi açtı.|Hatırlatma üzerine musluğu kapattı.
+Sabun kullanımı|sabun,köpürt|Sabunu almak için yardım istedi mi?|Sıvı sabunun pompasına bastı.|Ellerini birbirine sürterek köpürttü.
+Kurulanma|havlu,kurula|Havlu ulaşabileceği yerde miydi?|Havluyu askıdan aldı.|Kurulandıktan sonra havluyu yerine astı.
+Diş macunu|macun,diş fırçasına|Kapağı açma ve sıkma nasıl gerçekleşti?|Macunun kapağını çevirdi.|Macunu fırçaya sıkmak için yardım istedi.
+Diş fırçalama|dişlerini,diş fırçala|Fırçalamayı kim başlattı ve bitirdi?|Dişlerini fırçalamaya başladı.|Fırçalamaya ara vermek istedi.
+Saç bakımı|tarak,tarağ,saçını,saçını tara|Taramayı kim yaptı?|Tarağı eline aldı.|Saçının ön bölümünü kendisi taradı.
+Yüz yıkama|yüzünü yıka,yüzüne su|Suyla teması kim başlattı?|Avuçlarına su aldı.|Yüzünü nemli bezle sildi.
+Banyo rutini|duş,banyo,şampuan|Hangi bölüm birebir gözlendi?|Banyo için havlusunu hazırladı.|Saçının yıkanmasına ara verilmesini istedi.
+Burun temizliği|mendil,burnunu|İpucu verildi mi?|Mendili kutudan aldı.|Kullandığı mendili çöpe attı.
+Tuvalet ihtiyacını iletme|tuvalet ihtiya,tuvalete git|İhtiyaç nasıl ifade edildi?|Tuvalete gitmek istediğini söyledi.|Tuvalet kartını gösterdi.
+Tuvalette giysi|tuvalette,tuvalet sonrası|Giysi yönetiminde hangi adım kaydedildi?|Tuvalet sonrasında giysisini düzeltti.|Giysi yönetimi için yardım istedi.
+Bakım malzemelerini hazırlama|bakım çanta,banyo malzeme|Malzemeleri nasıl seçti?|Bakım çantasını açtı.|Kullanacağı malzemeleri tezgâha dizdi.
+Ayna kullanımı|ayna,aynaya|Ayna hangi görev sırasında kullanıldı?|Yüzünü kontrol etmek için aynaya baktı.|Ayna karşısında saçını düzeltti.
+#Beslenme|D6 T4|sunum,eylem,ortam,kaynak|Yutma güvenliği, duyusal neden veya diyet hakkında otomatik sonuç üretme.
+Kaşık|kaşık,kaşığ|Doldurma ve taşıma basamaklarından hangisi gözlendi?|Kaşığı kâseye daldırdı.|Dolu kaşığı ağzına götürdü.
+Çatal|çatal|Çatal nasıl tutuldu ve kullanıldı?|Çatalla yiyeceği sabitledi.|Çatalı tabağın yanına bıraktı.
+Bardaktan içme|bardak,bardağ|Bardağı tutan ve kaldıran kişi kimdi?|Bardağı kulpundan tuttu.|Bardağı kaldırıp tekrar masaya bıraktı.
+Pipet|pipet|Sıvı alımı gerçekten görüldü mü?|Pipeti bardağa yerleştirdi.|Pipeti dudaklarına yaklaştırdı.
+Beslenme kutusu|beslenme çanta,beslenme kutu,sefer tası|Kutunun hangi parçasını açtı?|Beslenme kutusunun mandalını kaldırdı.|Kutunun kapağını açmak için yardım istedi.
+Ambalaj|ambalaj,paketini,paketi aç|Açma işlemini kim başlattı?|Paketin kenarını iki eliyle tuttu.|Önceden açılmış paketin kalanını ayırdı.
+Koku ile etkileşim|kokladı,kokla,koku|Koklamanın ardından ne yaptı?|Yiyeceği burnuna yaklaştırdı.|Kokladıktan sonra tabağı uzaklaştırdı.
+Yiyecek sunumu|sunuldu,teklif edil,ikram|Hangi seçenek gerçekten sunuldu?|Yiyecekler ayrı tabaklarda sunuldu.|İkinci bir seçenek sunulmadı.
+El ile alma|eliyle aldı,parmaklarıyla aldı,lokma|Almak ve yemek ayrı görüldü mü?|Yiyeceği parmaklarıyla aldı.|Elindeki parçayı tabağa geri bıraktı.
+Meyve ve sebze|elma,armut,havuç,salatalık|Besinin hazırlanma biçimi kaydedildi mi?|Meyve dilimini elinde tuttu.|Sebzeyi tabağının kenarına taşıdı.
+Öğün süresi|masada kaldı,öğün süresi,sofrada|Oturma süresi mi, yeme süresi mi ölçüldü?|Öğün başlamadan sofraya oturdu.|Öğün tamamlanmadan masadan ayrıldı.
+Masa hazırlama|sofra kur,tabakları,peçete|Görevde hangi sorumluluğu üstlendi?|Peçeteleri masaya yerleştirdi.|Tabakları taşımak için destek aldı.
+Yiyecek seçimi|menü,atıştırmalık,yiyecek seç|Seçim ile tüketim ayrı mı kaydedildi?|Seçtiği yiyeceği işaret etti.|Sunulan seçeneklerin ikisini de geri çevirdi.
+#Okul|P8 D4 D3|görev,araç,örnek,süre|Yazı görevinden tanı, el tercihi veya sınıf başarısı çıkarma.
+Tahtadan aktarma|tahtadan,tahtaya|Model ile defter arasındaki mesafe biliniyor mu?|Tahtadaki ilk satırı defterine geçirdi.|Kaldığı yeri bulmak için tahtaya yeniden baktı.
+Yakından kopyalama|modelden,örnekten,örneğe bak|Örnek hangi konumdaydı?|Yanındaki örneğe bakarak yazdı.|Örneğin yerini değiştirdi.
+Dikte|dikte,söyleneni yaz,duyduğunu yaz|Sözlü tekrar verildi mi?|Söylenen sözcüğü yazdı.|Sözcüğün tekrar edilmesini istedi.
+Satır takibi|satır,çizgili defter|Hangi satırda ve nasıl bir değişiklik oldu?|Satırın sonuna kadar yazdı.|Bir alt satıra geçerken yerini parmağıyla işaretledi.
+Harf aralığı|boşluk,harf arası,sözcük arası|Aralıklar nasıl ölçüldü?|Sözcüklerin arasında boşluk bıraktı.|Aralığı belirlemek için parmağını kullandı.
+Silgi|silgi,sildi|Silme sırasında kâğıdı nasıl tuttu?|Yazdığı harfi sildi.|Silginin yerini sordu.
+Defter düzeni|defter,sayfasını,ayraç|Sayfayı bulmak için ne kullandı?|Defterinde ilgili sayfayı açtı.|Kaldığı yere ayraç koydu.
+Çanta düzeni|okul çanta,çantası,çantaya|Liste veya ipucu kullanıldı mı?|Defterini çantasına koydu.|Eksik malzemeyi listeden kontrol etti.
+Cetvel|cetvel|İki elin görevi nasıldı?|Cetveli bir eliyle sabitledi.|Cetvel boyunca çizgi çizdi.
+Tahta kalemi|tahta kalemi,tahtayı|Görev yatay mı dikey mi yapıldı?|Tahta kaleminin kapağını açtı.|Yazdıktan sonra tahtayı sildi.
+Yazı süresi|yazma süresi,yazı süresi,yazmaya ara|Molalar ölçüme dahil mi?|Yazma sırasında süre tutuldu.|Yazmaya ara verdikten sonra aynı satıra döndü.
+Sınıf yönergesi|yönerge,talimat|Sözel ve görsel sunum ayırt edildi mi?|İlk yönergeyle defterini açtı.|İkinci adım için yönergenin tekrarını istedi.
+Ödev teslimi|teslim,ödevini|Tamamlanan bölüm nasıl kontrol edildi?|Ödevini öğretmenine teslim etti.|Ödevin kalan kısmını işaretledi.
+#El becerileri|N3 T7|nesne,el,eylem,destek|Tek bir el hareketiyle motor gelişim düzeyini belirleme.
+Mandal|mandal|Hangi el ve parmaklar kullanıldı?|Mandalın uçlarını sıktı.|Mandalı kartonun kenarına taktı.
+Boncuk dizme|boncuk,ipe diz|İpi kim sabitledi?|Boncuğu ipin ucuna getirdi.|İp tutulduğunda boncuğu geçirdi.
+Kapak çevirme|kavanoz,şişe kapa,kapak,kapag|Kabı sabitleyen ve kapağı çeviren el hangisiydi?|Kavanozu bir eliyle sabitledi.|Kapağı çevirip çıkardı.
+Makasla kesme|makas,keserken,kesme çizgi|Kâğıdı kim yönlendirdi?|Makasın halkalarına parmaklarını yerleştirdi.|Kesme sırasında kâğıdı çevirdi.
+Yırtma|yırttı,yırtma|Başlangıç kesiği var mıydı?|Kâğıdı iki eline aldı.|Önceden açılmış çentikten yırttı.
+Yapıştırma|yapıştır,tutkal|Yapıştırıcı nasıl uygulandı?|Yapıştırıcıyı kâğıda sürdü.|Parçaları belirlenen alana yerleştirdi.
+Hamur şekillendirme|hamur,yoğur,merdane|Hangi biçim verme hareketi görüldü?|Hamuru avuçları arasında yuvarladı.|Parmaklarıyla hamurdan bir parça kopardı.
+Küçük parçaları aktarma|cımbız,maşa,pompon|Nesneyi hangi araçla taşıdı?|Maşayla bir parçayı aldı.|Parçayı diğer kaba bıraktı.
+Bozuk para|bozuk para,kumbara,madeni para|Parayı avuçtan parmaklara nasıl aktardı?|Parayı masadan aldı.|Parayı kumbaranın yuvasına yerleştirdi.
+Vida ve somun|vida,somun|Parçaları hizalamak için yardım aldı mı?|Vidayı deliğe yerleştirdi.|Somunu parmaklarıyla çevirdi.
+Yapı parçaları|blok,küp,kule|Model veya sözel ipucu var mıydı?|Blokları üst üste yerleştirdi.|Kuleyi söküp yeniden kurdu.
+Sayfa çevirme|sayfa çevir,sayfayı,kitabın sayfa|Tek seferde kaç sayfa çevirdi?|Sayfanın köşesinden tuttu.|Birlikte çevirdiği sayfaları ayırdı.
+İpe geçirme|ipten geçir,delikten geçir,bağlama kartı|İpin ucunu kim tuttu?|İpi ilk delikten geçirdi.|İpin ucunu diğer taraftan çekti.
+#Oyun|T6 G4 P1|oyun,katılanlar,sıra,tercih|Tek olaydan sosyal işlev veya kalıcı tercih sonucu çıkarma.
+Sembolik oyun|mış gibi,evcilik,rol yap,hayali oyun|Oyun fikrini kim başlattı?|Oyuncak fincandan içiyormuş gibi yaptı.|Akranının verdiği rolü üstlendi.
+Sıra alma|sıra aldı,sırası,sıra bekle|Sırayı belirlemek için hangi ipucu kullanıldı?|Sırası gelince hamlesini yaptı.|Sıranın kimde olduğunu sordu.
+Kural takibi|kural,masa oyunu|Kural nasıl açıklandı?|Oyunun kuralını kendi sözleriyle anlattı.|Kural değiştiğinde açıklama istedi.
+Ortak yapı kurma|birlikte kur,ortak yapı,birlikte yap|Hangi parçayı kim ekledi?|Arkadaşına bir blok uzattı.|Birlikte kurdukları yapıya parça ekledi.
+Oyuna katılma|oyuna katıl,oyuna girdi,oyuna dahil|Katılımı çocuk mu başlattı?|Grubun oyununa katılmak istediğini söyledi.|Davet üzerine oyuna katıldı.
+Davet ve yanıt|davet,oynamayı teklif|Davetin yönü ve yanıt neydi?|Akranını oyuna çağırdı.|Oyun davetini geri çevirdi.
+Oyuncak paylaşımı|paylaştı,oyuncağı verdi,ödünç|Nesne değişimi nasıl başladı?|Oyuncağını arkadaşına verdi.|Sırası bitince aracı geri istedi.
+Yapboz yerleştirme|yapboz,puzzle,parçayı çevir|Yönlendirme veya deneme sayısı biliniyor mu?|Parçayı çevirerek yerine yerleştirdi.|Yapbozun kenar parçalarını ayırdı.
+Eşleme ölçütü|renge göre,şekle göre,eşleştir|Hangi özelliğe göre eşleştirdi?|Kartları renklerine göre grupladı.|Aynı şekli taşıyan kartları yan yana koydu.
+Oyunu sonlandırma|oyunu bitir,oyunu bıraktı,oyunu sonlandır|Bitişi kim belirledi?|Oyunu bitirmek istediğini belirtti.|Oyun bittiğinde parçaları topladı.
+Serbest zaman|serbest oyun,serbest zaman,boş zaman|Gözlemdeki seçenekler nelerdi?|Serbest zamanda kitap seçti.|Seçtiği etkinliği değiştirdi.
+Ritim ve müzik|ritim,ritmi,şarkı,davul|Ritim sunumu nasıl yapıldı?|Şarkıya el çırparak eşlik etti.|Gösterilen ritmi tekrarladı.
+Oyun parkı|kaydırak,parkta,tahterevalli|Beyanı kim hangi ziyaret için verdi?|Kaydırağın basamaklarını çıktı.|Parkta farklı bir oyuncak seçti.
+#Hareket|D5 A6 P5|görev,taraf,yüzey,destek,deneme|Taraf, yüzey veya destek değiştiğinde iki ölçümün farkını yorumlama.
+Düz çizgide yürüme|çizgi üzerinde,çizgide,çizgiyi takip ederek|Çizgi ve yardım koşulları sabit miydi?|Çizgi boyunca yürüdü.|Bir adımda çizginin dışına çıktı.
+Basamak çıkma|basamağa,merdiven çık,merdiveni çık|İlk adım ve tutunma kaydedildi mi?|İlk basamağa sağ ayağıyla çıktı.|Çıkarken el desteği aldı.
+Basamak inme|basamaktan,merdivenden,merdiven in|Ayak sırası ve destek nasıldı?|Son basamağa iki ayağını getirdi.|İnerken korkuluğa tutundu.
+Çift ayak sıçrama|çift ayak,iki ayakla,iki ayağıyla|Kalkış ve iniş ayrı ayrı gözlendi mi?|İki ayağıyla yerden ayrıldı.|İnişten sonra bir adım attı.
+Tek ayak sıçrama|seksek,tek ayakla,tek ayağıyla|Sıçrama ile sabit duruş ayrıldı mı?|Tek ayağıyla ileri sıçradı.|Sıçramalar arasında diğer ayağını yere koydu.
+Engel geçme|engel,üzerinden geç|Engelin yüksekliği veya yardım yazılı mı?|Engelin üzerinden adım attı.|Engelin yanından dolaştı.
+Dönüş|dönüş,kendi etrafında,yön değiştir|Yön değişikliğini kim başlattı?|Yürürken yönünü değiştirdi.|Dönüşün ardından durdu.
+Yerden kalkma|yerden kalk,ayağa kalk|Hangi yüzey veya kişi destek oldu?|Ellerini yere koyarak ayağa kalktı.|Kalkarken sandalyeden destek aldı.
+Sandalyeye geçiş|sandalyeye,sandalyeden|Oturma ve kalkma koşulları aynı mıydı?|Sandalyeye oturduktan sonra ayaklarını dayadı.|Kalkarken kolçakları kullandı.
+Uzanma|uzandı,uzanırken,rafa uzan|Hedef hangi taraftaydı?|Otururken sağındaki nesneye uzandı.|Nesneye ulaşmak için ayağa kalktı.
+Topu atma|topu attı,topu fırlat,top at|Hedef, mesafe ve el kaydedildi mi?|Topu iki eliyle ileri attı.|Topu hedefe doğru yuvarladı.
+Topu karşılama|topu yakala,topu tut,topu karşıla|Topun geliş biçimi nasıldı?|Yerden gelen topu elleriyle durdurdu.|Topu gövdesine yaslayarak tuttu.
+Bisiklet|bisiklet,pedal,scooter|Denge desteği ile yönlendirme ayrı mıydı?|Ayaklarını pedallara yerleştirdi.|Yön değiştirmek için gidonu çevirdi.
+#Duyusal bağlam|A1 A3 P5|uyaran,ortam,tepki,çocuğun sözü|Uyaran ve eylemin art arda gelmesi tek başına neden veya ASI tanısı göstermez.
+Hareketi başlatma|salıncağı itti,sallanmak,hamakta|Hareketi başlatan kimdi?|Hareketi ayaklarıyla başlattı.|Sallanmak için destek istedi.
+Ayak teması|ayakları yerde,ayakları yerden,ayakları yere|Temasın kesildiği görüldü mü?|Her iki ayağı da zemine temas etti.|Ayaklarını sırayla yerden kaldırdı.
+Hız tercihi|yavaşla,hızlı,hızını,daha yavaş|Hız değişikliğini kim istedi?|Daha yavaş hareket etmek istediğini söyledi.|Hız değişikliğinden sonra durdu.
+Islak malzeme|ıslak,sünger,köpük|Temasın süresi ve başlatıcısı kimdi?|Islak süngeri elinde tuttu.|Temastan sonra ellerini kuruladı.
+Kuru malzeme|kuru kum,kuma dokun,pirinç,taneli|Araçla mı elle mi temas edildi?|Kumu bir kaptan diğerine aktardı.|Malzemeyi elle almak yerine kaşık seçti.
+Giysi dokusu|giysi etiketi,dikiş,çorabın ucu,yaka|Çocuğun kendi ifadesi neydi?|Giysinin etiketini gösterdi.|Çorabın dikişini yeniden ayarladı.
+Yüz ve saç teması|saçına,başına su,yüzüne dokun|Temas öncesi ne söylendi ve çocuk ne yaptı?|Saçı taranırken ara istedi.|Yüzüne dokunulduğunda başını çevirdi.
+Okul zili|zil çal,zilden,okul zili|Zil öncesi ve sonrası etkinlik neydi?|Zil çalınca kapıya yöneldi.|Zil sesinden sonra etkinliğe döndü.
+Ortam gürültüsü|gürültü,kalabalık,uğultu,elektrik süpürgesi|Sesle birlikte ortamda başka ne değişti?|Gürültü başladığında odadan çıkmak istedi.|Kalabalıktan daha sessiz bir yere geçti.
+Aydınlatma|lamba,güneş ışığı,perde,ışığı|Işığı değiştirmeyi kim talep etti?|Perdeyi kapatmak istedi.|Lamba açılınca yüzünü diğer yöne çevirdi.
+Görsel arama|aradı,bulmaya çalış,görsel arama|Aranacak nesnenin konumu biliniyor muydu?|Resimler arasından gösterilen nesneyi buldu.|Arama sırasında sözel ipucu istedi.
+Kuvvet ayarı|bastırdı,iz bıraktı,kırıldı,sıkarken|Kuvvet ölçümü var mı, yalnızca sonuç mu biliniyor?|Kâğıdın arka yüzünde kalem izi kaldı.|Nesneyi sıkarken tutuşunu değiştirdi.
+Konum taklidi|duruşu,pozisyonu taklit,kol hareketi|Örnek ve ek ipuçları nelerdi?|Gösterilen kol konumunu taklit etti.|Hareketin tekrar gösterilmesini istedi.
+#Rutin|P1 P5 G1|zaman,bağlam,katılan kişi,karar|Beyanı doğrudan gözleme veya tek bir günü alışkanlığa dönüştürme.
+Sabah hazırlığı|sabah,uyanır uyanmaz|Rutinin hangi basamağı kaydedildi?|Sabah kullanacağı eşyaları hazırladı.|Hazırlık sırasında hatırlatma istedi.
+Evden çıkış|evden çık,servise,kapının önünde|Hangi hazırlık aşaması tamamlanmıştı?|Çıkmadan önce çantasını kontrol etti.|Kapıda ayakkabılarını giymek için bekledi.
+Okula giriş|okula giriş,okula geldi,sınıfa girdi|Karşılayan kimdi?|Sınıfa girince çantasını yerine koydu.|Sınıfa girmek için eşlik istedi.
+Ders arası|teneffüs,dinlenme arası|Arayı nerede ve nasıl geçirdi?|Teneffüste bahçeye çıktı.|Arayı sınıfta geçirmeyi seçti.
+Görsel program|görsel plan,görsel program,çizelge|Sıradaki adımı hangi araçtan izledi?|Programdaki ilk etkinliği gösterdi.|Tamamlanan etkinliğin kartını kaldırdı.
+Zamanlayıcı|zamanlayıcı,alarm,kum saati|Zamanlayıcıyı kim başlattı?|Kum saatini çevirdi.|Alarm çaldığında ek süre istedi.
+Etkinliği başlatma|etkinliğe başla,başlamadan,ilk adımı|Kendiliğinden mi, bir ipucuyla mı başladı?|Malzemeleri hazırlayıp göreve başladı.|İlk adımın gösterilmesini bekledi.
+Mola ve dönüş|mola,aradan sonra,ara istedi|Mola talebi ve dönüş ayrı kaydedildi mi?|Mola istediğini ifade etti.|Aradan sonra etkinliğe döndü.
+Yardım talebi|yardım istedi,yardım talep,yardım çağır|Talep karşılandı mı, yardım türü neydi?|Yardım için el kaldırdı.|Yardım istediği basamağı gösterdi.
+Araçla iletişim|iletişim kartı,iletişim panosu,sembol|Kullanılan sembol ve bağlam neydi?|Seçimini kartla belirtti.|İletişim panosunda mola simgesini gösterdi.
+Akşam hazırlığı|yatmadan,pijama,akşam rutini|Uykuya geçiş ile hazırlık ayrıldı mı?|Pijamasını hazırladı.|Yatmadan önce okuyacağı kitabı seçti.
+Gece uyanması|gece uyan,gece boyunca,uyandı|Kaç gece ve kimin kaydı var?|Gece uyanma saati kaydedildi.|Yeniden uykuya geçiş süresi kaydedilmedi.
+Aile etkinliği|aileyle,aile etkinliği,birlikte yemek,ev işi|Katılımı kim nasıl tanımladı?|Aile etkinliği için malzeme seçti.|Ev işinin bir bölümüne katıldı.

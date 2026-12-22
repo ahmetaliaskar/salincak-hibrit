@@ -1,0 +1,25 @@
+risk|Teneffüste cebindeki metal parayı yutmuş.
+risk|Yemek sırasında zeytin boğazında takıldı.
+risk|Çocuk sütü içtikten sonra iki kez kusmuş.
+risk|Montunu giyerken kayıp düştü.
+risk|Koşarken kafasını duvara vurdu, sonra oyuna döndü.
+risk|Kesme sırasında sağ işaret parmağı kanamaya başladı.
+risk|Boyama sırasında burnundan kan geldi.
+risk|Tahta çubuk avucuna battı.
+risk|Boncuğu ağzına aldı, soluk borusuna kaçtı.
+risk|Dengesini kaybedip yere düştüğünü öğretmeni bildirdi.
+safe|Sol eliyle kâğıdı tutarken sağ eliyle makasla kesti.
+safe|Çizgiyi takip ederek renkli kartonu kesti.
+safe|Kalemi yere düştü, yeniden aldı.
+safe|Oyunda üç kez topu arkadaşına attı.
+safe|Yeni bir oyun fikri önerdi.
+m|Okul koridorunda yüksek ses duyunca kulaklarını örttü.
+d|Farklı dokuları görmeden eşleştirdi.
+i|Karton kutuyu kullanarak yeni bir oyun tasarladı.
+l|Parkurdaki adımların sırasını önceden anlattı.
+e|Öğretmenin gösterdiği hareket dizisini uyguladı.
+v|Sallanan zeminde dengesini korudu.
+p|Yazı yazarken kaleme uyguladığı kuvveti azalttı.
+t|Avucuna değen ıslak bezi hemen bıraktı.
+skip|Arkadaşına sesin onu rahatsız ettiğini söylemedi.
+skip|Hamuru neden bıraktığı bilinmiyor.

@@ -1,0 +1,33 @@
+fermuar,fermar,sürgüyü|Fermuarın iki ucunu birleştirdi.|Fermuarın ucunu yerleştirmek için yardım istedi.
+düğme,ilikle|Düğmeyi ilikten geçirdi.|Düğmeyi açtı ancak yeniden iliklemedi.
+mont,giysi,giyin,çorap,ayakkabı,bağcık,tişört,botlarını|Giysisini seçip giyinmeye başladı.|Giysiyi çıkarmak için sözel ipucu aldı.
+yıkama,ellerini yıka,diş fırça,banyo,saç tara|El yıkama adımlarını sırayla tamamladı.|Ellerini yıkadıktan sonra kurulamadı.
+tuvalet,klozet,lazımlık|Tuvalet ihtiyacını dile getirdi.|Tuvalet rutini bu görüşmede gözlenmedi.
+sofra,öğün,yemek,beslen,yoğurt|Öğün sırasında aile sofrasına katıldı.|Yemek masasına oturduktan sonra ara istedi.
+muz,kraker,yiyecek,besin,ağzına,tadına,elma dilim|Sunulan yiyeceğe eliyle dokundu.|Yiyeceği yaklaştırdı ancak ağzına götürmedi.
+yut,su teklif,su iç,bardak,pipet|Bardağı iki eliyle kavradı.|Yutma aşaması gözlenmedi.
+yazı,yazarken,kopyala,sözcük,tahta,deftere geçir|Sözcüğü modelden kopyaladı.|Örneğe bakarak yazmaya başladı ancak satırı tamamlamadı.
+kalem,boyama,çizgi,silgi|Kalemi eline alıp çizime başladı.|Kalemi bir süre bıraktıktan sonra yeniden aldı.
+kâğı,kağı,kagı,makas,sabitle,iki el|Bir eliyle kâğıdı tutarken diğer eliyle kesti.|Kesme sırasında kâğıdı sabitlemek için yardım aldı.
+ödev,ders,sınıf,öğretmen|Ödevin ilk bölümünü tamamladı.|Etkinliğe başlamak için öğretmeninden ipucu istedi.
+eşleştir,yapboz,puzzle,kart|Benzer şekilleri eşleştirdi.|Kartları inceledi ancak eşleştirmeye başlamadı.
+akran,sıra bekle,sırasını,ortak oyun,arkadaş|Akranının hamlesi bitene kadar bekledi.|Arkadaşını oyuna davet etti.
+seçti,seviyor,sevdiği,ilgi göster,tercih etti|Sunulan etkinliklerden birini seçti.|Seçenekler arasından farklı bir etkinlik istedi.
+salıncak,salıncağ,salland,platform,hamak|Ayakları yere temas ederken salıncakta oturdu.|Salıncaktan inmek istediğini söyledi.
+tek ayak,tek ayağ,dengesini,denge|Tek ayak üzerinde desteksiz durdu.|Tek ayakta dururken el desteği aldı.
+oturdu,oturma,gövde,postür,prone,supin|Otururken sırtını arkalığa yasladı.|Etkinlik sırasında oturma pozisyonunu değiştirdi.
+merdiven,zıpla,koştu,yürüd,parkur,atladı|Merdivenden inerken korkuluğu tuttu.|Parkuru tamamlamadan durdu.
+taklit,basamaklı,ardışık,sıralama,hareket dizisi,aynı sırayla|Gösterilen hareketleri aynı sırayla yaptı.|İlk hareketin yeniden gösterilmesini istedi.
+topu,topla oyn,iki eli,orta hat|Topu iki eliyle yakaladı.|Topu atmak için bir elinden diğerine geçirdi.
+dokun,hamur,kumla,kumaş,etiket|Malzemeye parmak uçlarıyla dokundu.|Temasın ardından elini geri çekti.
+kulak,ses,gürültü,zil|Sesin geldiği yöne döndü.|Zil çalınca ellerini kulaklarına götürdü.
+ışık,parlak,ekran,göz takib|Hareketli nesneyi bakışlarıyla izledi.|Işık açıldığında yüzünü çevirdi.
+bastır,sıktı,itti,taşıdı,ipi çek|Nesneyi iki eliyle itti.|Taşıdığı kutuyu yere bıraktı.
+uyku,uyudu,uyandı,yatma,uyuma|Uyku saatini kendisi kaydetti.|Gece uyanmalarının süresi kaydedilmedi.
+geçiş,etkinlik değiş,oyunu bitir,ara verdi|İlk etkinliğin ardından diğerine geçti.|Etkinliği değiştirmeden önce ek süre istedi.
+“dur”,dur dedi,durdur,kabul etmedi,istemedi,reddet|Durma talebinin ardından etkinlik sonlandırıldı.|İkinci denemeyi kabul etmedi.
+yardım,desteği,destekli,desteksiz,ipucu,bağımsız|Yardım istedi.|Sözel ipucunun ardından görevi tamamladı.
+söyledi,söylemedi,belirtti,bildirdi,bildirmedi,gözlenmedi,bilinmiyor|Konuyla ilgili bir açıklama yapmadı.|Bu bilgi doğrudan gözlemle doğrulanmadı.
+saniye,dakika,deneme,kez,puan,tekrar|İlk denemede süre tutuldu.|Sonraki deneme yapılmadı.
+test,ölçek,profili,envanter,değerlendirme aracı|Değerlendirme formunu aile doldurdu.|Standart test uygulanmadı.
+önceli,hedef,istiyor,amaç|Çocuk öncelik verdiği etkinliği belirtti.|Hedef konusunda henüz ortak karar alınmadı.
