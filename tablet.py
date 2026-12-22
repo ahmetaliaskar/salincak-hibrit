@@ -23,7 +23,7 @@ class Page(http.server.BaseHTTPRequestHandler):
   self.end_headers();self.wfile.write(data)
 def create(addr,port):
  srv=http.server.ThreadingHTTPServer((addr,port),Page)
- srv.html=Path(__file__).with_name('Salincak-Pilot.html').read_bytes()
+ srv.html=Path(__file__).with_name('Salincak-Hibrit.html').read_bytes()
  srv.route='/'+secrets.token_urlsafe(9)
  return srv
 if __name__=='__main__':

@@ -188,3 +188,15 @@ a{color:#1c6b57;text-decoration:none;font-size:14px;font-weight:600}
 @media(max-width:650px){.reportBar .actions{width:100%;gap:6px}.reportBar button{flex:1;padding:8px 5px;font-size:13px}.reportBar button svg{display:none}.reportBar{padding:12px}#inside{padding:14px 16px}#workflow textarea{font-size:16px}}
 @media(pointer:coarse){button{min-height:44px}input,textarea,select{font-size:16px}}
 @media print{.reportBar,#safety,#changedSummary,#previewHelp{display:none!important}}
+
+#aiSettings{font-size:13px;padding:7px 12px;white-space:nowrap}
+#aiSettings.off i{background:#a9b3ad;box-shadow:0 0 0 4px #a9b3ad22}
+.aiLine{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0}
+.aiCard{border:1px solid var(--hair);border-radius:12px;padding:4px 14px 12px;margin:14px 0}
+.aiCard:has([data-take]:checked){border-color:#4b9f80;background:#f6faf6}
+.aiCard>label:not(.tick){margin-top:10px}
+.aiCard textarea{width:100%}
+.proof{border-left:3px solid #72a08a;padding:2px 0 2px 12px;margin:10px 0;font-size:14px}
+.proof p{margin:4px 0;color:var(--text)}
+@media(max-width:850px){#aiSettings{order:2}}
+@media(max-width:560px){#aiSettings{font-size:12px;padding:6px 9px}}

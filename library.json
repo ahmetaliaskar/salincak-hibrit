@@ -1,0 +1,4466 @@
+{
+  "version": "0.4",
+  "use": "Kurgusal eğitim örnekleri. Kartlar, soru ve cümleler tasarım önerisidir. Uzman doğrulaması yapılmadı.",
+  "cards": [
+    {
+      "group": "Günlük yaşam",
+      "name": "Fermuar",
+      "terms": [
+        "fermuar",
+        "fermar",
+        "sürgüyü"
+      ],
+      "fields": [
+        "giysi",
+        "başlatma",
+        "sabitleme",
+        "çekme",
+        "yardım"
+      ],
+      "ask": "Hangi aşamayı kim tamamladı?",
+      "limit": "Başlatma güçlüğünden tüm giyinmede bağımlılık çıkarma.",
+      "refs": [
+        "D1",
+        "D2"
+      ],
+      "id": "K01",
+      "phrases": [
+        "Fermuarın iki ucunu birleştirdi.",
+        "Fermuarın ucunu yerleştirmek için yardım istedi."
+      ]
+    },
+    {
+      "group": "Günlük yaşam",
+      "name": "Düğme",
+      "terms": [
+        "düğme",
+        "ilikle"
+      ],
+      "fields": [
+        "giysi",
+        "ilik boyu",
+        "açma veya kapama",
+        "yardım"
+      ],
+      "ask": "Düğmeyi açma ve kapama ayrı ayrı gözlendi mi?",
+      "limit": "Tek düğmeden genel ince motor düzeyi verme.",
+      "refs": [
+        "D1",
+        "D2"
+      ],
+      "id": "K02",
+      "phrases": [
+        "Düğmeyi ilikten geçirdi.",
+        "Düğmeyi açtı ancak yeniden iliklemedi."
+      ]
+    },
+    {
+      "group": "Günlük yaşam",
+      "name": "Giysi ve ayakkabı",
+      "terms": [
+        "mont",
+        "giysi",
+        "giyin",
+        "çorap",
+        "ayakkabı",
+        "bağcık",
+        "tişört",
+        "botlarını"
+      ],
+      "fields": [
+        "giysi",
+        "basamak",
+        "konum",
+        "ipucu"
+      ],
+      "ask": "Görev nerede ve hangi yardımla yapıldı?",
+      "limit": "Yardım istendiğini yardım verildi diye aktarma.",
+      "refs": [
+        "D2",
+        "P5"
+      ],
+      "id": "K03",
+      "phrases": [
+        "Giysisini seçip giyinmeye başladı.",
+        "Giysiyi çıkarmak için sözel ipucu aldı."
+      ]
+    },
+    {
+      "group": "Günlük yaşam",
+      "name": "Hijyen",
+      "terms": [
+        "yıkama",
+        "ellerini yıka",
+        "diş fırça",
+        "banyo",
+        "saç tara"
+      ],
+      "fields": [
+        "araç",
+        "sıra",
+        "ortam",
+        "ipucu"
+      ],
+      "ask": "Hangi adımlar bağımsız gerçekleşti?",
+      "limit": "Reddin nedenini duyusal hassasiyet olarak yazma.",
+      "refs": [
+        "P7",
+        "G4"
+      ],
+      "id": "K04",
+      "phrases": [
+        "El yıkama adımlarını sırayla tamamladı.",
+        "Ellerini yıkadıktan sonra kurulamadı."
+      ]
+    },
+    {
+      "group": "Günlük yaşam",
+      "name": "Tuvalet rutini",
+      "terms": [
+        "tuvalet",
+        "klozet",
+        "lazımlık"
+      ],
+      "fields": [
+        "ortam",
+        "iletim",
+        "giysi yönetimi",
+        "destek"
+      ],
+      "ask": "Bilgi kimin hangi ortamdaki gözlemine dayanıyor?",
+      "limit": "Tek durumdan kontinans sonucu çıkarma.",
+      "refs": [
+        "P5",
+        "P7"
+      ],
+      "id": "K05",
+      "phrases": [
+        "Tuvalet ihtiyacını dile getirdi.",
+        "Tuvalet rutini bu görüşmede gözlenmedi."
+      ]
+    },
+    {
+      "group": "Beslenme",
+      "name": "Öğün ortamı",
+      "terms": [
+        "sofra",
+        "öğün",
+        "yemek",
+        "beslen",
+        "yoğurt"
+      ],
+      "fields": [
+        "ortam",
+        "bilgi veren",
+        "yiyecek",
+        "katılım"
+      ],
+      "ask": "Ev ve okul için ayrı bilgi var mı?",
+      "limit": "Evdeki beyanı okul gözlemi olarak sunma.",
+      "refs": [
+        "T4",
+        "D6"
+      ],
+      "id": "K06",
+      "phrases": [
+        "Öğün sırasında aile sofrasına katıldı.",
+        "Yemek masasına oturduktan sonra ara istedi."
+      ]
+    },
+    {
+      "group": "Beslenme",
+      "name": "Yiyecekle etkileşim",
+      "terms": [
+        "muz",
+        "kraker",
+        "yiyecek",
+        "besin",
+        "ağzına",
+        "tadına",
+        "elma dilim",
+        "lokmayı",
+        "dilimini",
+        "yiyeceğ"
+      ],
+      "fields": [
+        "sunum",
+        "dokunma",
+        "ağza götürme",
+        "alım"
+      ],
+      "ask": "Son görülen basamak neydi?",
+      "limit": "Dokunmayı yemeye, almamayı reddetmeye çevirme.",
+      "refs": [
+        "D6",
+        "T4"
+      ],
+      "id": "K07",
+      "phrases": [
+        "Sunulan yiyeceğe eliyle dokundu.",
+        "Yiyeceği yaklaştırdı ancak ağzına götürmedi."
+      ]
+    },
+    {
+      "group": "Beslenme",
+      "name": "Yutma ve sıvı",
+      "terms": [
+        "yut",
+        "su teklif",
+        "su iç",
+        "bardak",
+        "pipet"
+      ],
+      "fields": [
+        "sunuldu mu",
+        "alım",
+        "gözlendi mi",
+        "kaynak"
+      ],
+      "ask": "Gözlenen eylem ile bilinmeyen bölüm hangileri?",
+      "limit": "Güvenli yutma, aspirasyon veya tanı sonucu üretme.",
+      "refs": [
+        "D6"
+      ],
+      "id": "K08",
+      "phrases": [
+        "Bardağı iki eliyle kavradı.",
+        "Yutma aşaması gözlenmedi."
+      ]
+    },
+    {
+      "group": "Okul",
+      "name": "Yazı ve kopyalama",
+      "terms": [
+        "yazı",
+        "yazarken",
+        "kopyala",
+        "sözcük",
+        "tahta",
+        "deftere geçir"
+      ],
+      "fields": [
+        "kopyalama veya dikte",
+        "örnek",
+        "adet",
+        "süre"
+      ],
+      "ask": "Modelin konumu ve yazı örneği kayıtlı mı?",
+      "limit": "Sözcük sayısından okunaklılık veya hız türetme.",
+      "refs": [
+        "D4",
+        "P8"
+      ],
+      "id": "K09",
+      "phrases": [
+        "Sözcüğü modelden kopyaladı.",
+        "Örneğe bakarak yazmaya başladı ancak satırı tamamlamadı."
+      ]
+    },
+    {
+      "group": "Okul",
+      "name": "Kalem kullanımı",
+      "terms": [
+        "kalem",
+        "boyama",
+        "çizgi",
+        "silgi"
+      ],
+      "fields": [
+        "araç",
+        "el",
+        "bırakma",
+        "yeniden alma"
+      ],
+      "ask": "Kalemi bıraktıktan sonra ne oldu?",
+      "limit": "Kalemi bırakmayı yorgunluk veya dikkat kaybı sayma.",
+      "refs": [
+        "D3",
+        "D4"
+      ],
+      "id": "K10",
+      "phrases": [
+        "Kalemi eline alıp çizime başladı.",
+        "Kalemi bir süre bıraktıktan sonra yeniden aldı."
+      ]
+    },
+    {
+      "group": "Okul",
+      "name": "İki elin görevi",
+      "terms": [
+        "kâğı",
+        "kağı",
+        "kagı",
+        "makas",
+        "sabitle",
+        "iki el"
+      ],
+      "fields": [
+        "sağ el",
+        "sol el",
+        "nesne",
+        "görev"
+      ],
+      "ask": "Her elin hangi işi yaptığı görüldü mü?",
+      "limit": "Kâğıdı tutan elden baskın el çıkarma.",
+      "refs": [
+        "D3",
+        "T7"
+      ],
+      "id": "K11",
+      "phrases": [
+        "Bir eliyle kâğıdı tutarken diğer eliyle kesti.",
+        "Kesme sırasında kâğıdı sabitlemek için yardım aldı."
+      ]
+    },
+    {
+      "group": "Okul",
+      "name": "Ders ve ödev",
+      "terms": [
+        "ödev",
+        "ders",
+        "sınıf",
+        "öğretmen"
+      ],
+      "fields": [
+        "ders",
+        "ortam",
+        "görevin parçası",
+        "kaynak"
+      ],
+      "ask": "Öğretmenin söylediğiyle doğrudan gözlem ayrıldı mı?",
+      "limit": "Tek görevden tüm okul başarısını yorumlama.",
+      "refs": [
+        "P8",
+        "G1"
+      ],
+      "id": "K12",
+      "phrases": [
+        "Ödevin ilk bölümünü tamamladı.",
+        "Etkinliğe başlamak için öğretmeninden ipucu istedi."
+      ]
+    },
+    {
+      "group": "Oyun",
+      "name": "Eşleştirme ve görsel görev",
+      "terms": [
+        "eşleştir",
+        "yapboz",
+        "puzzle",
+        "kart"
+      ],
+      "fields": [
+        "materyal",
+        "katılım süresi",
+        "doğruluk",
+        "ipucu"
+      ],
+      "ask": "Süre katılımı mı yoksa kesintisiz performansı mı gösteriyor?",
+      "limit": "Katılım süresini dikkat puanı veya başarı sayma.",
+      "refs": [
+        "T6",
+        "T9"
+      ],
+      "id": "K13",
+      "phrases": [
+        "Benzer şekilleri eşleştirdi.",
+        "Kartları inceledi ancak eşleştirmeye başlamadı."
+      ]
+    },
+    {
+      "group": "Oyun",
+      "name": "Akranla oyun",
+      "terms": [
+        "akran",
+        "sıra bekle",
+        "sırasını",
+        "ortak oyun",
+        "arkadaş"
+      ],
+      "fields": [
+        "oyun",
+        "kimle",
+        "başlatma",
+        "yanıt"
+      ],
+      "ask": "Katılımı başlatan ve sürdüren kimdi?",
+      "limit": "Bir sıra bekleme örneğinden sosyal beceri düzeyi verme.",
+      "refs": [
+        "T6",
+        "G4"
+      ],
+      "id": "K14",
+      "phrases": [
+        "Akranının hamlesi bitene kadar bekledi.",
+        "Arkadaşını oyuna davet etti."
+      ]
+    },
+    {
+      "group": "Oyun",
+      "name": "Seçim ve ilgi",
+      "terms": [
+        "seçti",
+        "seviyor",
+        "sevdiği",
+        "ilgi göster",
+        "tercih etti"
+      ],
+      "fields": [
+        "sunulan seçenek",
+        "seçim",
+        "bildiren",
+        "ortam"
+      ],
+      "ask": "Bu tercih çocuğa mı yoksa yetişkin beyanına mı ait?",
+      "limit": "Tek seçimi kalıcı tercih sayma.",
+      "refs": [
+        "P1",
+        "T6"
+      ],
+      "id": "K15",
+      "phrases": [
+        "Sunulan etkinliklerden birini seçti.",
+        "Seçenekler arasından farklı bir etkinlik istedi."
+      ]
+    },
+    {
+      "group": "Hareket",
+      "name": "Salıncak",
+      "terms": [
+        "salıncak",
+        "salıncağ",
+        "salland",
+        "platform",
+        "hamak"
+      ],
+      "fields": [
+        "ayak teması",
+        "hareket",
+        "başlatan",
+        "durma talebi"
+      ],
+      "ask": "Hareketi kim başlattı ve nasıl sonlandı?",
+      "limit": "Durma talebini vestibüler bozukluk veya tolerans hedefi sayma.",
+      "refs": [
+        "A1",
+        "A4",
+        "G3"
+      ],
+      "id": "K16",
+      "phrases": [
+        "Ayakları yere temas ederken salıncakta oturdu.",
+        "Salıncaktan inmek istediğini söyledi."
+      ]
+    },
+    {
+      "group": "Hareket",
+      "name": "Tek ayak ve denge",
+      "terms": [
+        "tek ayak",
+        "tek ayağ",
+        "dengesini",
+        "denge"
+      ],
+      "fields": [
+        "taraf",
+        "destek",
+        "yüzey",
+        "süre",
+        "deneme"
+      ],
+      "ask": "Destek ve ölçüm koşulları aynı mı?",
+      "limit": "Destekli ve desteksiz süreleri birleştirme.",
+      "refs": [
+        "A4",
+        "D5"
+      ],
+      "id": "K17",
+      "phrases": [
+        "Tek ayak üzerinde desteksiz durdu.",
+        "Tek ayakta dururken el desteği aldı."
+      ]
+    },
+    {
+      "group": "Hareket",
+      "name": "Oturma ve gövde",
+      "terms": [
+        "oturdu",
+        "oturma",
+        "gövde",
+        "postür",
+        "prone",
+        "supin"
+      ],
+      "fields": [
+        "pozisyon",
+        "dayanak",
+        "görev",
+        "süre"
+      ],
+      "ask": "Gövde veya ayak desteği kaydedildi mi?",
+      "limit": "Bir oturuştan kas tonusu ya da kuvvet çıkarma.",
+      "refs": [
+        "D5",
+        "A6"
+      ],
+      "id": "K18",
+      "phrases": [
+        "Otururken sırtını arkalığa yasladı.",
+        "Etkinlik sırasında oturma pozisyonunu değiştirdi."
+      ]
+    },
+    {
+      "group": "Hareket",
+      "name": "Yer değiştirme",
+      "terms": [
+        "merdiven",
+        "zıpla",
+        "koştu",
+        "yürüd",
+        "parkur",
+        "atladı"
+      ],
+      "fields": [
+        "yüzey",
+        "yön",
+        "destek",
+        "işlem sırası"
+      ],
+      "ask": "Yardım, korkuluk ve sözel ipucu ayrı mı?",
+      "limit": "Tek başarısız denemeden motor bozukluk çıkarma.",
+      "refs": [
+        "P5",
+        "D5"
+      ],
+      "id": "K19",
+      "phrases": [
+        "Merdivenden inerken korkuluğu tuttu.",
+        "Parkuru tamamlamadan durdu."
+      ]
+    },
+    {
+      "group": "Hareket",
+      "name": "Taklit ve sıralama",
+      "terms": [
+        "taklit",
+        "basamaklı",
+        "ardışık",
+        "sıralama",
+        "hareket dizisi",
+        "aynı sırayla"
+      ],
+      "fields": [
+        "model",
+        "adım sayısı",
+        "ipucu",
+        "tekrar"
+      ],
+      "ask": "Model verildi mi, görev daha önce biliniyor muydu?",
+      "limit": "Tek hareketten dispraksi tanımlama.",
+      "refs": [
+        "A3",
+        "T7"
+      ],
+      "id": "K20",
+      "phrases": [
+        "Gösterilen hareketleri aynı sırayla yaptı.",
+        "İlk hareketin yeniden gösterilmesini istedi."
+      ]
+    },
+    {
+      "group": "Hareket",
+      "name": "Top ve iki taraflı koordinasyon",
+      "terms": [
+        "topu",
+        "topla oyn",
+        "iki eli",
+        "orta hat"
+      ],
+      "fields": [
+        "araç",
+        "mesafe",
+        "el kullanımı",
+        "deneme"
+      ],
+      "ask": "Atma ve yakalama ayrı kaydedildi mi?",
+      "limit": "Tek yakalamadan koordinasyon seviyesi belirleme.",
+      "refs": [
+        "T7",
+        "A6"
+      ],
+      "id": "K21",
+      "phrases": [
+        "Topu iki eliyle yakaladı.",
+        "Topu atmak için bir elinden diğerine geçirdi."
+      ]
+    },
+    {
+      "group": "Duyusal bağlam",
+      "name": "Doku ve dokunma",
+      "terms": [
+        "dokun",
+        "hamur",
+        "kumla",
+        "kumaş",
+        "etiket"
+      ],
+      "fields": [
+        "uyaran",
+        "teması başlatan",
+        "görülen eylem"
+      ],
+      "ask": "Çocuk kendisi mi dokundu, temas dışarıdan mı geldi?",
+      "limit": "Dokunmayı veya çekilmeyi doğrudan savunma olarak adlandırma.",
+      "refs": [
+        "A5",
+        "A1"
+      ],
+      "id": "K22",
+      "phrases": [
+        "Malzemeye parmak uçlarıyla dokundu.",
+        "Temasın ardından elini geri çekti."
+      ]
+    },
+    {
+      "group": "Duyusal bağlam",
+      "name": "Ses",
+      "terms": [
+        "kulak",
+        "ses",
+        "gürültü",
+        "zil"
+      ],
+      "fields": [
+        "ses kaynağı",
+        "ortam",
+        "eylem",
+        "beyan"
+      ],
+      "ask": "Sesin ardından tam olarak ne kaydedildi?",
+      "limit": "Kulak kapamadan işitme veya duyusal tanı üretme.",
+      "refs": [
+        "A1",
+        "P5"
+      ],
+      "id": "K23",
+      "phrases": [
+        "Sesin geldiği yöne döndü.",
+        "Zil çalınca ellerini kulaklarına götürdü."
+      ]
+    },
+    {
+      "group": "Duyusal bağlam",
+      "name": "Görsel çevre",
+      "terms": [
+        "ışık",
+        "parlak",
+        "ekran",
+        "göz takib"
+      ],
+      "fields": [
+        "uyaran",
+        "ortam",
+        "yönelme",
+        "beyan"
+      ],
+      "ask": "Gözlenen hareket ile kişinin açıklaması ayrı mı?",
+      "limit": "Işıkla ilişkili tek davranışı görme sorunu sayma.",
+      "refs": [
+        "P5",
+        "A1"
+      ],
+      "id": "K24",
+      "phrases": [
+        "Hareketli nesneyi bakışlarıyla izledi.",
+        "Işık açıldığında yüzünü çevirdi."
+      ]
+    },
+    {
+      "group": "Duyusal bağlam",
+      "name": "Kuvvet ve nesne kullanımı",
+      "terms": [
+        "bastır",
+        "sıktı",
+        "itti",
+        "taşıdı",
+        "ipi çek"
+      ],
+      "fields": [
+        "nesne",
+        "eylem",
+        "görülen sonuç",
+        "tekrar"
+      ],
+      "ask": "Uygulanan kuvvet ölçüldü mü yoksa yalnız sonuç mu görüldü?",
+      "limit": "Kuvvetli eylemi proprioseptif arayış olarak etiketleme.",
+      "refs": [
+        "A4",
+        "A1"
+      ],
+      "id": "K25",
+      "phrases": [
+        "Nesneyi iki eliyle itti.",
+        "Taşıdığı kutuyu yere bıraktı."
+      ]
+    },
+    {
+      "group": "Rutin",
+      "name": "Uyku",
+      "terms": [
+        "uyku",
+        "uyudu",
+        "uyandı",
+        "yatma",
+        "uyuma"
+      ],
+      "fields": [
+        "bilgi veren",
+        "dönem",
+        "uykuya geçiş",
+        "uyanma"
+      ],
+      "ask": "Hangi geceler ve kimin kaydı kullanıldı?",
+      "limit": "Uyku düzeninden duyusal neden veya tanı çıkarma.",
+      "refs": [
+        "D7",
+        "T5"
+      ],
+      "id": "K26",
+      "phrases": [
+        "Uyku saatini kendisi kaydetti.",
+        "Gece uyanmalarının süresi kaydedilmedi."
+      ]
+    },
+    {
+      "group": "Rutin",
+      "name": "Geçişler",
+      "terms": [
+        "geçiş",
+        "etkinlik değiş",
+        "oyunu bitir",
+        "ara verdi"
+      ],
+      "fields": [
+        "önceki iş",
+        "sonraki iş",
+        "ipucu",
+        "yanıt"
+      ],
+      "ask": "Geçiş öncesi ve sonrası gözlenenler neler?",
+      "limit": "Ara vermeyi karşı gelme olarak niteleme.",
+      "refs": [
+        "P5",
+        "T6"
+      ],
+      "id": "K27",
+      "phrases": [
+        "İlk etkinliğin ardından diğerine geçti.",
+        "Etkinliği değiştirmeden önce ek süre istedi."
+      ]
+    },
+    {
+      "group": "Rutin",
+      "name": "Durma ve iletişim",
+      "terms": [
+        "“dur”",
+        "dur dedi",
+        "durdur",
+        "kabul etmedi",
+        "istemedi",
+        "reddet"
+      ],
+      "fields": [
+        "özgün söz",
+        "karar",
+        "yanıt",
+        "sonraki adım"
+      ],
+      "ask": "Durma talebine verilen yanıt kaydedildi mi?",
+      "limit": "Reddetmeyi aşılması gereken hedefe dönüştürme.",
+      "refs": [
+        "P1",
+        "G1"
+      ],
+      "id": "K28",
+      "phrases": [
+        "Durma talebinin ardından etkinlik sonlandırıldı.",
+        "İkinci denemeyi kabul etmedi."
+      ]
+    },
+    {
+      "group": "Belgeleme",
+      "name": "Yardım koşulu",
+      "terms": [
+        "yardım",
+        "desteği",
+        "destekli",
+        "desteksiz",
+        "ipucu",
+        "bağımsız"
+      ],
+      "fields": [
+        "tür",
+        "miktar",
+        "veren",
+        "istenen veya alınan"
+      ],
+      "ask": "Yardım istendi mi, sağlandı mı?",
+      "limit": "Yardım veren kişiyi veya yardım düzeyini uydurma.",
+      "refs": [
+        "P3",
+        "P5"
+      ],
+      "id": "K29",
+      "phrases": [
+        "Yardım istedi.",
+        "Sözel ipucunun ardından görevi tamamladı."
+      ]
+    },
+    {
+      "group": "Belgeleme",
+      "name": "Beyan ve belirsizlik",
+      "terms": [
+        "söyledi",
+        "söylemedi",
+        "belirtti",
+        "bildirdi",
+        "bildirmedi",
+        "gözlenmedi",
+        "bilinmiyor"
+      ],
+      "fields": [
+        "aktaran",
+        "olumsuzluğun kapsamı",
+        "zaman",
+        "ortam"
+      ],
+      "ask": "Hangi bilgi bilinmiyor, hangisi açıkça reddedildi?",
+      "limit": "Bildirmemeyi yaşamadığını ifade etmeye çevirme.",
+      "refs": [
+        "P6",
+        "A6"
+      ],
+      "id": "K30",
+      "phrases": [
+        "Konuyla ilgili bir açıklama yapmadı.",
+        "Bu bilgi doğrudan gözlemle doğrulanmadı."
+      ]
+    },
+    {
+      "group": "Belgeleme",
+      "name": "Ölçü ve tekrar",
+      "terms": [
+        "saniye",
+        "dakika",
+        "deneme",
+        "kez",
+        "puan",
+        "tekrar"
+      ],
+      "fields": [
+        "değer",
+        "birim",
+        "koşul",
+        "sıra",
+        "tarih"
+      ],
+      "ask": "İlk ve son ölçüm karşılaştırılabilir mi?",
+      "limit": "Süreyi kesintisiz sayma veya denenmeyene sıfır yazma.",
+      "refs": [
+        "G2",
+        "P4"
+      ],
+      "id": "K31",
+      "phrases": [
+        "İlk denemede süre tutuldu.",
+        "Sonraki deneme yapılmadı."
+      ]
+    },
+    {
+      "group": "Belgeleme",
+      "name": "Test ve araç",
+      "terms": [
+        "test",
+        "ölçek",
+        "profili",
+        "envanter",
+        "değerlendirme aracı"
+      ],
+      "fields": [
+        "araç",
+        "sürüm",
+        "uygulama durumu",
+        "raporlanan puan"
+      ],
+      "ask": "Test gerçekten uygulanmış mı ve yorum kime ait?",
+      "limit": "Norm tablosu olmadan puan dönüştürme.",
+      "refs": [
+        "A3",
+        "A9"
+      ],
+      "id": "K32",
+      "phrases": [
+        "Değerlendirme formunu aile doldurdu.",
+        "Standart test uygulanmadı."
+      ]
+    },
+    {
+      "group": "Belgeleme",
+      "name": "Öncelik ve hedef",
+      "terms": [
+        "önceli",
+        "hedef",
+        "istiyor",
+        "amaç"
+      ],
+      "fields": [
+        "öncelik sahibi",
+        "etkinlik",
+        "başlangıç",
+        "ölçüt",
+        "izlem tarihi"
+      ],
+      "ask": "Çocuk ve ailenin önceliği ayrı ayrı biliniyor mu?",
+      "limit": "Aile isteğini çocukla kararlaştırılmış hedef olarak yazma.",
+      "refs": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "id": "K33",
+      "phrases": [
+        "Çocuk öncelik verdiği etkinliği belirtti.",
+        "Hedef konusunda henüz ortak karar alınmadı."
+      ]
+    },
+    {
+      "id": "K34",
+      "group": "Günlük yaşam",
+      "name": "Çorap",
+      "terms": [
+        "çorab",
+        "çorap",
+        "topuğu"
+      ],
+      "ask": "Topuk kısmını nasıl hizaladı?",
+      "limit": "Tek bir giysiden tüm öz bakım rutinine genelleme yapma.",
+      "refs": [
+        "D2",
+        "P5",
+        "N1"
+      ],
+      "fields": [
+        "giysi",
+        "basamak",
+        "yardım"
+      ],
+      "phrases": [
+        "Çorabı parmaklarına geçirdi.",
+        "Çorabın topuk kısmını düzeltmek için yardım aldı."
+      ]
+    },
+    {
+      "id": "K35",
+      "group": "Günlük yaşam",
+      "name": "Bağcık",
+      "terms": [
+        "bağcık",
+        "bağcığ",
+        "fiyonk",
+        "ayakkabı bağı",
+        "ayakkabısının bağ",
+        "ayakkabı bağla",
+        "ayakkabı ipi"
+      ],
+      "ask": "Düğüm ve fiyonk ayrı gözlendi mi?",
+      "limit": "Tek bir giysiden tüm öz bakım rutinine genelleme yapma.",
+      "refs": [
+        "D2",
+        "P5",
+        "N1"
+      ],
+      "fields": [
+        "giysi",
+        "basamak",
+        "yardım"
+      ],
+      "phrases": [
+        "Bağcıkları çaprazladı.",
+        "İlk düğümü attı ancak fiyonk yapmadı."
+      ]
+    },
+    {
+      "id": "K36",
+      "group": "Günlük yaşam",
+      "name": "Ayakkabı yönü",
+      "terms": [
+        "sağ ayakkabı",
+        "sol ayakkabı",
+        "ayakkabısını",
+        "botunu",
+        "ayakkabının yönü"
+      ],
+      "ask": "Eşini bulma ve giyme nasıl ayrıldı?",
+      "limit": "Tek bir giysiden tüm öz bakım rutinine genelleme yapma.",
+      "refs": [
+        "D2",
+        "P5",
+        "N1"
+      ],
+      "fields": [
+        "giysi",
+        "basamak",
+        "yardım"
+      ],
+      "phrases": [
+        "Ayakkabılarını yan yana yerleştirdi.",
+        "Ayakkabılarını giydikten sonra yerlerini değiştirdi."
+      ]
+    },
+    {
+      "id": "K37",
+      "group": "Günlük yaşam",
+      "name": "Cırt bant",
+      "terms": [
+        "cırt",
+        "velkro"
+      ],
+      "ask": "Bandı kaldırma ve sabitleme nasıl gerçekleşti?",
+      "limit": "Tek bir giysiden tüm öz bakım rutinine genelleme yapma.",
+      "refs": [
+        "D2",
+        "P5",
+        "N1"
+      ],
+      "fields": [
+        "giysi",
+        "basamak",
+        "yardım"
+      ],
+      "phrases": [
+        "Cırt bandı açtı.",
+        "Bandı kapattıktan sonra tekrar ayarladı."
+      ]
+    },
+    {
+      "id": "K38",
+      "group": "Günlük yaşam",
+      "name": "Mont kolları",
+      "terms": [
+        "montun kol",
+        "montunun kol",
+        "kolunu geçir"
+      ],
+      "ask": "İkinci kolu geçirmede yardım oldu mu?",
+      "limit": "Tek bir giysiden tüm öz bakım rutinine genelleme yapma.",
+      "refs": [
+        "D2",
+        "P5",
+        "N1"
+      ],
+      "fields": [
+        "giysi",
+        "basamak",
+        "yardım"
+      ],
+      "phrases": [
+        "Montun ilk kolunu kendi geçirdi.",
+        "İkinci kolunu geçirmek için montun tutulmasını istedi."
+      ]
+    },
+    {
+      "id": "K39",
+      "group": "Günlük yaşam",
+      "name": "Baş üstünden giyme",
+      "terms": [
+        "tişört",
+        "başından geçir",
+        "kazak"
+      ],
+      "ask": "Baş ve kollar hangi sırayla geçti?",
+      "limit": "Tek bir giysiden tüm öz bakım rutinine genelleme yapma.",
+      "refs": [
+        "D2",
+        "P5",
+        "N1"
+      ],
+      "fields": [
+        "giysi",
+        "basamak",
+        "yardım"
+      ],
+      "phrases": [
+        "Tişörtü başından geçirdi.",
+        "Kollarını geçirmek için yönlendirme aldı."
+      ]
+    },
+    {
+      "id": "K40",
+      "group": "Günlük yaşam",
+      "name": "Giysinin yönü",
+      "terms": [
+        "ters giy",
+        "giysinin önü",
+        "önünü arkasını"
+      ],
+      "ask": "Giysinin yönünü belirlemek için hangi işareti kullandı?",
+      "limit": "Tek bir giysiden tüm öz bakım rutinine genelleme yapma.",
+      "refs": [
+        "D2",
+        "P5",
+        "N1"
+      ],
+      "fields": [
+        "giysi",
+        "basamak",
+        "yardım"
+      ],
+      "phrases": [
+        "Giysinin önünü kontrol etti.",
+        "Giysiyi ters giydi ve ardından düzeltti."
+      ]
+    },
+    {
+      "id": "K41",
+      "group": "Günlük yaşam",
+      "name": "Çıtçıt",
+      "terms": [
+        "çıtçıt",
+        "çıt çıt"
+      ],
+      "ask": "Karşılıklı parçaları hizaladı mı?",
+      "limit": "Tek bir giysiden tüm öz bakım rutinine genelleme yapma.",
+      "refs": [
+        "D2",
+        "P5",
+        "N1"
+      ],
+      "fields": [
+        "giysi",
+        "basamak",
+        "yardım"
+      ],
+      "phrases": [
+        "Çıtçıtın iki parçasını bir araya getirdi.",
+        "Çıtçıtı iki eliyle açtı."
+      ]
+    },
+    {
+      "id": "K42",
+      "group": "Günlük yaşam",
+      "name": "Kemer",
+      "terms": [
+        "kemer",
+        "toka deliği"
+      ],
+      "ask": "Kemer hangi basamakta destek gerektirdi?",
+      "limit": "Tek bir giysiden tüm öz bakım rutinine genelleme yapma.",
+      "refs": [
+        "D2",
+        "P5",
+        "N1"
+      ],
+      "fields": [
+        "giysi",
+        "basamak",
+        "yardım"
+      ],
+      "phrases": [
+        "Kemeri köprüden geçirdi.",
+        "Tokayı kapatmak için yardım istedi."
+      ]
+    },
+    {
+      "id": "K43",
+      "group": "Günlük yaşam",
+      "name": "Eldiven",
+      "terms": [
+        "eldiven"
+      ],
+      "ask": "Parmakları hangi sırayla yerleştirdi?",
+      "limit": "Tek bir giysiden tüm öz bakım rutinine genelleme yapma.",
+      "refs": [
+        "D2",
+        "P5",
+        "N1"
+      ],
+      "fields": [
+        "giysi",
+        "basamak",
+        "yardım"
+      ],
+      "phrases": [
+        "Eldiveni eline geçirdi.",
+        "Başparmak bölümünü bulurken destek aldı."
+      ]
+    },
+    {
+      "id": "K44",
+      "group": "Günlük yaşam",
+      "name": "Pantolon",
+      "terms": [
+        "pantolon",
+        "şortunu"
+      ],
+      "ask": "Giysiyi yukarı çekerken hangi konumdaydı?",
+      "limit": "Tek bir giysiden tüm öz bakım rutinine genelleme yapma.",
+      "refs": [
+        "D2",
+        "P5",
+        "N1"
+      ],
+      "fields": [
+        "giysi",
+        "basamak",
+        "yardım"
+      ],
+      "phrases": [
+        "Otururken paçaları ayaklarından geçirdi.",
+        "Pantolonu beline kadar çekti."
+      ]
+    },
+    {
+      "id": "K45",
+      "group": "Günlük yaşam",
+      "name": "Giysi katlama",
+      "terms": [
+        "katladı",
+        "katlama",
+        "katlay"
+      ],
+      "ask": "Katlanan giysi ve kullanılan yüzey neydi?",
+      "limit": "Tek bir giysiden tüm öz bakım rutinine genelleme yapma.",
+      "refs": [
+        "D2",
+        "P5",
+        "N1"
+      ],
+      "fields": [
+        "giysi",
+        "basamak",
+        "yardım"
+      ],
+      "phrases": [
+        "Giysiyi düz bir yüzeye serdi.",
+        "Kenarları üst üste getirerek katladı."
+      ]
+    },
+    {
+      "id": "K46",
+      "group": "Günlük yaşam",
+      "name": "Giysi seçimi",
+      "terms": [
+        "kıyafet",
+        "giysi seç",
+        "giysisini seç"
+      ],
+      "ask": "Seçenekleri kim sundu?",
+      "limit": "Tek bir giysiden tüm öz bakım rutinine genelleme yapma.",
+      "refs": [
+        "D2",
+        "P5",
+        "N1"
+      ],
+      "fields": [
+        "giysi",
+        "basamak",
+        "yardım"
+      ],
+      "phrases": [
+        "Giymek istediği kıyafeti gösterdi.",
+        "Sunulan kıyafetlerden başka birini istedi."
+      ]
+    },
+    {
+      "id": "K47",
+      "group": "Öz bakım",
+      "name": "Musluk",
+      "terms": [
+        "musluk",
+        "musluğ"
+      ],
+      "ask": "Suyu açma ve kapama ayrı gözlendi mi?",
+      "limit": "Adımların sırası ve destek belirtilmeden bağımsızlık düzeyi verme.",
+      "refs": [
+        "P7",
+        "N1",
+        "N2"
+      ],
+      "fields": [
+        "rutin",
+        "araç",
+        "adım",
+        "ipucu"
+      ],
+      "phrases": [
+        "Musluğu kendisi açtı.",
+        "Hatırlatma üzerine musluğu kapattı."
+      ]
+    },
+    {
+      "id": "K48",
+      "group": "Öz bakım",
+      "name": "Sabun kullanımı",
+      "terms": [
+        "sabun",
+        "köpürt"
+      ],
+      "ask": "Sabunu almak için yardım istedi mi?",
+      "limit": "Adımların sırası ve destek belirtilmeden bağımsızlık düzeyi verme.",
+      "refs": [
+        "P7",
+        "N1",
+        "N2"
+      ],
+      "fields": [
+        "rutin",
+        "araç",
+        "adım",
+        "ipucu"
+      ],
+      "phrases": [
+        "Sıvı sabunun pompasına bastı.",
+        "Ellerini birbirine sürterek köpürttü."
+      ]
+    },
+    {
+      "id": "K49",
+      "group": "Öz bakım",
+      "name": "Kurulanma",
+      "terms": [
+        "havlu",
+        "kurula"
+      ],
+      "ask": "Havlu ulaşabileceği yerde miydi?",
+      "limit": "Adımların sırası ve destek belirtilmeden bağımsızlık düzeyi verme.",
+      "refs": [
+        "P7",
+        "N1",
+        "N2"
+      ],
+      "fields": [
+        "rutin",
+        "araç",
+        "adım",
+        "ipucu"
+      ],
+      "phrases": [
+        "Havluyu askıdan aldı.",
+        "Kurulandıktan sonra havluyu yerine astı."
+      ]
+    },
+    {
+      "id": "K50",
+      "group": "Öz bakım",
+      "name": "Diş macunu",
+      "terms": [
+        "macun",
+        "diş fırçasına"
+      ],
+      "ask": "Kapağı açma ve sıkma nasıl gerçekleşti?",
+      "limit": "Adımların sırası ve destek belirtilmeden bağımsızlık düzeyi verme.",
+      "refs": [
+        "P7",
+        "N1",
+        "N2"
+      ],
+      "fields": [
+        "rutin",
+        "araç",
+        "adım",
+        "ipucu"
+      ],
+      "phrases": [
+        "Macunun kapağını çevirdi.",
+        "Macunu fırçaya sıkmak için yardım istedi."
+      ]
+    },
+    {
+      "id": "K51",
+      "group": "Öz bakım",
+      "name": "Diş fırçalama",
+      "terms": [
+        "dişlerini",
+        "diş fırçala"
+      ],
+      "ask": "Fırçalamayı kim başlattı ve bitirdi?",
+      "limit": "Adımların sırası ve destek belirtilmeden bağımsızlık düzeyi verme.",
+      "refs": [
+        "P7",
+        "N1",
+        "N2"
+      ],
+      "fields": [
+        "rutin",
+        "araç",
+        "adım",
+        "ipucu"
+      ],
+      "phrases": [
+        "Dişlerini fırçalamaya başladı.",
+        "Fırçalamaya ara vermek istedi."
+      ]
+    },
+    {
+      "id": "K52",
+      "group": "Öz bakım",
+      "name": "Saç bakımı",
+      "terms": [
+        "tarak",
+        "tarağ",
+        "saçını",
+        "saçını tara",
+        "taran",
+        "tararken",
+        "tarama",
+        "taradı"
+      ],
+      "ask": "Taramayı kim yaptı?",
+      "limit": "Adımların sırası ve destek belirtilmeden bağımsızlık düzeyi verme.",
+      "refs": [
+        "P7",
+        "N1",
+        "N2"
+      ],
+      "fields": [
+        "rutin",
+        "araç",
+        "adım",
+        "ipucu"
+      ],
+      "phrases": [
+        "Tarağı eline aldı.",
+        "Saçının ön bölümünü kendisi taradı."
+      ]
+    },
+    {
+      "id": "K53",
+      "group": "Öz bakım",
+      "name": "Yüz yıkama",
+      "terms": [
+        "yüzünü yıka",
+        "yüzüne su"
+      ],
+      "ask": "Suyla teması kim başlattı?",
+      "limit": "Adımların sırası ve destek belirtilmeden bağımsızlık düzeyi verme.",
+      "refs": [
+        "P7",
+        "N1",
+        "N2"
+      ],
+      "fields": [
+        "rutin",
+        "araç",
+        "adım",
+        "ipucu"
+      ],
+      "phrases": [
+        "Avuçlarına su aldı.",
+        "Yüzünü nemli bezle sildi."
+      ]
+    },
+    {
+      "id": "K54",
+      "group": "Öz bakım",
+      "name": "Banyo rutini",
+      "terms": [
+        "duş",
+        "banyo",
+        "şampuan"
+      ],
+      "ask": "Hangi bölüm birebir gözlendi?",
+      "limit": "Adımların sırası ve destek belirtilmeden bağımsızlık düzeyi verme.",
+      "refs": [
+        "P7",
+        "N1",
+        "N2"
+      ],
+      "fields": [
+        "rutin",
+        "araç",
+        "adım",
+        "ipucu"
+      ],
+      "phrases": [
+        "Banyo için havlusunu hazırladı.",
+        "Saçının yıkanmasına ara verilmesini istedi."
+      ]
+    },
+    {
+      "id": "K55",
+      "group": "Öz bakım",
+      "name": "Burun temizliği",
+      "terms": [
+        "mendil",
+        "burnunu"
+      ],
+      "ask": "İpucu verildi mi?",
+      "limit": "Adımların sırası ve destek belirtilmeden bağımsızlık düzeyi verme.",
+      "refs": [
+        "P7",
+        "N1",
+        "N2"
+      ],
+      "fields": [
+        "rutin",
+        "araç",
+        "adım",
+        "ipucu"
+      ],
+      "phrases": [
+        "Mendili kutudan aldı.",
+        "Kullandığı mendili çöpe attı."
+      ]
+    },
+    {
+      "id": "K56",
+      "group": "Öz bakım",
+      "name": "Tuvalet ihtiyacını iletme",
+      "terms": [
+        "tuvalet ihtiya",
+        "tuvalete git",
+        "lazımlığa git",
+        "tuvaleti geldi",
+        "tuvalet kartı",
+        "tuvalete ihtiyaç"
+      ],
+      "ask": "İhtiyaç nasıl ifade edildi?",
+      "limit": "Adımların sırası ve destek belirtilmeden bağımsızlık düzeyi verme.",
+      "refs": [
+        "P7",
+        "N1",
+        "N2"
+      ],
+      "fields": [
+        "rutin",
+        "araç",
+        "adım",
+        "ipucu"
+      ],
+      "phrases": [
+        "Tuvalete gitmek istediğini söyledi.",
+        "Tuvalet kartını gösterdi."
+      ]
+    },
+    {
+      "id": "K57",
+      "group": "Öz bakım",
+      "name": "Tuvalette giysi",
+      "terms": [
+        "tuvalette",
+        "tuvalet sonrası"
+      ],
+      "ask": "Giysi yönetiminde hangi adım kaydedildi?",
+      "limit": "Adımların sırası ve destek belirtilmeden bağımsızlık düzeyi verme.",
+      "refs": [
+        "P7",
+        "N1",
+        "N2"
+      ],
+      "fields": [
+        "rutin",
+        "araç",
+        "adım",
+        "ipucu"
+      ],
+      "phrases": [
+        "Tuvalet sonrasında giysisini düzeltti.",
+        "Giysi yönetimi için yardım istedi."
+      ]
+    },
+    {
+      "id": "K58",
+      "group": "Öz bakım",
+      "name": "Bakım malzemelerini hazırlama",
+      "terms": [
+        "bakım çanta",
+        "banyo malzeme"
+      ],
+      "ask": "Malzemeleri nasıl seçti?",
+      "limit": "Adımların sırası ve destek belirtilmeden bağımsızlık düzeyi verme.",
+      "refs": [
+        "P7",
+        "N1",
+        "N2"
+      ],
+      "fields": [
+        "rutin",
+        "araç",
+        "adım",
+        "ipucu"
+      ],
+      "phrases": [
+        "Bakım çantasını açtı.",
+        "Kullanacağı malzemeleri tezgâha dizdi."
+      ]
+    },
+    {
+      "id": "K59",
+      "group": "Öz bakım",
+      "name": "Ayna kullanımı",
+      "terms": [
+        "ayna",
+        "aynaya"
+      ],
+      "ask": "Ayna hangi görev sırasında kullanıldı?",
+      "limit": "Adımların sırası ve destek belirtilmeden bağımsızlık düzeyi verme.",
+      "refs": [
+        "P7",
+        "N1",
+        "N2"
+      ],
+      "fields": [
+        "rutin",
+        "araç",
+        "adım",
+        "ipucu"
+      ],
+      "phrases": [
+        "Yüzünü kontrol etmek için aynaya baktı.",
+        "Ayna karşısında saçını düzeltti."
+      ]
+    },
+    {
+      "id": "K60",
+      "group": "Beslenme",
+      "name": "Kaşık",
+      "terms": [
+        "kaşık",
+        "kaşığ"
+      ],
+      "ask": "Doldurma ve taşıma basamaklarından hangisi gözlendi?",
+      "limit": "Yutma güvenliği, duyusal neden veya diyet hakkında otomatik sonuç üretme.",
+      "refs": [
+        "D6",
+        "T4"
+      ],
+      "fields": [
+        "sunum",
+        "eylem",
+        "ortam",
+        "kaynak"
+      ],
+      "phrases": [
+        "Kaşığı kâseye daldırdı.",
+        "Dolu kaşığı ağzına götürdü."
+      ]
+    },
+    {
+      "id": "K61",
+      "group": "Beslenme",
+      "name": "Çatal",
+      "terms": [
+        "çatal"
+      ],
+      "ask": "Çatal nasıl tutuldu ve kullanıldı?",
+      "limit": "Yutma güvenliği, duyusal neden veya diyet hakkında otomatik sonuç üretme.",
+      "refs": [
+        "D6",
+        "T4"
+      ],
+      "fields": [
+        "sunum",
+        "eylem",
+        "ortam",
+        "kaynak"
+      ],
+      "phrases": [
+        "Çatalla yiyeceği sabitledi.",
+        "Çatalı tabağın yanına bıraktı."
+      ]
+    },
+    {
+      "id": "K62",
+      "group": "Beslenme",
+      "name": "Bardaktan içme",
+      "terms": [
+        "bardak",
+        "bardağ"
+      ],
+      "ask": "Bardağı tutan ve kaldıran kişi kimdi?",
+      "limit": "Yutma güvenliği, duyusal neden veya diyet hakkında otomatik sonuç üretme.",
+      "refs": [
+        "D6",
+        "T4"
+      ],
+      "fields": [
+        "sunum",
+        "eylem",
+        "ortam",
+        "kaynak"
+      ],
+      "phrases": [
+        "Bardağı kulpundan tuttu.",
+        "Bardağı kaldırıp tekrar masaya bıraktı."
+      ]
+    },
+    {
+      "id": "K63",
+      "group": "Beslenme",
+      "name": "Pipet",
+      "terms": [
+        "pipet"
+      ],
+      "ask": "Sıvı alımı gerçekten görüldü mü?",
+      "limit": "Yutma güvenliği, duyusal neden veya diyet hakkında otomatik sonuç üretme.",
+      "refs": [
+        "D6",
+        "T4"
+      ],
+      "fields": [
+        "sunum",
+        "eylem",
+        "ortam",
+        "kaynak"
+      ],
+      "phrases": [
+        "Pipeti bardağa yerleştirdi.",
+        "Pipeti dudaklarına yaklaştırdı."
+      ]
+    },
+    {
+      "id": "K64",
+      "group": "Beslenme",
+      "name": "Beslenme kutusu",
+      "terms": [
+        "beslenme çanta",
+        "beslenme kutu",
+        "sefer tası"
+      ],
+      "ask": "Kutunun hangi parçasını açtı?",
+      "limit": "Yutma güvenliği, duyusal neden veya diyet hakkında otomatik sonuç üretme.",
+      "refs": [
+        "D6",
+        "T4"
+      ],
+      "fields": [
+        "sunum",
+        "eylem",
+        "ortam",
+        "kaynak"
+      ],
+      "phrases": [
+        "Beslenme kutusunun mandalını kaldırdı.",
+        "Kutunun kapağını açmak için yardım istedi."
+      ]
+    },
+    {
+      "id": "K65",
+      "group": "Beslenme",
+      "name": "Ambalaj",
+      "terms": [
+        "ambalaj",
+        "paketini",
+        "paketi aç"
+      ],
+      "ask": "Açma işlemini kim başlattı?",
+      "limit": "Yutma güvenliği, duyusal neden veya diyet hakkında otomatik sonuç üretme.",
+      "refs": [
+        "D6",
+        "T4"
+      ],
+      "fields": [
+        "sunum",
+        "eylem",
+        "ortam",
+        "kaynak"
+      ],
+      "phrases": [
+        "Paketin kenarını iki eliyle tuttu.",
+        "Önceden açılmış paketin kalanını ayırdı."
+      ]
+    },
+    {
+      "id": "K66",
+      "group": "Beslenme",
+      "name": "Koku ile etkileşim",
+      "terms": [
+        "kokladı",
+        "kokla",
+        "koku"
+      ],
+      "ask": "Koklamanın ardından ne yaptı?",
+      "limit": "Yutma güvenliği, duyusal neden veya diyet hakkında otomatik sonuç üretme.",
+      "refs": [
+        "D6",
+        "T4"
+      ],
+      "fields": [
+        "sunum",
+        "eylem",
+        "ortam",
+        "kaynak"
+      ],
+      "phrases": [
+        "Yiyeceği burnuna yaklaştırdı.",
+        "Kokladıktan sonra tabağı uzaklaştırdı."
+      ]
+    },
+    {
+      "id": "K67",
+      "group": "Beslenme",
+      "name": "Yiyecek sunumu",
+      "terms": [
+        "sunuldu",
+        "teklif edil",
+        "ikram"
+      ],
+      "ask": "Hangi seçenek gerçekten sunuldu?",
+      "limit": "Yutma güvenliği, duyusal neden veya diyet hakkında otomatik sonuç üretme.",
+      "refs": [
+        "D6",
+        "T4"
+      ],
+      "fields": [
+        "sunum",
+        "eylem",
+        "ortam",
+        "kaynak"
+      ],
+      "phrases": [
+        "Yiyecekler ayrı tabaklarda sunuldu.",
+        "İkinci bir seçenek sunulmadı."
+      ]
+    },
+    {
+      "id": "K68",
+      "group": "Beslenme",
+      "name": "El ile alma",
+      "terms": [
+        "eliyle aldı",
+        "parmaklarıyla aldı",
+        "lokma"
+      ],
+      "ask": "Almak ve yemek ayrı görüldü mü?",
+      "limit": "Yutma güvenliği, duyusal neden veya diyet hakkında otomatik sonuç üretme.",
+      "refs": [
+        "D6",
+        "T4"
+      ],
+      "fields": [
+        "sunum",
+        "eylem",
+        "ortam",
+        "kaynak"
+      ],
+      "phrases": [
+        "Yiyeceği parmaklarıyla aldı.",
+        "Elindeki parçayı tabağa geri bıraktı."
+      ]
+    },
+    {
+      "id": "K69",
+      "group": "Beslenme",
+      "name": "Meyve ve sebze",
+      "terms": [
+        "elma",
+        "armut",
+        "havuç",
+        "salatalık"
+      ],
+      "ask": "Besinin hazırlanma biçimi kaydedildi mi?",
+      "limit": "Yutma güvenliği, duyusal neden veya diyet hakkında otomatik sonuç üretme.",
+      "refs": [
+        "D6",
+        "T4"
+      ],
+      "fields": [
+        "sunum",
+        "eylem",
+        "ortam",
+        "kaynak"
+      ],
+      "phrases": [
+        "Meyve dilimini elinde tuttu.",
+        "Sebzeyi tabağının kenarına taşıdı."
+      ]
+    },
+    {
+      "id": "K70",
+      "group": "Beslenme",
+      "name": "Öğün süresi",
+      "terms": [
+        "masada kaldı",
+        "öğün süresi",
+        "sofrada"
+      ],
+      "ask": "Oturma süresi mi, yeme süresi mi ölçüldü?",
+      "limit": "Yutma güvenliği, duyusal neden veya diyet hakkında otomatik sonuç üretme.",
+      "refs": [
+        "D6",
+        "T4"
+      ],
+      "fields": [
+        "sunum",
+        "eylem",
+        "ortam",
+        "kaynak"
+      ],
+      "phrases": [
+        "Öğün başlamadan sofraya oturdu.",
+        "Öğün tamamlanmadan masadan ayrıldı."
+      ]
+    },
+    {
+      "id": "K71",
+      "group": "Beslenme",
+      "name": "Masa hazırlama",
+      "terms": [
+        "sofra kur",
+        "tabakları",
+        "peçete"
+      ],
+      "ask": "Görevde hangi sorumluluğu üstlendi?",
+      "limit": "Yutma güvenliği, duyusal neden veya diyet hakkında otomatik sonuç üretme.",
+      "refs": [
+        "D6",
+        "T4"
+      ],
+      "fields": [
+        "sunum",
+        "eylem",
+        "ortam",
+        "kaynak"
+      ],
+      "phrases": [
+        "Peçeteleri masaya yerleştirdi.",
+        "Tabakları taşımak için destek aldı."
+      ]
+    },
+    {
+      "id": "K72",
+      "group": "Beslenme",
+      "name": "Yiyecek seçimi",
+      "terms": [
+        "menü",
+        "atıştırmalık",
+        "yiyecek seç"
+      ],
+      "ask": "Seçim ile tüketim ayrı mı kaydedildi?",
+      "limit": "Yutma güvenliği, duyusal neden veya diyet hakkında otomatik sonuç üretme.",
+      "refs": [
+        "D6",
+        "T4"
+      ],
+      "fields": [
+        "sunum",
+        "eylem",
+        "ortam",
+        "kaynak"
+      ],
+      "phrases": [
+        "Seçtiği yiyeceği işaret etti.",
+        "Sunulan seçeneklerin ikisini de geri çevirdi."
+      ]
+    },
+    {
+      "id": "K73",
+      "group": "Okul",
+      "name": "Tahtadan aktarma",
+      "terms": [
+        "tahtadan",
+        "tahtaya"
+      ],
+      "ask": "Model ile defter arasındaki mesafe biliniyor mu?",
+      "limit": "Yazı görevinden tanı, el tercihi veya sınıf başarısı çıkarma.",
+      "refs": [
+        "P8",
+        "D4",
+        "D3"
+      ],
+      "fields": [
+        "görev",
+        "araç",
+        "örnek",
+        "süre"
+      ],
+      "phrases": [
+        "Tahtadaki ilk satırı defterine geçirdi.",
+        "Kaldığı yeri bulmak için tahtaya yeniden baktı."
+      ]
+    },
+    {
+      "id": "K74",
+      "group": "Okul",
+      "name": "Yakından kopyalama",
+      "terms": [
+        "modelden",
+        "örnekten",
+        "örneğe bak"
+      ],
+      "ask": "Örnek hangi konumdaydı?",
+      "limit": "Yazı görevinden tanı, el tercihi veya sınıf başarısı çıkarma.",
+      "refs": [
+        "P8",
+        "D4",
+        "D3"
+      ],
+      "fields": [
+        "görev",
+        "araç",
+        "örnek",
+        "süre"
+      ],
+      "phrases": [
+        "Yanındaki örneğe bakarak yazdı.",
+        "Örneğin yerini değiştirdi."
+      ]
+    },
+    {
+      "id": "K75",
+      "group": "Okul",
+      "name": "Dikte",
+      "terms": [
+        "dikte",
+        "söyleneni yaz",
+        "duyduğunu yaz"
+      ],
+      "ask": "Sözlü tekrar verildi mi?",
+      "limit": "Yazı görevinden tanı, el tercihi veya sınıf başarısı çıkarma.",
+      "refs": [
+        "P8",
+        "D4",
+        "D3"
+      ],
+      "fields": [
+        "görev",
+        "araç",
+        "örnek",
+        "süre"
+      ],
+      "phrases": [
+        "Söylenen sözcüğü yazdı.",
+        "Sözcüğün tekrar edilmesini istedi."
+      ]
+    },
+    {
+      "id": "K76",
+      "group": "Okul",
+      "name": "Satır takibi",
+      "terms": [
+        "satır",
+        "çizgili defter"
+      ],
+      "ask": "Hangi satırda ve nasıl bir değişiklik oldu?",
+      "limit": "Yazı görevinden tanı, el tercihi veya sınıf başarısı çıkarma.",
+      "refs": [
+        "P8",
+        "D4",
+        "D3"
+      ],
+      "fields": [
+        "görev",
+        "araç",
+        "örnek",
+        "süre"
+      ],
+      "phrases": [
+        "Satırın sonuna kadar yazdı.",
+        "Bir alt satıra geçerken yerini parmağıyla işaretledi."
+      ]
+    },
+    {
+      "id": "K77",
+      "group": "Okul",
+      "name": "Harf aralığı",
+      "terms": [
+        "boşluk",
+        "harf arası",
+        "sözcük arası"
+      ],
+      "ask": "Aralıklar nasıl ölçüldü?",
+      "limit": "Yazı görevinden tanı, el tercihi veya sınıf başarısı çıkarma.",
+      "refs": [
+        "P8",
+        "D4",
+        "D3"
+      ],
+      "fields": [
+        "görev",
+        "araç",
+        "örnek",
+        "süre"
+      ],
+      "phrases": [
+        "Sözcüklerin arasında boşluk bıraktı.",
+        "Aralığı belirlemek için parmağını kullandı."
+      ]
+    },
+    {
+      "id": "K78",
+      "group": "Okul",
+      "name": "Silgi",
+      "terms": [
+        "silgi",
+        "sildi"
+      ],
+      "ask": "Silme sırasında kâğıdı nasıl tuttu?",
+      "limit": "Yazı görevinden tanı, el tercihi veya sınıf başarısı çıkarma.",
+      "refs": [
+        "P8",
+        "D4",
+        "D3"
+      ],
+      "fields": [
+        "görev",
+        "araç",
+        "örnek",
+        "süre"
+      ],
+      "phrases": [
+        "Yazdığı harfi sildi.",
+        "Silginin yerini sordu."
+      ]
+    },
+    {
+      "id": "K79",
+      "group": "Okul",
+      "name": "Defter düzeni",
+      "terms": [
+        "defter",
+        "sayfasını",
+        "ayraç"
+      ],
+      "ask": "Sayfayı bulmak için ne kullandı?",
+      "limit": "Yazı görevinden tanı, el tercihi veya sınıf başarısı çıkarma.",
+      "refs": [
+        "P8",
+        "D4",
+        "D3"
+      ],
+      "fields": [
+        "görev",
+        "araç",
+        "örnek",
+        "süre"
+      ],
+      "phrases": [
+        "Defterinde ilgili sayfayı açtı.",
+        "Kaldığı yere ayraç koydu."
+      ]
+    },
+    {
+      "id": "K80",
+      "group": "Okul",
+      "name": "Çanta düzeni",
+      "terms": [
+        "okul çanta",
+        "çantası",
+        "çantaya"
+      ],
+      "ask": "Liste veya ipucu kullanıldı mı?",
+      "limit": "Yazı görevinden tanı, el tercihi veya sınıf başarısı çıkarma.",
+      "refs": [
+        "P8",
+        "D4",
+        "D3"
+      ],
+      "fields": [
+        "görev",
+        "araç",
+        "örnek",
+        "süre"
+      ],
+      "phrases": [
+        "Defterini çantasına koydu.",
+        "Eksik malzemeyi listeden kontrol etti."
+      ]
+    },
+    {
+      "id": "K81",
+      "group": "Okul",
+      "name": "Cetvel",
+      "terms": [
+        "cetvel"
+      ],
+      "ask": "İki elin görevi nasıldı?",
+      "limit": "Yazı görevinden tanı, el tercihi veya sınıf başarısı çıkarma.",
+      "refs": [
+        "P8",
+        "D4",
+        "D3"
+      ],
+      "fields": [
+        "görev",
+        "araç",
+        "örnek",
+        "süre"
+      ],
+      "phrases": [
+        "Cetveli bir eliyle sabitledi.",
+        "Cetvel boyunca çizgi çizdi."
+      ]
+    },
+    {
+      "id": "K82",
+      "group": "Okul",
+      "name": "Tahta kalemi",
+      "terms": [
+        "tahta kalemi",
+        "tahtayı"
+      ],
+      "ask": "Görev yatay mı dikey mi yapıldı?",
+      "limit": "Yazı görevinden tanı, el tercihi veya sınıf başarısı çıkarma.",
+      "refs": [
+        "P8",
+        "D4",
+        "D3"
+      ],
+      "fields": [
+        "görev",
+        "araç",
+        "örnek",
+        "süre"
+      ],
+      "phrases": [
+        "Tahta kaleminin kapağını açtı.",
+        "Yazdıktan sonra tahtayı sildi."
+      ]
+    },
+    {
+      "id": "K83",
+      "group": "Okul",
+      "name": "Yazı süresi",
+      "terms": [
+        "yazma süresi",
+        "yazı süresi",
+        "yazmaya ara"
+      ],
+      "ask": "Molalar ölçüme dahil mi?",
+      "limit": "Yazı görevinden tanı, el tercihi veya sınıf başarısı çıkarma.",
+      "refs": [
+        "P8",
+        "D4",
+        "D3"
+      ],
+      "fields": [
+        "görev",
+        "araç",
+        "örnek",
+        "süre"
+      ],
+      "phrases": [
+        "Yazma sırasında süre tutuldu.",
+        "Yazmaya ara verdikten sonra aynı satıra döndü."
+      ]
+    },
+    {
+      "id": "K84",
+      "group": "Okul",
+      "name": "Sınıf yönergesi",
+      "terms": [
+        "yönerge",
+        "talimat"
+      ],
+      "ask": "Sözel ve görsel sunum ayırt edildi mi?",
+      "limit": "Yazı görevinden tanı, el tercihi veya sınıf başarısı çıkarma.",
+      "refs": [
+        "P8",
+        "D4",
+        "D3"
+      ],
+      "fields": [
+        "görev",
+        "araç",
+        "örnek",
+        "süre"
+      ],
+      "phrases": [
+        "İlk yönergeyle defterini açtı.",
+        "İkinci adım için yönergenin tekrarını istedi."
+      ]
+    },
+    {
+      "id": "K85",
+      "group": "Okul",
+      "name": "Ödev teslimi",
+      "terms": [
+        "teslim",
+        "ödevini"
+      ],
+      "ask": "Tamamlanan bölüm nasıl kontrol edildi?",
+      "limit": "Yazı görevinden tanı, el tercihi veya sınıf başarısı çıkarma.",
+      "refs": [
+        "P8",
+        "D4",
+        "D3"
+      ],
+      "fields": [
+        "görev",
+        "araç",
+        "örnek",
+        "süre"
+      ],
+      "phrases": [
+        "Ödevini öğretmenine teslim etti.",
+        "Ödevin kalan kısmını işaretledi."
+      ]
+    },
+    {
+      "id": "K86",
+      "group": "El becerileri",
+      "name": "Mandal",
+      "terms": [
+        "mandal"
+      ],
+      "ask": "Hangi el ve parmaklar kullanıldı?",
+      "limit": "Tek bir el hareketiyle motor gelişim düzeyini belirleme.",
+      "refs": [
+        "N3",
+        "T7"
+      ],
+      "fields": [
+        "nesne",
+        "el",
+        "eylem",
+        "destek"
+      ],
+      "phrases": [
+        "Mandalın uçlarını sıktı.",
+        "Mandalı kartonun kenarına taktı."
+      ]
+    },
+    {
+      "id": "K87",
+      "group": "El becerileri",
+      "name": "Boncuk dizme",
+      "terms": [
+        "boncuk",
+        "ipe diz",
+        "boncuğ"
+      ],
+      "ask": "İpi kim sabitledi?",
+      "limit": "Tek bir el hareketiyle motor gelişim düzeyini belirleme.",
+      "refs": [
+        "N3",
+        "T7"
+      ],
+      "fields": [
+        "nesne",
+        "el",
+        "eylem",
+        "destek"
+      ],
+      "phrases": [
+        "Boncuğu ipin ucuna getirdi.",
+        "İp tutulduğunda boncuğu geçirdi."
+      ]
+    },
+    {
+      "id": "K88",
+      "group": "El becerileri",
+      "name": "Kapak çevirme",
+      "terms": [
+        "kavanoz",
+        "şişe kapa",
+        "kapak",
+        "kapag"
+      ],
+      "ask": "Kabı sabitleyen ve kapağı çeviren el hangisiydi?",
+      "limit": "Tek bir el hareketiyle motor gelişim düzeyini belirleme.",
+      "refs": [
+        "N3",
+        "T7"
+      ],
+      "fields": [
+        "nesne",
+        "el",
+        "eylem",
+        "destek"
+      ],
+      "phrases": [
+        "Kavanozu bir eliyle sabitledi.",
+        "Kapağı çevirip çıkardı."
+      ]
+    },
+    {
+      "id": "K89",
+      "group": "El becerileri",
+      "name": "Makasla kesme",
+      "terms": [
+        "makas",
+        "keserken",
+        "kesme çizgi"
+      ],
+      "ask": "Kâğıdı kim yönlendirdi?",
+      "limit": "Tek bir el hareketiyle motor gelişim düzeyini belirleme.",
+      "refs": [
+        "N3",
+        "T7"
+      ],
+      "fields": [
+        "nesne",
+        "el",
+        "eylem",
+        "destek"
+      ],
+      "phrases": [
+        "Makasın halkalarına parmaklarını yerleştirdi.",
+        "Kesme sırasında kâğıdı çevirdi."
+      ]
+    },
+    {
+      "id": "K90",
+      "group": "El becerileri",
+      "name": "Yırtma",
+      "terms": [
+        "yırttı",
+        "yırtma"
+      ],
+      "ask": "Başlangıç kesiği var mıydı?",
+      "limit": "Tek bir el hareketiyle motor gelişim düzeyini belirleme.",
+      "refs": [
+        "N3",
+        "T7"
+      ],
+      "fields": [
+        "nesne",
+        "el",
+        "eylem",
+        "destek"
+      ],
+      "phrases": [
+        "Kâğıdı iki eline aldı.",
+        "Önceden açılmış çentikten yırttı."
+      ]
+    },
+    {
+      "id": "K91",
+      "group": "El becerileri",
+      "name": "Yapıştırma",
+      "terms": [
+        "yapıştır",
+        "tutkal"
+      ],
+      "ask": "Yapıştırıcı nasıl uygulandı?",
+      "limit": "Tek bir el hareketiyle motor gelişim düzeyini belirleme.",
+      "refs": [
+        "N3",
+        "T7"
+      ],
+      "fields": [
+        "nesne",
+        "el",
+        "eylem",
+        "destek"
+      ],
+      "phrases": [
+        "Yapıştırıcıyı kâğıda sürdü.",
+        "Parçaları belirlenen alana yerleştirdi."
+      ]
+    },
+    {
+      "id": "K92",
+      "group": "El becerileri",
+      "name": "Hamur şekillendirme",
+      "terms": [
+        "hamur",
+        "yoğur",
+        "merdane"
+      ],
+      "ask": "Hangi biçim verme hareketi görüldü?",
+      "limit": "Tek bir el hareketiyle motor gelişim düzeyini belirleme.",
+      "refs": [
+        "N3",
+        "T7"
+      ],
+      "fields": [
+        "nesne",
+        "el",
+        "eylem",
+        "destek"
+      ],
+      "phrases": [
+        "Hamuru avuçları arasında yuvarladı.",
+        "Parmaklarıyla hamurdan bir parça kopardı."
+      ]
+    },
+    {
+      "id": "K93",
+      "group": "El becerileri",
+      "name": "Küçük parçaları aktarma",
+      "terms": [
+        "cımbız",
+        "maşa",
+        "pompon"
+      ],
+      "ask": "Nesneyi hangi araçla taşıdı?",
+      "limit": "Tek bir el hareketiyle motor gelişim düzeyini belirleme.",
+      "refs": [
+        "N3",
+        "T7"
+      ],
+      "fields": [
+        "nesne",
+        "el",
+        "eylem",
+        "destek"
+      ],
+      "phrases": [
+        "Maşayla bir parçayı aldı.",
+        "Parçayı diğer kaba bıraktı."
+      ]
+    },
+    {
+      "id": "K94",
+      "group": "El becerileri",
+      "name": "Bozuk para",
+      "terms": [
+        "bozuk para",
+        "kumbara",
+        "madeni para"
+      ],
+      "ask": "Parayı avuçtan parmaklara nasıl aktardı?",
+      "limit": "Tek bir el hareketiyle motor gelişim düzeyini belirleme.",
+      "refs": [
+        "N3",
+        "T7"
+      ],
+      "fields": [
+        "nesne",
+        "el",
+        "eylem",
+        "destek"
+      ],
+      "phrases": [
+        "Parayı masadan aldı.",
+        "Parayı kumbaranın yuvasına yerleştirdi."
+      ]
+    },
+    {
+      "id": "K95",
+      "group": "El becerileri",
+      "name": "Vida ve somun",
+      "terms": [
+        "vida",
+        "somun"
+      ],
+      "ask": "Parçaları hizalamak için yardım aldı mı?",
+      "limit": "Tek bir el hareketiyle motor gelişim düzeyini belirleme.",
+      "refs": [
+        "N3",
+        "T7"
+      ],
+      "fields": [
+        "nesne",
+        "el",
+        "eylem",
+        "destek"
+      ],
+      "phrases": [
+        "Vidayı deliğe yerleştirdi.",
+        "Somunu parmaklarıyla çevirdi."
+      ]
+    },
+    {
+      "id": "K96",
+      "group": "El becerileri",
+      "name": "Yapı parçaları",
+      "terms": [
+        "blok",
+        "küp",
+        "kule"
+      ],
+      "ask": "Model veya sözel ipucu var mıydı?",
+      "limit": "Tek bir el hareketiyle motor gelişim düzeyini belirleme.",
+      "refs": [
+        "N3",
+        "T7"
+      ],
+      "fields": [
+        "nesne",
+        "el",
+        "eylem",
+        "destek"
+      ],
+      "phrases": [
+        "Blokları üst üste yerleştirdi.",
+        "Kuleyi söküp yeniden kurdu."
+      ]
+    },
+    {
+      "id": "K97",
+      "group": "El becerileri",
+      "name": "Sayfa çevirme",
+      "terms": [
+        "sayfa çevir",
+        "sayfayı",
+        "kitabın sayfa"
+      ],
+      "ask": "Tek seferde kaç sayfa çevirdi?",
+      "limit": "Tek bir el hareketiyle motor gelişim düzeyini belirleme.",
+      "refs": [
+        "N3",
+        "T7"
+      ],
+      "fields": [
+        "nesne",
+        "el",
+        "eylem",
+        "destek"
+      ],
+      "phrases": [
+        "Sayfanın köşesinden tuttu.",
+        "Birlikte çevirdiği sayfaları ayırdı."
+      ]
+    },
+    {
+      "id": "K98",
+      "group": "El becerileri",
+      "name": "İpe geçirme",
+      "terms": [
+        "ipten geçir",
+        "delikten geçir",
+        "bağlama kartı"
+      ],
+      "ask": "İpin ucunu kim tuttu?",
+      "limit": "Tek bir el hareketiyle motor gelişim düzeyini belirleme.",
+      "refs": [
+        "N3",
+        "T7"
+      ],
+      "fields": [
+        "nesne",
+        "el",
+        "eylem",
+        "destek"
+      ],
+      "phrases": [
+        "İpi ilk delikten geçirdi.",
+        "İpin ucunu diğer taraftan çekti."
+      ]
+    },
+    {
+      "id": "K99",
+      "group": "Oyun",
+      "name": "Sembolik oyun",
+      "terms": [
+        "mış gibi",
+        "evcilik",
+        "rol yap",
+        "hayali oyun"
+      ],
+      "ask": "Oyun fikrini kim başlattı?",
+      "limit": "Tek olaydan sosyal işlev veya kalıcı tercih sonucu çıkarma.",
+      "refs": [
+        "T6",
+        "G4",
+        "P1"
+      ],
+      "fields": [
+        "oyun",
+        "katılanlar",
+        "sıra",
+        "tercih"
+      ],
+      "phrases": [
+        "Oyuncak fincandan içiyormuş gibi yaptı.",
+        "Akranının verdiği rolü üstlendi."
+      ]
+    },
+    {
+      "id": "K100",
+      "group": "Oyun",
+      "name": "Sıra alma",
+      "terms": [
+        "sıra aldı",
+        "sırası",
+        "sıra bekle"
+      ],
+      "ask": "Sırayı belirlemek için hangi ipucu kullanıldı?",
+      "limit": "Tek olaydan sosyal işlev veya kalıcı tercih sonucu çıkarma.",
+      "refs": [
+        "T6",
+        "G4",
+        "P1"
+      ],
+      "fields": [
+        "oyun",
+        "katılanlar",
+        "sıra",
+        "tercih"
+      ],
+      "phrases": [
+        "Sırası gelince hamlesini yaptı.",
+        "Sıranın kimde olduğunu sordu."
+      ]
+    },
+    {
+      "id": "K101",
+      "group": "Oyun",
+      "name": "Kural takibi",
+      "terms": [
+        "kural",
+        "masa oyunu"
+      ],
+      "ask": "Kural nasıl açıklandı?",
+      "limit": "Tek olaydan sosyal işlev veya kalıcı tercih sonucu çıkarma.",
+      "refs": [
+        "T6",
+        "G4",
+        "P1"
+      ],
+      "fields": [
+        "oyun",
+        "katılanlar",
+        "sıra",
+        "tercih"
+      ],
+      "phrases": [
+        "Oyunun kuralını kendi sözleriyle anlattı.",
+        "Kural değiştiğinde açıklama istedi."
+      ]
+    },
+    {
+      "id": "K102",
+      "group": "Oyun",
+      "name": "Ortak yapı kurma",
+      "terms": [
+        "birlikte kur",
+        "ortak yapı",
+        "birlikte yap"
+      ],
+      "ask": "Hangi parçayı kim ekledi?",
+      "limit": "Tek olaydan sosyal işlev veya kalıcı tercih sonucu çıkarma.",
+      "refs": [
+        "T6",
+        "G4",
+        "P1"
+      ],
+      "fields": [
+        "oyun",
+        "katılanlar",
+        "sıra",
+        "tercih"
+      ],
+      "phrases": [
+        "Arkadaşına bir blok uzattı.",
+        "Birlikte kurdukları yapıya parça ekledi."
+      ]
+    },
+    {
+      "id": "K103",
+      "group": "Oyun",
+      "name": "Oyuna katılma",
+      "terms": [
+        "oyuna katıl",
+        "oyuna girdi",
+        "oyuna dahil"
+      ],
+      "ask": "Katılımı çocuk mu başlattı?",
+      "limit": "Tek olaydan sosyal işlev veya kalıcı tercih sonucu çıkarma.",
+      "refs": [
+        "T6",
+        "G4",
+        "P1"
+      ],
+      "fields": [
+        "oyun",
+        "katılanlar",
+        "sıra",
+        "tercih"
+      ],
+      "phrases": [
+        "Grubun oyununa katılmak istediğini söyledi.",
+        "Davet üzerine oyuna katıldı."
+      ]
+    },
+    {
+      "id": "K104",
+      "group": "Oyun",
+      "name": "Davet ve yanıt",
+      "terms": [
+        "davet",
+        "oynamayı teklif"
+      ],
+      "ask": "Davetin yönü ve yanıt neydi?",
+      "limit": "Tek olaydan sosyal işlev veya kalıcı tercih sonucu çıkarma.",
+      "refs": [
+        "T6",
+        "G4",
+        "P1"
+      ],
+      "fields": [
+        "oyun",
+        "katılanlar",
+        "sıra",
+        "tercih"
+      ],
+      "phrases": [
+        "Akranını oyuna çağırdı.",
+        "Oyun davetini geri çevirdi."
+      ]
+    },
+    {
+      "id": "K105",
+      "group": "Oyun",
+      "name": "Oyuncak paylaşımı",
+      "terms": [
+        "paylaştı",
+        "oyuncağı verdi",
+        "ödünç"
+      ],
+      "ask": "Nesne değişimi nasıl başladı?",
+      "limit": "Tek olaydan sosyal işlev veya kalıcı tercih sonucu çıkarma.",
+      "refs": [
+        "T6",
+        "G4",
+        "P1"
+      ],
+      "fields": [
+        "oyun",
+        "katılanlar",
+        "sıra",
+        "tercih"
+      ],
+      "phrases": [
+        "Oyuncağını arkadaşına verdi.",
+        "Sırası bitince aracı geri istedi."
+      ]
+    },
+    {
+      "id": "K106",
+      "group": "Oyun",
+      "name": "Yapboz yerleştirme",
+      "terms": [
+        "yapboz",
+        "puzzle",
+        "parçayı çevir"
+      ],
+      "ask": "Yönlendirme veya deneme sayısı biliniyor mu?",
+      "limit": "Tek olaydan sosyal işlev veya kalıcı tercih sonucu çıkarma.",
+      "refs": [
+        "T6",
+        "G4",
+        "P1"
+      ],
+      "fields": [
+        "oyun",
+        "katılanlar",
+        "sıra",
+        "tercih"
+      ],
+      "phrases": [
+        "Parçayı çevirerek yerine yerleştirdi.",
+        "Yapbozun kenar parçalarını ayırdı."
+      ]
+    },
+    {
+      "id": "K107",
+      "group": "Oyun",
+      "name": "Eşleme ölçütü",
+      "terms": [
+        "renge göre",
+        "şekle göre",
+        "eşleştir"
+      ],
+      "ask": "Hangi özelliğe göre eşleştirdi?",
+      "limit": "Tek olaydan sosyal işlev veya kalıcı tercih sonucu çıkarma.",
+      "refs": [
+        "T6",
+        "G4",
+        "P1"
+      ],
+      "fields": [
+        "oyun",
+        "katılanlar",
+        "sıra",
+        "tercih"
+      ],
+      "phrases": [
+        "Kartları renklerine göre grupladı.",
+        "Aynı şekli taşıyan kartları yan yana koydu."
+      ]
+    },
+    {
+      "id": "K108",
+      "group": "Oyun",
+      "name": "Oyunu sonlandırma",
+      "terms": [
+        "oyunu bitir",
+        "oyunu bıraktı",
+        "oyunu sonlandır"
+      ],
+      "ask": "Bitişi kim belirledi?",
+      "limit": "Tek olaydan sosyal işlev veya kalıcı tercih sonucu çıkarma.",
+      "refs": [
+        "T6",
+        "G4",
+        "P1"
+      ],
+      "fields": [
+        "oyun",
+        "katılanlar",
+        "sıra",
+        "tercih"
+      ],
+      "phrases": [
+        "Oyunu bitirmek istediğini belirtti.",
+        "Oyun bittiğinde parçaları topladı."
+      ]
+    },
+    {
+      "id": "K109",
+      "group": "Oyun",
+      "name": "Serbest zaman",
+      "terms": [
+        "serbest oyun",
+        "serbest zaman",
+        "boş zaman"
+      ],
+      "ask": "Gözlemdeki seçenekler nelerdi?",
+      "limit": "Tek olaydan sosyal işlev veya kalıcı tercih sonucu çıkarma.",
+      "refs": [
+        "T6",
+        "G4",
+        "P1"
+      ],
+      "fields": [
+        "oyun",
+        "katılanlar",
+        "sıra",
+        "tercih"
+      ],
+      "phrases": [
+        "Serbest zamanda kitap seçti.",
+        "Seçtiği etkinliği değiştirdi."
+      ]
+    },
+    {
+      "id": "K110",
+      "group": "Oyun",
+      "name": "Ritim ve müzik",
+      "terms": [
+        "ritim",
+        "ritmi",
+        "şarkı",
+        "davul",
+        "müzik",
+        "müziğ",
+        "tempo tut",
+        "ritme"
+      ],
+      "ask": "Ritim sunumu nasıl yapıldı?",
+      "limit": "Tek olaydan sosyal işlev veya kalıcı tercih sonucu çıkarma.",
+      "refs": [
+        "T6",
+        "G4",
+        "P1"
+      ],
+      "fields": [
+        "oyun",
+        "katılanlar",
+        "sıra",
+        "tercih"
+      ],
+      "phrases": [
+        "Şarkıya el çırparak eşlik etti.",
+        "Gösterilen ritmi tekrarladı."
+      ]
+    },
+    {
+      "id": "K111",
+      "group": "Oyun",
+      "name": "Oyun parkı",
+      "terms": [
+        "kaydırak",
+        "parkta",
+        "tahterevalli"
+      ],
+      "ask": "Beyanı kim hangi ziyaret için verdi?",
+      "limit": "Tek olaydan sosyal işlev veya kalıcı tercih sonucu çıkarma.",
+      "refs": [
+        "T6",
+        "G4",
+        "P1"
+      ],
+      "fields": [
+        "oyun",
+        "katılanlar",
+        "sıra",
+        "tercih"
+      ],
+      "phrases": [
+        "Kaydırağın basamaklarını çıktı.",
+        "Parkta farklı bir oyuncak seçti."
+      ]
+    },
+    {
+      "id": "K112",
+      "group": "Hareket",
+      "name": "Düz çizgide yürüme",
+      "terms": [
+        "çizgi üzerinde",
+        "çizgide",
+        "çizgiyi takip ederek"
+      ],
+      "ask": "Çizgi ve yardım koşulları sabit miydi?",
+      "limit": "Taraf, yüzey veya destek değiştiğinde iki ölçümün farkını yorumlama.",
+      "refs": [
+        "D5",
+        "A6",
+        "P5"
+      ],
+      "fields": [
+        "görev",
+        "taraf",
+        "yüzey",
+        "destek",
+        "deneme"
+      ],
+      "phrases": [
+        "Çizgi boyunca yürüdü.",
+        "Bir adımda çizginin dışına çıktı."
+      ]
+    },
+    {
+      "id": "K113",
+      "group": "Hareket",
+      "name": "Basamak çıkma",
+      "terms": [
+        "basamağa",
+        "merdiven çık",
+        "merdiveni çık"
+      ],
+      "ask": "İlk adım ve tutunma kaydedildi mi?",
+      "limit": "Taraf, yüzey veya destek değiştiğinde iki ölçümün farkını yorumlama.",
+      "refs": [
+        "D5",
+        "A6",
+        "P5"
+      ],
+      "fields": [
+        "görev",
+        "taraf",
+        "yüzey",
+        "destek",
+        "deneme"
+      ],
+      "phrases": [
+        "İlk basamağa sağ ayağıyla çıktı.",
+        "Çıkarken el desteği aldı."
+      ]
+    },
+    {
+      "id": "K114",
+      "group": "Hareket",
+      "name": "Basamak inme",
+      "terms": [
+        "basamaktan",
+        "merdivenden",
+        "merdiven in"
+      ],
+      "ask": "Ayak sırası ve destek nasıldı?",
+      "limit": "Taraf, yüzey veya destek değiştiğinde iki ölçümün farkını yorumlama.",
+      "refs": [
+        "D5",
+        "A6",
+        "P5"
+      ],
+      "fields": [
+        "görev",
+        "taraf",
+        "yüzey",
+        "destek",
+        "deneme"
+      ],
+      "phrases": [
+        "Son basamağa iki ayağını getirdi.",
+        "İnerken korkuluğa tutundu."
+      ]
+    },
+    {
+      "id": "K115",
+      "group": "Hareket",
+      "name": "Çift ayak sıçrama",
+      "terms": [
+        "çift ayak",
+        "iki ayakla",
+        "iki ayağıyla"
+      ],
+      "ask": "Kalkış ve iniş ayrı ayrı gözlendi mi?",
+      "limit": "Taraf, yüzey veya destek değiştiğinde iki ölçümün farkını yorumlama.",
+      "refs": [
+        "D5",
+        "A6",
+        "P5"
+      ],
+      "fields": [
+        "görev",
+        "taraf",
+        "yüzey",
+        "destek",
+        "deneme"
+      ],
+      "phrases": [
+        "İki ayağıyla yerden ayrıldı.",
+        "İnişten sonra bir adım attı."
+      ]
+    },
+    {
+      "id": "K116",
+      "group": "Hareket",
+      "name": "Tek ayak sıçrama",
+      "terms": [
+        "seksek",
+        "tek ayakla",
+        "tek ayağıyla"
+      ],
+      "ask": "Sıçrama ile sabit duruş ayrıldı mı?",
+      "limit": "Taraf, yüzey veya destek değiştiğinde iki ölçümün farkını yorumlama.",
+      "refs": [
+        "D5",
+        "A6",
+        "P5"
+      ],
+      "fields": [
+        "görev",
+        "taraf",
+        "yüzey",
+        "destek",
+        "deneme"
+      ],
+      "phrases": [
+        "Tek ayağıyla ileri sıçradı.",
+        "Sıçramalar arasında diğer ayağını yere koydu."
+      ]
+    },
+    {
+      "id": "K117",
+      "group": "Hareket",
+      "name": "Engel geçme",
+      "terms": [
+        "engel",
+        "üzerinden geç"
+      ],
+      "ask": "Engelin yüksekliği veya yardım yazılı mı?",
+      "limit": "Taraf, yüzey veya destek değiştiğinde iki ölçümün farkını yorumlama.",
+      "refs": [
+        "D5",
+        "A6",
+        "P5"
+      ],
+      "fields": [
+        "görev",
+        "taraf",
+        "yüzey",
+        "destek",
+        "deneme"
+      ],
+      "phrases": [
+        "Engelin üzerinden adım attı.",
+        "Engelin yanından dolaştı."
+      ]
+    },
+    {
+      "id": "K118",
+      "group": "Hareket",
+      "name": "Dönüş",
+      "terms": [
+        "dönüş",
+        "kendi etrafında",
+        "yön değiştir"
+      ],
+      "ask": "Yön değişikliğini kim başlattı?",
+      "limit": "Taraf, yüzey veya destek değiştiğinde iki ölçümün farkını yorumlama.",
+      "refs": [
+        "D5",
+        "A6",
+        "P5"
+      ],
+      "fields": [
+        "görev",
+        "taraf",
+        "yüzey",
+        "destek",
+        "deneme"
+      ],
+      "phrases": [
+        "Yürürken yönünü değiştirdi.",
+        "Dönüşün ardından durdu."
+      ]
+    },
+    {
+      "id": "K119",
+      "group": "Hareket",
+      "name": "Yerden kalkma",
+      "terms": [
+        "yerden kalk",
+        "ayağa kalk"
+      ],
+      "ask": "Hangi yüzey veya kişi destek oldu?",
+      "limit": "Taraf, yüzey veya destek değiştiğinde iki ölçümün farkını yorumlama.",
+      "refs": [
+        "D5",
+        "A6",
+        "P5"
+      ],
+      "fields": [
+        "görev",
+        "taraf",
+        "yüzey",
+        "destek",
+        "deneme"
+      ],
+      "phrases": [
+        "Ellerini yere koyarak ayağa kalktı.",
+        "Kalkarken sandalyeden destek aldı."
+      ]
+    },
+    {
+      "id": "K120",
+      "group": "Hareket",
+      "name": "Sandalyeye geçiş",
+      "terms": [
+        "sandalyeye",
+        "sandalyeden"
+      ],
+      "ask": "Oturma ve kalkma koşulları aynı mıydı?",
+      "limit": "Taraf, yüzey veya destek değiştiğinde iki ölçümün farkını yorumlama.",
+      "refs": [
+        "D5",
+        "A6",
+        "P5"
+      ],
+      "fields": [
+        "görev",
+        "taraf",
+        "yüzey",
+        "destek",
+        "deneme"
+      ],
+      "phrases": [
+        "Sandalyeye oturduktan sonra ayaklarını dayadı.",
+        "Kalkarken kolçakları kullandı."
+      ]
+    },
+    {
+      "id": "K121",
+      "group": "Hareket",
+      "name": "Uzanma",
+      "terms": [
+        "uzandı",
+        "uzanırken",
+        "rafa uzan"
+      ],
+      "ask": "Hedef hangi taraftaydı?",
+      "limit": "Taraf, yüzey veya destek değiştiğinde iki ölçümün farkını yorumlama.",
+      "refs": [
+        "D5",
+        "A6",
+        "P5"
+      ],
+      "fields": [
+        "görev",
+        "taraf",
+        "yüzey",
+        "destek",
+        "deneme"
+      ],
+      "phrases": [
+        "Otururken sağındaki nesneye uzandı.",
+        "Nesneye ulaşmak için ayağa kalktı."
+      ]
+    },
+    {
+      "id": "K122",
+      "group": "Hareket",
+      "name": "Topu atma",
+      "terms": [
+        "topu attı",
+        "topu fırlat",
+        "top at"
+      ],
+      "ask": "Hedef, mesafe ve el kaydedildi mi?",
+      "limit": "Taraf, yüzey veya destek değiştiğinde iki ölçümün farkını yorumlama.",
+      "refs": [
+        "D5",
+        "A6",
+        "P5"
+      ],
+      "fields": [
+        "görev",
+        "taraf",
+        "yüzey",
+        "destek",
+        "deneme"
+      ],
+      "phrases": [
+        "Topu iki eliyle ileri attı.",
+        "Topu hedefe doğru yuvarladı."
+      ]
+    },
+    {
+      "id": "K123",
+      "group": "Hareket",
+      "name": "Topu karşılama",
+      "terms": [
+        "topu yakala",
+        "topu tut",
+        "topu karşıla",
+        "topu aldı"
+      ],
+      "ask": "Topun geliş biçimi nasıldı?",
+      "limit": "Taraf, yüzey veya destek değiştiğinde iki ölçümün farkını yorumlama.",
+      "refs": [
+        "D5",
+        "A6",
+        "P5"
+      ],
+      "fields": [
+        "görev",
+        "taraf",
+        "yüzey",
+        "destek",
+        "deneme"
+      ],
+      "phrases": [
+        "Yerden gelen topu elleriyle durdurdu.",
+        "Topu gövdesine yaslayarak tuttu."
+      ]
+    },
+    {
+      "id": "K124",
+      "group": "Hareket",
+      "name": "Bisiklet",
+      "terms": [
+        "bisiklet",
+        "pedal",
+        "scooter"
+      ],
+      "ask": "Denge desteği ile yönlendirme ayrı mıydı?",
+      "limit": "Taraf, yüzey veya destek değiştiğinde iki ölçümün farkını yorumlama.",
+      "refs": [
+        "D5",
+        "A6",
+        "P5"
+      ],
+      "fields": [
+        "görev",
+        "taraf",
+        "yüzey",
+        "destek",
+        "deneme"
+      ],
+      "phrases": [
+        "Ayaklarını pedallara yerleştirdi.",
+        "Yön değiştirmek için gidonu çevirdi."
+      ]
+    },
+    {
+      "id": "K125",
+      "group": "Duyusal bağlam",
+      "name": "Hareketi başlatma",
+      "terms": [
+        "salıncağı itti",
+        "sallanmak",
+        "hamakta"
+      ],
+      "ask": "Hareketi başlatan kimdi?",
+      "limit": "Uyaran ve eylemin art arda gelmesi tek başına neden veya ASI tanısı göstermez.",
+      "refs": [
+        "A1",
+        "A3",
+        "P5"
+      ],
+      "fields": [
+        "uyaran",
+        "ortam",
+        "tepki",
+        "çocuğun sözü"
+      ],
+      "phrases": [
+        "Hareketi ayaklarıyla başlattı.",
+        "Sallanmak için destek istedi."
+      ]
+    },
+    {
+      "id": "K126",
+      "group": "Duyusal bağlam",
+      "name": "Ayak teması",
+      "terms": [
+        "ayakları yerde",
+        "ayakları yerden",
+        "ayakları yere"
+      ],
+      "ask": "Temasın kesildiği görüldü mü?",
+      "limit": "Uyaran ve eylemin art arda gelmesi tek başına neden veya ASI tanısı göstermez.",
+      "refs": [
+        "A1",
+        "A3",
+        "P5"
+      ],
+      "fields": [
+        "uyaran",
+        "ortam",
+        "tepki",
+        "çocuğun sözü"
+      ],
+      "phrases": [
+        "Her iki ayağı da zemine temas etti.",
+        "Ayaklarını sırayla yerden kaldırdı."
+      ]
+    },
+    {
+      "id": "K127",
+      "group": "Duyusal bağlam",
+      "name": "Hız tercihi",
+      "terms": [
+        "yavaşla",
+        "hızlı",
+        "hızını",
+        "daha yavaş"
+      ],
+      "ask": "Hız değişikliğini kim istedi?",
+      "limit": "Uyaran ve eylemin art arda gelmesi tek başına neden veya ASI tanısı göstermez.",
+      "refs": [
+        "A1",
+        "A3",
+        "P5"
+      ],
+      "fields": [
+        "uyaran",
+        "ortam",
+        "tepki",
+        "çocuğun sözü"
+      ],
+      "phrases": [
+        "Daha yavaş hareket etmek istediğini söyledi.",
+        "Hız değişikliğinden sonra durdu."
+      ]
+    },
+    {
+      "id": "K128",
+      "group": "Duyusal bağlam",
+      "name": "Islak malzeme",
+      "terms": [
+        "ıslak",
+        "sünger",
+        "köpük"
+      ],
+      "ask": "Temasın süresi ve başlatıcısı kimdi?",
+      "limit": "Uyaran ve eylemin art arda gelmesi tek başına neden veya ASI tanısı göstermez.",
+      "refs": [
+        "A1",
+        "A3",
+        "P5"
+      ],
+      "fields": [
+        "uyaran",
+        "ortam",
+        "tepki",
+        "çocuğun sözü"
+      ],
+      "phrases": [
+        "Islak süngeri elinde tuttu.",
+        "Temastan sonra ellerini kuruladı."
+      ]
+    },
+    {
+      "id": "K129",
+      "group": "Duyusal bağlam",
+      "name": "Kuru malzeme",
+      "terms": [
+        "kuru kum",
+        "kuma dokun",
+        "pirinç",
+        "taneli"
+      ],
+      "ask": "Araçla mı elle mi temas edildi?",
+      "limit": "Uyaran ve eylemin art arda gelmesi tek başına neden veya ASI tanısı göstermez.",
+      "refs": [
+        "A1",
+        "A3",
+        "P5"
+      ],
+      "fields": [
+        "uyaran",
+        "ortam",
+        "tepki",
+        "çocuğun sözü"
+      ],
+      "phrases": [
+        "Kumu bir kaptan diğerine aktardı.",
+        "Malzemeyi elle almak yerine kaşık seçti."
+      ]
+    },
+    {
+      "id": "K130",
+      "group": "Duyusal bağlam",
+      "name": "Giysi dokusu",
+      "terms": [
+        "giysi etiketi",
+        "dikiş",
+        "çorabın ucu",
+        "yaka"
+      ],
+      "ask": "Çocuğun kendi ifadesi neydi?",
+      "limit": "Uyaran ve eylemin art arda gelmesi tek başına neden veya ASI tanısı göstermez.",
+      "refs": [
+        "A1",
+        "A3",
+        "P5"
+      ],
+      "fields": [
+        "uyaran",
+        "ortam",
+        "tepki",
+        "çocuğun sözü"
+      ],
+      "phrases": [
+        "Giysinin etiketini gösterdi.",
+        "Çorabın dikişini yeniden ayarladı."
+      ]
+    },
+    {
+      "id": "K131",
+      "group": "Duyusal bağlam",
+      "name": "Yüz ve saç teması",
+      "terms": [
+        "saçına",
+        "başına su",
+        "yüzüne dokun"
+      ],
+      "ask": "Temas öncesi ne söylendi ve çocuk ne yaptı?",
+      "limit": "Uyaran ve eylemin art arda gelmesi tek başına neden veya ASI tanısı göstermez.",
+      "refs": [
+        "A1",
+        "A3",
+        "P5"
+      ],
+      "fields": [
+        "uyaran",
+        "ortam",
+        "tepki",
+        "çocuğun sözü"
+      ],
+      "phrases": [
+        "Saçı taranırken ara istedi.",
+        "Yüzüne dokunulduğunda başını çevirdi."
+      ]
+    },
+    {
+      "id": "K132",
+      "group": "Duyusal bağlam",
+      "name": "Okul zili",
+      "terms": [
+        "zil çal",
+        "zilden",
+        "okul zili"
+      ],
+      "ask": "Zil öncesi ve sonrası etkinlik neydi?",
+      "limit": "Uyaran ve eylemin art arda gelmesi tek başına neden veya ASI tanısı göstermez.",
+      "refs": [
+        "A1",
+        "A3",
+        "P5"
+      ],
+      "fields": [
+        "uyaran",
+        "ortam",
+        "tepki",
+        "çocuğun sözü"
+      ],
+      "phrases": [
+        "Zil çalınca kapıya yöneldi.",
+        "Zil sesinden sonra etkinliğe döndü."
+      ]
+    },
+    {
+      "id": "K133",
+      "group": "Duyusal bağlam",
+      "name": "Ortam gürültüsü",
+      "terms": [
+        "gürültü",
+        "kalabalık",
+        "uğultu",
+        "elektrik süpürgesi"
+      ],
+      "ask": "Sesle birlikte ortamda başka ne değişti?",
+      "limit": "Uyaran ve eylemin art arda gelmesi tek başına neden veya ASI tanısı göstermez.",
+      "refs": [
+        "A1",
+        "A3",
+        "P5"
+      ],
+      "fields": [
+        "uyaran",
+        "ortam",
+        "tepki",
+        "çocuğun sözü"
+      ],
+      "phrases": [
+        "Gürültü başladığında odadan çıkmak istedi.",
+        "Kalabalıktan daha sessiz bir yere geçti."
+      ]
+    },
+    {
+      "id": "K134",
+      "group": "Duyusal bağlam",
+      "name": "Aydınlatma",
+      "terms": [
+        "lamba",
+        "güneş ışığı",
+        "perde",
+        "ışığı"
+      ],
+      "ask": "Işığı değiştirmeyi kim talep etti?",
+      "limit": "Uyaran ve eylemin art arda gelmesi tek başına neden veya ASI tanısı göstermez.",
+      "refs": [
+        "A1",
+        "A3",
+        "P5"
+      ],
+      "fields": [
+        "uyaran",
+        "ortam",
+        "tepki",
+        "çocuğun sözü"
+      ],
+      "phrases": [
+        "Perdeyi kapatmak istedi.",
+        "Lamba açılınca yüzünü diğer yöne çevirdi."
+      ]
+    },
+    {
+      "id": "K135",
+      "group": "Duyusal bağlam",
+      "name": "Görsel arama",
+      "terms": [
+        "aradı",
+        "bulmaya çalış",
+        "görsel arama"
+      ],
+      "ask": "Aranacak nesnenin konumu biliniyor muydu?",
+      "limit": "Uyaran ve eylemin art arda gelmesi tek başına neden veya ASI tanısı göstermez.",
+      "refs": [
+        "A1",
+        "A3",
+        "P5"
+      ],
+      "fields": [
+        "uyaran",
+        "ortam",
+        "tepki",
+        "çocuğun sözü"
+      ],
+      "phrases": [
+        "Resimler arasından gösterilen nesneyi buldu.",
+        "Arama sırasında sözel ipucu istedi."
+      ]
+    },
+    {
+      "id": "K136",
+      "group": "Duyusal bağlam",
+      "name": "Kuvvet ayarı",
+      "terms": [
+        "bastırdı",
+        "iz bıraktı",
+        "kırıldı",
+        "sıkarken"
+      ],
+      "ask": "Kuvvet ölçümü var mı, yalnızca sonuç mu biliniyor?",
+      "limit": "Uyaran ve eylemin art arda gelmesi tek başına neden veya ASI tanısı göstermez.",
+      "refs": [
+        "A1",
+        "A3",
+        "P5"
+      ],
+      "fields": [
+        "uyaran",
+        "ortam",
+        "tepki",
+        "çocuğun sözü"
+      ],
+      "phrases": [
+        "Kâğıdın arka yüzünde kalem izi kaldı.",
+        "Nesneyi sıkarken tutuşunu değiştirdi."
+      ]
+    },
+    {
+      "id": "K137",
+      "group": "Duyusal bağlam",
+      "name": "Konum taklidi",
+      "terms": [
+        "duruşu",
+        "pozisyonu taklit",
+        "kol hareketi"
+      ],
+      "ask": "Örnek ve ek ipuçları nelerdi?",
+      "limit": "Uyaran ve eylemin art arda gelmesi tek başına neden veya ASI tanısı göstermez.",
+      "refs": [
+        "A1",
+        "A3",
+        "P5"
+      ],
+      "fields": [
+        "uyaran",
+        "ortam",
+        "tepki",
+        "çocuğun sözü"
+      ],
+      "phrases": [
+        "Gösterilen kol konumunu taklit etti.",
+        "Hareketin tekrar gösterilmesini istedi."
+      ]
+    },
+    {
+      "id": "K138",
+      "group": "Rutin",
+      "name": "Sabah hazırlığı",
+      "terms": [
+        "sabah",
+        "uyanır uyanmaz"
+      ],
+      "ask": "Rutinin hangi basamağı kaydedildi?",
+      "limit": "Beyanı doğrudan gözleme veya tek bir günü alışkanlığa dönüştürme.",
+      "refs": [
+        "P1",
+        "P5",
+        "G1"
+      ],
+      "fields": [
+        "zaman",
+        "bağlam",
+        "katılan kişi",
+        "karar"
+      ],
+      "phrases": [
+        "Sabah kullanacağı eşyaları hazırladı.",
+        "Hazırlık sırasında hatırlatma istedi."
+      ]
+    },
+    {
+      "id": "K139",
+      "group": "Rutin",
+      "name": "Evden çıkış",
+      "terms": [
+        "evden çık",
+        "servise",
+        "kapının önünde"
+      ],
+      "ask": "Hangi hazırlık aşaması tamamlanmıştı?",
+      "limit": "Beyanı doğrudan gözleme veya tek bir günü alışkanlığa dönüştürme.",
+      "refs": [
+        "P1",
+        "P5",
+        "G1"
+      ],
+      "fields": [
+        "zaman",
+        "bağlam",
+        "katılan kişi",
+        "karar"
+      ],
+      "phrases": [
+        "Çıkmadan önce çantasını kontrol etti.",
+        "Kapıda ayakkabılarını giymek için bekledi."
+      ]
+    },
+    {
+      "id": "K140",
+      "group": "Rutin",
+      "name": "Okula giriş",
+      "terms": [
+        "okula giriş",
+        "okula geldi",
+        "sınıfa girdi"
+      ],
+      "ask": "Karşılayan kimdi?",
+      "limit": "Beyanı doğrudan gözleme veya tek bir günü alışkanlığa dönüştürme.",
+      "refs": [
+        "P1",
+        "P5",
+        "G1"
+      ],
+      "fields": [
+        "zaman",
+        "bağlam",
+        "katılan kişi",
+        "karar"
+      ],
+      "phrases": [
+        "Sınıfa girince çantasını yerine koydu.",
+        "Sınıfa girmek için eşlik istedi."
+      ]
+    },
+    {
+      "id": "K141",
+      "group": "Rutin",
+      "name": "Ders arası",
+      "terms": [
+        "teneffüs",
+        "dinlenme arası"
+      ],
+      "ask": "Arayı nerede ve nasıl geçirdi?",
+      "limit": "Beyanı doğrudan gözleme veya tek bir günü alışkanlığa dönüştürme.",
+      "refs": [
+        "P1",
+        "P5",
+        "G1"
+      ],
+      "fields": [
+        "zaman",
+        "bağlam",
+        "katılan kişi",
+        "karar"
+      ],
+      "phrases": [
+        "Teneffüste bahçeye çıktı.",
+        "Arayı sınıfta geçirmeyi seçti."
+      ]
+    },
+    {
+      "id": "K142",
+      "group": "Rutin",
+      "name": "Görsel program",
+      "terms": [
+        "görsel plan",
+        "görsel program",
+        "çizelge",
+        "resimli liste",
+        "resimli sıra",
+        "görsel sıra",
+        "rutin kartı"
+      ],
+      "ask": "Sıradaki adımı hangi araçtan izledi?",
+      "limit": "Beyanı doğrudan gözleme veya tek bir günü alışkanlığa dönüştürme.",
+      "refs": [
+        "P1",
+        "P5",
+        "G1"
+      ],
+      "fields": [
+        "zaman",
+        "bağlam",
+        "katılan kişi",
+        "karar"
+      ],
+      "phrases": [
+        "Programdaki ilk etkinliği gösterdi.",
+        "Tamamlanan etkinliğin kartını kaldırdı."
+      ]
+    },
+    {
+      "id": "K143",
+      "group": "Rutin",
+      "name": "Zamanlayıcı",
+      "terms": [
+        "zamanlayıcı",
+        "alarm",
+        "kum saati"
+      ],
+      "ask": "Zamanlayıcıyı kim başlattı?",
+      "limit": "Beyanı doğrudan gözleme veya tek bir günü alışkanlığa dönüştürme.",
+      "refs": [
+        "P1",
+        "P5",
+        "G1"
+      ],
+      "fields": [
+        "zaman",
+        "bağlam",
+        "katılan kişi",
+        "karar"
+      ],
+      "phrases": [
+        "Kum saatini çevirdi.",
+        "Alarm çaldığında ek süre istedi."
+      ]
+    },
+    {
+      "id": "K144",
+      "group": "Rutin",
+      "name": "Etkinliği başlatma",
+      "terms": [
+        "etkinliğe başla",
+        "başlamadan",
+        "ilk adımı"
+      ],
+      "ask": "Kendiliğinden mi, bir ipucuyla mı başladı?",
+      "limit": "Beyanı doğrudan gözleme veya tek bir günü alışkanlığa dönüştürme.",
+      "refs": [
+        "P1",
+        "P5",
+        "G1"
+      ],
+      "fields": [
+        "zaman",
+        "bağlam",
+        "katılan kişi",
+        "karar"
+      ],
+      "phrases": [
+        "Malzemeleri hazırlayıp göreve başladı.",
+        "İlk adımın gösterilmesini bekledi."
+      ]
+    },
+    {
+      "id": "K145",
+      "group": "Rutin",
+      "name": "Mola ve dönüş",
+      "terms": [
+        "mola",
+        "aradan sonra",
+        "ara istedi"
+      ],
+      "ask": "Mola talebi ve dönüş ayrı kaydedildi mi?",
+      "limit": "Beyanı doğrudan gözleme veya tek bir günü alışkanlığa dönüştürme.",
+      "refs": [
+        "P1",
+        "P5",
+        "G1"
+      ],
+      "fields": [
+        "zaman",
+        "bağlam",
+        "katılan kişi",
+        "karar"
+      ],
+      "phrases": [
+        "Mola istediğini ifade etti.",
+        "Aradan sonra etkinliğe döndü."
+      ]
+    },
+    {
+      "id": "K146",
+      "group": "Rutin",
+      "name": "Yardım talebi",
+      "terms": [
+        "yardım istedi",
+        "yardım talep",
+        "yardım çağır",
+        "yardımcı olur",
+        "yardım eder",
+        "destek istedi",
+        "yardım istiyor",
+        "yardım taleb"
+      ],
+      "ask": "Talep karşılandı mı, yardım türü neydi?",
+      "limit": "Beyanı doğrudan gözleme veya tek bir günü alışkanlığa dönüştürme.",
+      "refs": [
+        "P1",
+        "P5",
+        "G1"
+      ],
+      "fields": [
+        "zaman",
+        "bağlam",
+        "katılan kişi",
+        "karar"
+      ],
+      "phrases": [
+        "Yardım için el kaldırdı.",
+        "Yardım istediği basamağı gösterdi."
+      ]
+    },
+    {
+      "id": "K147",
+      "group": "Rutin",
+      "name": "Araçla iletişim",
+      "terms": [
+        "iletişim kartı",
+        "iletişim panosu",
+        "sembol"
+      ],
+      "ask": "Kullanılan sembol ve bağlam neydi?",
+      "limit": "Beyanı doğrudan gözleme veya tek bir günü alışkanlığa dönüştürme.",
+      "refs": [
+        "P1",
+        "P5",
+        "G1"
+      ],
+      "fields": [
+        "zaman",
+        "bağlam",
+        "katılan kişi",
+        "karar"
+      ],
+      "phrases": [
+        "Seçimini kartla belirtti.",
+        "İletişim panosunda mola simgesini gösterdi."
+      ]
+    },
+    {
+      "id": "K148",
+      "group": "Rutin",
+      "name": "Akşam hazırlığı",
+      "terms": [
+        "yatmadan",
+        "pijama",
+        "akşam rutini"
+      ],
+      "ask": "Uykuya geçiş ile hazırlık ayrıldı mı?",
+      "limit": "Beyanı doğrudan gözleme veya tek bir günü alışkanlığa dönüştürme.",
+      "refs": [
+        "P1",
+        "P5",
+        "G1"
+      ],
+      "fields": [
+        "zaman",
+        "bağlam",
+        "katılan kişi",
+        "karar"
+      ],
+      "phrases": [
+        "Pijamasını hazırladı.",
+        "Yatmadan önce okuyacağı kitabı seçti."
+      ]
+    },
+    {
+      "id": "K149",
+      "group": "Rutin",
+      "name": "Gece uyanması",
+      "terms": [
+        "gece uyan",
+        "gece boyunca",
+        "uyandı"
+      ],
+      "ask": "Kaç gece ve kimin kaydı var?",
+      "limit": "Beyanı doğrudan gözleme veya tek bir günü alışkanlığa dönüştürme.",
+      "refs": [
+        "P1",
+        "P5",
+        "G1"
+      ],
+      "fields": [
+        "zaman",
+        "bağlam",
+        "katılan kişi",
+        "karar"
+      ],
+      "phrases": [
+        "Gece uyanma saati kaydedildi.",
+        "Yeniden uykuya geçiş süresi kaydedilmedi."
+      ]
+    },
+    {
+      "id": "K150",
+      "group": "Rutin",
+      "name": "Aile etkinliği",
+      "terms": [
+        "aileyle",
+        "aile etkinliği",
+        "birlikte yemek",
+        "ev işi"
+      ],
+      "ask": "Katılımı kim nasıl tanımladı?",
+      "limit": "Beyanı doğrudan gözleme veya tek bir günü alışkanlığa dönüştürme.",
+      "refs": [
+        "P1",
+        "P5",
+        "G1"
+      ],
+      "fields": [
+        "zaman",
+        "bağlam",
+        "katılan kişi",
+        "karar"
+      ],
+      "phrases": [
+        "Aile etkinliği için malzeme seçti.",
+        "Ev işinin bir bölümüne katıldı."
+      ]
+    }
+  ],
+  "forms": [
+    {
+      "group": "Profil",
+      "name": "Bilgi kaynağı",
+      "text": "{kaynak}, {ortam} için şu bilgiyi aktardı. “{özgün söz}”",
+      "condition": "Yalnızca doğrudan alıntı verildiyse. Dolaylı aktarıma tırnak ekleme."
+    },
+    {
+      "group": "Profil",
+      "name": "Öncelik",
+      "text": "{kişinin adı veya rolü} için öncelikli etkinlik {etkinlik}.",
+      "condition": "Önceliğin sahibi açıkça yazılmalı."
+    },
+    {
+      "group": "Profil",
+      "name": "İlgi",
+      "text": "{seçenekler} arasından {seçim} seçildi.",
+      "condition": "Seçenek ve seçim kaydı gerekli."
+    },
+    {
+      "group": "Gözlem",
+      "name": "Görev",
+      "text": "{ortam} ortamında {etkinlik} sırasında {gözlenen eylem}.",
+      "condition": "Yalnızca belirtilen ortam ve eylem."
+    },
+    {
+      "group": "Gözlem",
+      "name": "Süre",
+      "text": "{etkinlik} etkinliğine {değer} {birim} katıldı.",
+      "condition": "Katılım süresi açıkça tanımlı olmalı."
+    },
+    {
+      "group": "Gözlem",
+      "name": "Görev basamağı",
+      "text": "{ilk basamak} için {yardım} aldı. {sonraki basamak} aşamasını {koşul} tamamladı.",
+      "condition": "Yardım türü ve her iki aşama ayrı ayrı belgelenmiş olmalı."
+    },
+    {
+      "group": "Gözlem",
+      "name": "Çocuğun sözü",
+      "text": "{olay} sırasında “{söz}” dedi. {kaydedilen yanıt}",
+      "condition": "Son cümleyi yanıt bilinmiyorsa çıkar."
+    },
+    {
+      "group": "Gözlem",
+      "name": "El kullanımı",
+      "text": "{nesne} nesnesini {taraf} eliyle {eylem}.",
+      "condition": "El tercihi sonucu ekleme."
+    },
+    {
+      "group": "Gözlem",
+      "name": "Sıralı denemeler",
+      "text": "{sıra}. denemede {koşul} {ölçüm} kaydedildi.",
+      "condition": "Her deneme için tek kayıt gerekir."
+    },
+    {
+      "group": "Gözlem",
+      "name": "Uygulanmayan test",
+      "text": "{araç} uygulanmadı.",
+      "condition": "Açık olumsuz kayıt olmalı. Boş alan yeterli değil."
+    },
+    {
+      "group": "Gözlem",
+      "name": "Gözlenmeyen bölüm",
+      "text": "{eylem} gözlenmedi.",
+      "condition": "Yalnız notta açıkça gözlenmediği yazılıysa."
+    },
+    {
+      "group": "Gözlem",
+      "name": "Aktarılmayan bilgi",
+      "text": "{kişi}, {konu} konusunda bilgi vermedi.",
+      "condition": "Kişi ve aktarmadığı konu yazılıysa. Bilmediğini varsayma."
+    },
+    {
+      "group": "Gözlem",
+      "name": "Tercih ve ret",
+      "text": "{önerilen etkinlik} teklif edildi. {kaydedilen tepki}",
+      "condition": "Teklif ve tepki ayrı kayıtlı olmalı."
+    },
+    {
+      "group": "İlerleme",
+      "name": "Karşılaştırma",
+      "text": "{görev} için {koşul} ölçümü önce {önceki}, son değerlendirmede {şimdiki} olarak kaydedildi.",
+      "condition": "Birim, görev, taraf ve destek eşitse. Ortam farkını gizleme."
+    },
+    {
+      "group": "İlerleme",
+      "name": "Sayısal fark",
+      "text": "Ölçümler arasındaki fark {fark} {birim} olarak hesaplandı.",
+      "condition": "Aynı koşul ve birim. Kaynak iki değeri birlikte göster. İyileşme etiketi ekleme."
+    },
+    {
+      "group": "İlerleme",
+      "name": "Farklı koşullar",
+      "text": "{birinci koşul} için {birinci değer}, {ikinci koşul} için {ikinci değer} kaydedildi.",
+      "condition": "Koşullar farklıysa fark hesaplama."
+    },
+    {
+      "group": "İlerleme",
+      "name": "Hedefle karşılaştırma",
+      "text": "Belirlenen ölçüt {ölçüt}. Aynı koşuldaki son kayıt {sonuç}.",
+      "condition": "Yalnız ölçüt ve koşullar açık ise. Tek denemeyi kalıcı kazanım sayma."
+    },
+    {
+      "group": "İlerleme",
+      "name": "Eksik karşılık",
+      "text": "{hedef} için aynı koşullarda ikinci bir ölçüm kaydı bulunmuyor.",
+      "condition": "Önceki ve güncel kayıtlar birlikte taranmış olmalı."
+    },
+    {
+      "group": "Sonlandırma",
+      "name": "Kapanış",
+      "text": "İzlem {tarih} tarihinde {belgelenmiş neden} nedeniyle sonlandırıldı.",
+      "condition": "Gerekçeyi ve tarihi kullanıcı girmiş olmalı."
+    },
+    {
+      "group": "Sonlandırma",
+      "name": "Devam",
+      "text": "{sorumlu} ile {izlem adımı} kararlaştırıldı.",
+      "condition": "Yalnız onaylanmış izlem kaydı varsa."
+    },
+    {
+      "group": "Uzman alanı",
+      "name": "Hipotez",
+      "text": "{uzmanın ifadesi} Bu değerlendirmeye dayanak olan kayıtlar {kayıtlar}.",
+      "condition": "Uzman yazar. Otomatik üretme. Alternatif açıklamalar ve eksik veriler ayrıca kaydedilir."
+    },
+    {
+      "group": "Uzman alanı",
+      "name": "Katılım hedefi",
+      "text": "{süre} içinde {etkinlik} için {ortam} koşulunda {yardım düzeyi} ile {ölçüt} hedeflendi.",
+      "condition": "Tüm alanlar ve hedef sahibi onaylanmışsa. Süre ve hedef sayısı uydurma."
+    },
+    {
+      "group": "Uzman alanı",
+      "name": "Kararlaştırılan plan",
+      "text": "{tarih} tarihli görüşmede {karar} kaydedildi.",
+      "condition": "Görüşme ve karar açıkça belgelenmeli."
+    },
+    {
+      "group": "Kontrol",
+      "name": "Açık soru",
+      "text": "{etkinlik} sırasında {eksik koşul} hakkında ek kayıt var mı?",
+      "condition": "Rapor dışındaki inceleme ekranında göster."
+    }
+  ],
+  "refs": [
+    {
+      "id": "P1",
+      "name": "AOTA • Okupasyonel profil",
+      "note": "Kişinin anlamlı bulduğu etkinlikler ve öncelikler için ayrı alan aç.",
+      "url": "https://www.aota.org/practice/practice-essentials/documentation/improve-your-documentation-with-aotas-updated-occupational-profile-template/"
+    },
+    {
+      "id": "P2",
+      "name": "AOTA • Pediatrik değerlendirme kontrol listesi",
+      "note": "Eksik alanları soru olarak listele. Formun dolması klinik karar sayılmaz.",
+      "url": "https://www.aota.org/-/media/corporate/files/practice/practice-essentials/quality/ot-pediatric-eval-checklist-2023.pdf#page=1"
+    },
+    {
+      "id": "P3",
+      "name": "AOTA • İşlevsel belgeleme",
+      "note": "Ölçümün ilişkili olduğu günlük görevi ayrıca kaydet.",
+      "url": "https://www.aota.org/-/media/corporate/files/practice/practice-essentials/quality/maximizing-your-clinical-documentation.pdf#page=1"
+    },
+    {
+      "id": "P4",
+      "name": "AOTA • İlerleme notları",
+      "note": "Her başlangıç hedefini ayrı izle. Müdahale ile sonucu ayrı satırlarda tut.",
+      "url": "https://www.aota.org/-/media/corporate/files/practice/practice-essentials/quality/maximizing-your-clinical-documentation.pdf#page=2"
+    },
+    {
+      "id": "P5",
+      "name": "DSÖ • ICF",
+      "note": "Yapılan iş, katılım, ortam ve destek koşullarını ayır. Tek ortamdan genelleme yapma.",
+      "url": "https://iris.who.int/bitstream/handle/10665/42407/9241545429-eng.pdf#page=131"
+    },
+    {
+      "id": "P6",
+      "name": "COTO • Kayıt standardı",
+      "note": "Dili tarafsız tut, kayıt tarihini ve sorumluyu görünür kıl. Ontario örneğidir.",
+      "url": "https://www.coto.org/resources/standard-for-record-keeping-2023/"
+    },
+    {
+      "id": "P7",
+      "name": "OTPF-4 • Ergoterapi çerçevesi",
+      "note": "Günlük yaşam, oyun, eğitim ve dinlenme gibi alanları birbirinden ayır.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34780625/"
+    },
+    {
+      "id": "P8",
+      "name": "AOTA • Okul örneği",
+      "note": "Okul ortamındaki işlevi ve bilgi kaynağını belirt.",
+      "url": "https://www.aota.org/-/media/corporate/files/practice/manage/documentation/school-based-occupational-profile-example.pdf#page=1"
+    },
+    {
+      "id": "P9",
+      "name": "Veriye dayalı karar süreci",
+      "note": "Hipotezi, destekleyen veriyi ve sonucu ayrı tut.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26122693/"
+    },
+    {
+      "id": "G1",
+      "name": "Çocukla birlikte hedef belirleme",
+      "note": "Çocuk, aile ve öğretmenin öncelikleri farklı olabilir.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27385635/"
+    },
+    {
+      "id": "G2",
+      "name": "Pediatrik hedefe ulaşma ölçeklemesi",
+      "note": "Ölçüt, başlangıç ve beklenen düzeyi kaydet. Boşlukları puana dönüştürme.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29954232/"
+    },
+    {
+      "id": "G3",
+      "name": "Duyusal etkenler ve katılım hedefleri",
+      "note": "Günlük işi aile önceliği ile ilişkilendirmek için soru sor.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26356657/"
+    },
+    {
+      "id": "G4",
+      "name": "Günlük yaşam, oyun ve boş zaman",
+      "note": "Görev ve bağlama özgü performansı betimle. Yaş aralığına dikkat et.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33399053/"
+    },
+    {
+      "id": "A1",
+      "name": "AOTA • Practice Smart",
+      "note": "Belgelenmiş değerlendirme olmadan duyusal müdahale üretme.",
+      "url": "https://www.aota.org/practice/practice-essentials/evidencebased-practiceknowledge-translation/practice-smart"
+    },
+    {
+      "id": "A2",
+      "name": "ASI uygulama sadakati",
+      "note": "Tek başına kullanılan araç veya aktivite ASI sadakatini göstermez.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21476360/"
+    },
+    {
+      "id": "A3",
+      "name": "EASI değerlendirmesine giriş",
+      "note": "Gözlem ile standardize ölçümü ayır.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29280717/"
+    },
+    {
+      "id": "A4",
+      "name": "EASI • Vestibüler ve proprioseptif değerlendirme",
+      "note": "Denge süresi tek başına standart test puanı vermez.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34792540/"
+    },
+    {
+      "id": "A5",
+      "name": "EASI • Dokunsal algı",
+      "note": "Uyaranı ayırt etme ve uyarandan uzaklaşma farklı kayıtlardır.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36779979/"
+    },
+    {
+      "id": "A6",
+      "name": "Klinik gözlem güvenirliği",
+      "note": "Gözlemci ve tekrarlanan ölçüm koşullarını sakla.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32370575/"
+    },
+    {
+      "id": "A7",
+      "name": "ASI • Randomize çalışmalar derlemesi",
+      "note": "Bireyselleştirilmiş hedef sonuçlarını davranışların tamamına genelleme.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40193295/"
+    },
+    {
+      "id": "A8",
+      "name": "SenITA • Kontrollü çalışma",
+      "note": "Ana sonuçlarda gruplar arasında anlamlı fark görülmedi. Her vaka için etki sözü verme.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35766242/"
+    },
+    {
+      "id": "A9",
+      "name": "Türkçe Duyu Profili uyarlaması",
+      "note": "Araç adı, dil ve sürümü kaydet. Maddeleri ve puanlama anahtarını bu pakete alma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26057421/"
+    },
+    {
+      "id": "D1",
+      "name": "Newcastle NHS • Düğme ve fermuar",
+      "note": "Sabitleme, hizalama ve çekme aşamalarını ayrı yaz.",
+      "url": "https://www.newcastle-hospitals.nhs.uk/services/childrens-occupational-therapy-2/childrens-occupational-therapy-services/bobbys-top-tips/fastening-buttons-and-zips/"
+    },
+    {
+      "id": "D2",
+      "name": "Chesterfield NHS • Giyinme",
+      "note": "Giysi türü, sıra, yardım ve çevre bilgisini ayrı topla.",
+      "url": "https://www.chesterfieldroyal.nhs.uk/all-services-and-wards/childrens-occupational-therapy/getting-dressed"
+    },
+    {
+      "id": "D3",
+      "name": "Kalem kavrama ve yazı",
+      "note": "Kavrama biçiminden okunaklılık veya dayanıklılık sonucu çıkarma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36450701/"
+    },
+    {
+      "id": "D4",
+      "name": "El yazısının işlevsel değerlendirmesi",
+      "note": "Kopyalama, hız ve okunaklılık gibi farklı ölçütleri ayır.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37877571/"
+    },
+    {
+      "id": "D5",
+      "name": "Çocuklarda postüral kontrol ölçümleri",
+      "note": "Test koşullarını kaydet. Farklı testleri eşdeğer sayma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36669385/"
+    },
+    {
+      "id": "D6",
+      "name": "ASHA • Pediatrik beslenme ve yutma",
+      "note": "Öykü ve gözlenen beslenme davranışını ayrı tut. Yutma güvenliği kararı üretme.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/pediatric-feeding-and-swallowing"
+    },
+    {
+      "id": "D7",
+      "name": "Uyku ve duyusal işlemleme derlemesi",
+      "note": "Uyku düzeni ve çevresel özellikler birlikte kaydedilebilir. Nedensellik ekleme.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42150238"
+    },
+    {
+      "id": "T1",
+      "name": "KSBÜ • Vaka defteri rubrikleri",
+      "note": "Kurumun biçim beklentilerini kontrol etmek için bağlantı.",
+      "url": "https://ergoterapi.ksbu.edu.tr/defaultx/sayfa/11701/rubrik-formlar"
+    },
+    {
+      "id": "T2",
+      "name": "Medipol • Klinik uygulama dosyası",
+      "note": "Döneme göre kurumun güncel staj defterini kontrol et.",
+      "url": "https://www.medipol.edu.tr/akademik/fakulteler/saglik-bilimleri-fakultesi/bolumler/ergoterapi/ogrenci/klinik-uygulama-dosyasi"
+    },
+    {
+      "id": "T3",
+      "name": "Karatekin • Saha uygulaması",
+      "note": "Vaka raporu ve değerlendirme becerisini birlikte ele alan ders örneği.",
+      "url": "https://krtknadmn.karatekin.edu.tr/files/ergoterapi/2024/Feb/ERT406%20II.pdf#page=11"
+    },
+    {
+      "id": "T4",
+      "name": "Beslenme aktivitesi",
+      "note": "Aile rutini, bağlam ve besin deneyimini ayır.",
+      "url": "https://dergipark.org.tr/tr/download/article-file/910644#page=3"
+    },
+    {
+      "id": "T5",
+      "name": "Çocuklarda uyku",
+      "note": "Rutin ve ortamı sor. Uyku sorunu tanısı koyma.",
+      "url": "https://dergipark.org.tr/tr/download/article-file/586499#page=12"
+    },
+    {
+      "id": "T6",
+      "name": "Otizm ve oyun davranışları",
+      "note": "Oyun türü ile gözlenen katılımı ayrı adlandır.",
+      "url": "https://dergipark.org.tr/tr/pub/ered/article/537448"
+    },
+    {
+      "id": "T7",
+      "name": "İnce motor ve sosyal biliş • Olgu",
+      "note": "Türkçe gözlem terminolojisi için örnek. Tek olgudan norm türetme.",
+      "url": "https://dergipark.org.tr/tr/pub/bsebd/article/2090484"
+    },
+    {
+      "id": "T8",
+      "name": "Oyun ve etkileşim • Olgu",
+      "note": "Yöntem adı ile kaydedilen davranışı ayır. Farklı yaklaşımları ASI olarak etiketleme.",
+      "url": "https://dergipark.org.tr/tr/pub/ered/article/633482"
+    },
+    {
+      "id": "T9",
+      "name": "Görsel algı ve okuma",
+      "note": "Okuma görevi ile görsel algı testinin ölçtüğü şeyi ayır.",
+      "url": "https://dergipark.org.tr/tr/pub/ered/article/428537"
+    },
+    {
+      "id": "T10",
+      "name": "Hacettepe • Serebral palsi ve günlük yaşam",
+      "note": "Çocukların günlük etkinliklerini duyusal ölçümlerden ayrı belgele. Örneklem sınırını koru.",
+      "url": "https://dergipark.org.tr/tr/pub/husbfd/article/1533546"
+    },
+    {
+      "id": "N1",
+      "name": "Evelina London NHS • Günlük etkinlikler",
+      "note": "Görevi, katılımı ve çevreyi birlikte kaydet.",
+      "url": "https://www.evelinalondon.nhs.uk/our-services/community/community-occupational-therapy/overview.aspx"
+    },
+    {
+      "id": "N2",
+      "name": "NELFT NHS • Öz bakım",
+      "note": "Giyinme, tuvalet ve yemek adımlarını ayrı tut.",
+      "url": "https://www.nelft.nhs.uk/what-we-can-help-with/"
+    },
+    {
+      "id": "N3",
+      "name": "Bridgewater NHS • İnce motor etkinlikler",
+      "note": "Araç kullanımı ve küçük nesne hareketlerine ilişkin gözlem alanları.",
+      "url": "https://bridgewater.nhs.uk/wp-content/uploads/2025/04/Fine-motor-General-advice-Childrens-Occupational-Therapy.pdf"
+    }
+  ]
+}

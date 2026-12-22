@@ -12,7 +12,7 @@ fs.mkdirSync(out,{recursive:true});
   p.on('pageerror',e=>errors.push(e.message));
   p.on('request',r=>{if(/^https?:/.test(r.url()))requests.push(r.url())});
   p.on('console',m=>{if(m.type()==='error')errors.push(m.text())});
-  await p.goto(pathToFileURL(path.resolve('Salincak-Pilot.html')).href);
+  await p.goto(pathToFileURL(path.resolve('Salincak-Hibrit.html')).href);
   const click=selector=>p.locator(selector).click(),text=s=>p.locator(s).textContent(),fill=(s,v)=>p.locator(s).fill(v);
   for(const [i,{record:r}] of cases.entries()){
    await click('#samples');await click('[data-sample="'+i+'"]');

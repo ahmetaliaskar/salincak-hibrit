@@ -2,7 +2,7 @@
 // The classifier only suggests questions. It never supplies facts to a report.
 const Pilot=(()=>{
  const kinds=['İlk değerlendirme','İlerleme','Sonlandırma'];
- const keys={synthesis:'Bütüncül rapor',original:'İlk not',reviews:'İncelenen yorumlar',code:'Vaka kodu',age:'Yaş',date:'Kayıt tarihi',history:'Öykü ve aktarılan bilgiler',priority:'Çocuk ve aile öncelikleri',prior:'Önceki durum',obs:'Gözlem notları',context:'Gözlem ortamı',strength:'İlgi ve güçlü yönler',tool:'Kullanılan araçlar',hypothesis:'Kullanıcı yorumu',basis:'Yorumun dayanağı',alternative:'Diğer açıklamalar',goal:'Belirlenen hedefler',plan:'Kararlaştırılan plan',reason:'Sonlandırma gerekçesi',follow:'İzlem bilgisi',target:'Referans değer'};
+ const keys={airisk:'Gemini güvenlik uyarısı',synthesis:'Bütüncül rapor',original:'İlk not',reviews:'İncelenen yorumlar',code:'Vaka kodu',age:'Yaş',date:'Kayıt tarihi',history:'Öykü ve aktarılan bilgiler',priority:'Çocuk ve aile öncelikleri',prior:'Önceki durum',obs:'Gözlem notları',context:'Gözlem ortamı',strength:'İlgi ve güçlü yönler',tool:'Kullanılan araçlar',hypothesis:'Kullanıcı yorumu',basis:'Yorumun dayanağı',alternative:'Diğer açıklamalar',goal:'Belirlenen hedefler',plan:'Kararlaştırılan plan',reason:'Sonlandırma gerekçesi',follow:'İzlem bilgisi',target:'Referans değer'};
  const dims={task:'Görev',unit:'Birim',support:'Destek',side:'Taraf',surface:'Ortam / yüzey',method:'Ölçüm biçimi'};
  const clean=x=>typeof x==='string'?x.trim():'';
  const fold=x=>clean(x).toLocaleLowerCase('tr').normalize('NFD').replace(/\p{M}/gu,'').replaceAll('ı','i').replace(/[^a-z0-9]+/g,' ').trim();
@@ -124,7 +124,8 @@ const Pilot=(()=>{
   if(/[?？]/.test(f.obs))check('obs','Notta bir soru var. Metin gözlem mi yoksa kontrol sorusu mu?');
   const assistant=typeof module!=='undefined'?require('./synthesis.js'):Synthesis;
   const guard=typeof module==='undefined'?Guard:require('./guard.js');
-  const risk=guard.scan(f);
+  const found=assistant.aiRisk(f);
+  const risk=guard.scan(f)||(found?{hit:'Gemini uyarısı · '+found.items.map(x=>x.id+' '+x.reason).join(' / '),key:found.items[0].id[0]==='G'?'obs':'history',ai:true}:null);
   const review=assistant.read(f),summary=!risk&&review&&!review.stale?review:null;
   if(risk)check(risk.key,guard.alert);
   if(review?.stale)check('synthesis','Kayıt değişti. Önceki bütüncül yorum ve ilişkili hedef yeniden incelenene kadar raporda görünmez.');
@@ -149,8 +150,11 @@ const Pilot=(()=>{
   }
   if(summary){
    const block=b=>line('synthesis',b.text,b.label);
-   add('Günlük yaşama katılım',[block(summary.blocks[0])]);
-   add(summary.clinical?'ASI çerçevesinde klinik hipotezler':'İşlevsel yorum',summary.blocks.slice(1).map(block));
+   if(summary.ai){
+    add('Günlük yaşama katılım',[line('synthesis',summary.lead)]);
+    add('ASI çerçevesinde klinik hipotezler',summary.pairs.flatMap(p=>[line('synthesis',p.text,p.label),line('synthesis',p.other,'Diğer olası açıklamalar')]));
+   }else add('Günlük yaşama katılım',[block(summary.blocks[0])]);
+   if(!summary.ai)add(summary.clinical?'ASI çerçevesinde klinik hipotezler':'İşlevsel yorum',summary.blocks.slice(1).map(block));
    const g=summary.goal;
    if(g)add('Ölçülebilir katılım hedefi',[line('synthesis',g.criterion,'Başarı ölçütü'),line('synthesis',g.goal,'Hedef'),line('synthesis',g.tracking,'İzlem')]);
    for(const text of summary.incomplete)check('synthesis',text);
@@ -163,7 +167,7 @@ const Pilot=(()=>{
   add('Hedefler ve plan',[line('goal',f.goal,'Hedef'),line('plan',f.plan,'Plan')]);
   if(f.kind==='Sonlandırma')add('Sonlandırma ve izlem',[line('reason',f.reason,'Gerekçe'),line('follow',f.follow,'İzlem')]);
   const heading=summary?('Ergoterapi · '+f.kind.toLocaleLowerCase('tr')+' raporu'):f.kind+' raporu',meta=[f.code,f.age,f.date&&f.date.split('-').reverse().join('.')].filter(Boolean).join('   /   ');
-  const note='Kurgusal eğitim taslağı · Uzman incelemesi gerekir.'+(risk?' Sağlık ve güvenlik kaydı ayrıca incelenmelidir.':'');
+  const note='Kurgusal eğitim taslağı · Uzman incelemesi gerekir.'+(summary?.ai?' Yorumlar yapay zekâ desteğiyle taslaklandı ve kullanıcı tarafından seçildi.':'')+(risk?' Sağlık ve güvenlik kaydı ayrıca incelenmelidir.':'');
   const plain=[heading,meta,note,...sections.map(s=>[s.title,...s.lines.map(l=>(l.label?l.label+' — ':'')+l.text)].join('\n'))].filter(Boolean).join('\n\n');
   return {heading,meta,note,risk,summary,stale:!!review?.stale,sections,alerts,comparison,required,plain,ready:!required.length};
  }

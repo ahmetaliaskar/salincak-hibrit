@@ -185,7 +185,7 @@ const Synthesis=(()=>{
   return {blocks,goal,incomplete,clinical,ids:picked.map(r=>r.id),rows:model.rows,focus,distinct};
  }
  function snapshot(input){
-  const {synthesis,original,...data}=P.blank(input);
+  const {synthesis,original,airisk,...data}=P.blank(input);
   return JSON.stringify(data);
  }
  function approve(input,result,edits={},g=null){
@@ -199,11 +199,38 @@ const Synthesis=(()=>{
   try{
    const x=JSON.parse(f.synthesis);
    if(x?.approved!==true||x.snapshot!==snapshot(f))return {stale:true};
+   if(x.ai)return readAI(f,x);
    const draft=build(f,x.focus,x.ids,x.g);
    if(draft.error||!draft.blocks.every(b=>clean(x.values[b.key])))return {stale:true};
    return {...draft,g:x.g,blocks:draft.blocks.map(b=>({...b,text:x.values[b.key]}))};
   }catch{return {stale:true}}
  }
- return {features,inspect,selected,build,measure,approve,read,routines,labels};
+ // Gemini text that the user approved. Evidence ids are rechecked on every render.
+ function approveAI(input,items,participation,g=null){
+  if(!items.length)return '';
+  return JSON.stringify({approved:true,ai:true,snapshot:snapshot(input),g,items,participation});
+ }
+ function readAI(f,x){
+  const rows=inspect(f).rows,known=new Set(rows.map(r=>r.id));
+  const valid=h=>clean(h?.text)&&Array.isArray(h.ids)&&h.ids.length&&h.ids.every(i=>known.has(i));
+  if(!Array.isArray(x.items)||!x.items.length||!x.items.every(h=>valid(h)&&clean(h.other)&&clean(h.area)&&h.ids.some(i=>i[0]==='G'))||(x.participation&&!valid(x.participation)))return {stale:true};
+  const goal=x.g?measure(x.g):null;if(goal?.error)return {stale:true};
+  const ref=h=>h.text+' ['+h.ids.join(', ')+']';
+  return {ai:true,clinical:true,rows,goal,g:x.g,items:x.items,participation:x.participation||null,ids:[...new Set(x.items.flatMap(h=>h.ids))],incomplete:goal||f.goal?[]:['Henüz ölçülebilir hedef girilmedi.'],
+   blocks:[],lead:x.participation?ref(x.participation):'',pairs:x.items.map(h=>({label:h.area,text:ref(h),other:h.other}))};
+ }
+ // A risk reported by Gemini stays active until the note changes or the user clears it.
+ function aiRisk(f){
+  try{
+   const x=JSON.parse(f.airisk),now=new Set(inspect(f).rows.map(r=>r.raw));
+   const items=x.cleared?[]:x.items.filter(i=>now.has(i.raw));
+   return items.length?{items}:null;
+  }catch{return null}
+ }
+ function flagRisk(input,items,cleared=false){
+  const rows=new Map(inspect(input).rows.map(r=>[r.id,r.raw]));
+  return JSON.stringify({items:items.map(i=>({...i,raw:rows.get(i.id)})),cleared});
+ }
+ return {approveAI,aiRisk,flagRisk,snapshot,features,inspect,selected,build,measure,approve,read,routines,labels};
 })();
 if(typeof module!=='undefined')module.exports=Synthesis;

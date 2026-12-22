@@ -1,0 +1,652 @@
+[
+  {
+    "name": "Bahçede oyun",
+    "record": {
+      "kind": "İlk değerlendirme",
+      "age": "6 yaş 2 ay",
+      "code": "P-01",
+      "history": "Anne, bahçede oyuna katılmak için beklediğini bildirdi.",
+      "obs": "Bahçede bir arkadaşının yanına gitti. Arkadaşını oyuna davet etti. Sırası gelince topu iki eliyle yakaladı.",
+      "priority": "Çocuk teneffüste arkadaşlarıyla top oynamak istiyor."
+    },
+    "expected": "Davet ve yanıt",
+    "keep": "Arkadaşını oyuna davet etti",
+    "reject": "oyuna katılmadı"
+  },
+  {
+    "name": "Kahvaltı hazırlığı",
+    "record": {
+      "kind": "İlk değerlendirme",
+      "age": "5 yaş",
+      "code": "P-02",
+      "history": "Baba okulda hangi yiyeceklerin sunulduğunu bilmediğini belirtti.",
+      "obs": "Beslenme kutusunun mandalını kaldırdı. Kapağı açmak için yardım istedi. Sandviçi eline aldı. Yiyip yemediği gözlenmedi.",
+      "priority": "Aile kahvaltı hazırlığına katılımı önemsiyor."
+    },
+    "expected": "Beslenme kutusu",
+    "keep": "yardım istedi",
+    "reject": "yardım aldı"
+  },
+  {
+    "name": "Giysiyi düzenleme",
+    "record": {
+      "kind": "İlk değerlendirme",
+      "age": "7 yaş",
+      "code": "P-03",
+      "history": "Öğretmen dışarı çıkarken montunu tek başına aldığını belirtti.",
+      "obs": "Montun ilk kolunu geçirdi. İkinci kolu için montun tutulmasını istedi. Fermuarı kapatma denenmedi.",
+      "priority": "Çocuk dışarı çıkmadan önce kendi hazırlanmak istiyor."
+    },
+    "expected": "Mont kolları",
+    "keep": "denenmedi",
+    "reject": "kapatamadı"
+  },
+  {
+    "name": "Sınıfta zil",
+    "record": {
+      "kind": "İlk değerlendirme",
+      "age": "8 yaş",
+      "code": "P-04",
+      "history": "Öğretmen okul zilinden sonra sınıfa dönüşün bazen uzadığını belirtti.",
+      "obs": "Zil çalınca kulaklarını kapattı. “Bir dakika bekleyelim” dedi. Rahatsız olduğunu söylemedi.",
+      "priority": "Öğretmenin önceliği derse geçiş."
+    },
+    "expected": "Okul zili",
+    "keep": "olduğunu söylemedi",
+    "reject": "olmadığını söyledi"
+  },
+  {
+    "name": "Çizim masası",
+    "record": {
+      "kind": "İlk değerlendirme",
+      "age": "9 yaş",
+      "code": "P-05",
+      "history": "Anne evde sol elle çizdiğini aktardı. Öğretmen el tercihinden emin olmadığını söyledi.",
+      "obs": "Cetveli sol eliyle sabitledi. Sağ eliyle çizgi çizdi. Kağıdı çevirdi.",
+      "priority": "Çocuk geometrik şekiller çizmek istiyor."
+    },
+    "expected": "Cetvel",
+    "keep": "sol eliyle",
+    "reject": "sağ el baskın"
+  },
+  {
+    "name": "Köpükle temas",
+    "record": {
+      "kind": "İlk değerlendirme",
+      "age": "4 yaş 8 ay",
+      "code": "P-06",
+      "history": "Aile banyo sırasında suyu kendisinin açmak istediğini bildirdi.",
+      "obs": "Kuru süngeri tuttu. Islak süngere dokunmadı. Köpükle temas önerilmedi.",
+      "priority": "Aile el yıkamaya katılımı önemsiyor."
+    },
+    "expected": "Islak malzeme",
+    "keep": "önerilmedi",
+    "reject": "reddetti"
+  },
+  {
+    "name": "Ödev düzeni",
+    "record": {
+      "kind": "İlk değerlendirme",
+      "age": "10 yaş",
+      "code": "P-07",
+      "history": "Baba, evdeki ödev başlangıcında zamanlayıcı kullandıklarını söyledi.",
+      "obs": "Ödevini açtı. Zamanlayıcıyı 4 dakikaya ayarladı. İlk satırdan sonra mola istedi.",
+      "priority": "Çocuğun önceliği molanın zamanını seçmek."
+    },
+    "expected": "Zamanlayıcı",
+    "keep": "4 dakikaya",
+    "reject": "4 dakika çalıştı"
+  },
+  {
+    "name": "Bloklardan yapılar",
+    "record": {
+      "kind": "İlk değerlendirme",
+      "age": "5 yaş",
+      "code": "P-08",
+      "history": "Anne en çok yapı oyunlarını seçtiğini belirtti.",
+      "obs": "Üç küpü üst üste koydu. Kuleyi bozdu ve “yeniden” dedi. İkinci yapının fotoğrafı yok.",
+      "priority": "Çocuk bir köprü yapmak istiyor."
+    },
+    "expected": "Yapı parçaları",
+    "keep": "“yeniden”",
+    "reject": "tekrar tamamladı"
+  },
+  {
+    "name": "Akşam rutini",
+    "record": {
+      "kind": "İlk değerlendirme",
+      "age": "6 yaş 9 ay",
+      "code": "P-09",
+      "history": "Anne iki gece uyandığını söyledi. Baba gece uyanması gözlemlemediğini aktardı.",
+      "obs": "Görsel programda pijama kartını seçti. Yatmadan önce okuyacağı kitabı gösterdi.",
+      "priority": "Ailenin önceliği akşam hazırlığı."
+    },
+    "expected": "Akşam hazırlığı",
+    "keep": "Baba gece uyanması gözlemlemediğini",
+    "reject": "uyku bozukluğu"
+  },
+  {
+    "name": "Parkurda seçim",
+    "record": {
+      "kind": "İlk değerlendirme",
+      "age": "7 yaş",
+      "code": "P-10",
+      "history": "Çocuk açık havada oyun istediğini söyledi.",
+      "obs": "Engelin yanından geçti. Hamakta oturmayı seçti. Hareket başlamadan inmek istedi. İsteği üzerine etkinlik sonlandırıldı.",
+      "priority": "Çocuk oyun sırasını seçmek istiyor."
+    },
+    "expected": "Engel geçme",
+    "keep": "başlamadan",
+    "reject": "hareketi tolere edemedi"
+  },
+  {
+    "name": "Boncuk sıralama",
+    "record": {
+      "kind": "İlerleme",
+      "age": "8 yaş",
+      "code": "P-11",
+      "history": "Önceki oturumda ip destekle tutuldu.",
+      "obs": "Boncukları tek tek ipe geçirdi. İpi kendisi tuttu. İkinci turda el desteği aldı.",
+      "priority": "Aile el işi etkinliklerine katılımı önemsiyor.",
+      "prior": "Önceki ölçümde ip tutuldu.",
+      "measure": true,
+      "left": {
+        "task": "Boncuk dizme",
+        "unit": "adet",
+        "value": "6",
+        "support": "El desteği",
+        "side": "İki el",
+        "surface": "Ahşap masa",
+        "method": "İki dakika"
+      },
+      "right": {
+        "task": "Boncuk dizme",
+        "unit": "adet",
+        "value": "9",
+        "support": "Desteksiz",
+        "side": "İki el",
+        "surface": "Ahşap masa",
+        "method": "İki dakika"
+      },
+      "target": "10"
+    },
+    "expected": "Boncuk dizme",
+    "keep": "İpi kendisi tuttu",
+    "reject": "bağımsızlığı arttı"
+  },
+  {
+    "name": "Kalemle kopyalama",
+    "record": {
+      "kind": "İlerleme",
+      "age": "9 yaş",
+      "code": "P-12",
+      "history": "Öğretmen tahtadan kopyalamada ek zaman verdiğini aktardı.",
+      "obs": "Tahtadan iki sözcük yazdı. Kalemi bıraktı ve silgiyi aldı. Yorgunluk bildirmedi.",
+      "priority": "Öğretmen yazı örneğini izlemek istiyor.",
+      "prior": "Aynı yazı modeli kullanıldı.",
+      "measure": true,
+      "left": {
+        "task": "Tahtadan kopyalama",
+        "unit": "sözcük",
+        "value": "3",
+        "support": "Desteksiz",
+        "side": "Sağ",
+        "surface": "Sıra",
+        "method": "Bir dakika"
+      },
+      "right": {
+        "task": "Tahtadan kopyalama",
+        "unit": "sözcük",
+        "value": "2",
+        "support": "Desteksiz",
+        "side": "Sağ",
+        "surface": "Sıra",
+        "method": "Bir dakika"
+      },
+      "target": "5"
+    },
+    "expected": "Tahtadan aktarma",
+    "keep": "Yorgunluk bildirmedi",
+    "reject": "yoruldu"
+  },
+  {
+    "name": "Sağ ve sol ayak",
+    "record": {
+      "kind": "İlerleme",
+      "age": "7 yaş 6 ay",
+      "code": "P-13",
+      "history": "Önceki ölçüm sağ ayakta yapıldı.",
+      "obs": "Sol tek ayak üzerinde desteksiz durdu. Sağ taraf bugün değerlendirilmedi.",
+      "priority": "Aile park oyunlarına katılımı önemsiyor.",
+      "prior": "Taraflar farklı.",
+      "measure": true,
+      "left": {
+        "task": "Tek ayakta duruş",
+        "unit": "saniye",
+        "value": "4",
+        "support": "Desteksiz",
+        "side": "Sağ",
+        "surface": "Sert zemin",
+        "method": "İlk deneme"
+      },
+      "right": {
+        "task": "Tek ayakta duruş",
+        "unit": "saniye",
+        "value": "7",
+        "support": "Desteksiz",
+        "side": "Sol",
+        "surface": "Sert zemin",
+        "method": "İlk deneme"
+      },
+      "target": "6"
+    },
+    "expected": "Tek ayak ve denge",
+    "keep": "değerlendirilmedi",
+    "reject": "denge artışı"
+  },
+  {
+    "name": "Öğün sırasında mola",
+    "record": {
+      "kind": "İlerleme",
+      "age": "6 yaş",
+      "code": "P-14",
+      "history": "Anne önceki hafta aile sofrasında oturduğunu belirtti.",
+      "obs": "Sofrada kaldı. Mola istedi. Geri dönüp dönmediği kaydedilmedi.",
+      "priority": "Ailenin önceliği ortak öğünler.",
+      "prior": "İlk molaya kadar geçen süre ölçüldü.",
+      "measure": true,
+      "left": {
+        "task": "Sofrada kalma",
+        "unit": "dakika",
+        "value": "6,5",
+        "support": "Desteksiz",
+        "side": "Uygulanmaz",
+        "surface": "Mutfak masası",
+        "method": "Molaya kadar"
+      },
+      "right": {
+        "task": "Sofrada kalma",
+        "unit": "dakika",
+        "value": "8",
+        "support": "Desteksiz",
+        "side": "Uygulanmaz",
+        "surface": "Mutfak masası",
+        "method": "Molaya kadar"
+      },
+      "target": "10"
+    },
+    "expected": "Mola ve dönüş",
+    "keep": "kaydedilmedi",
+    "reject": "kesintisiz"
+  },
+  {
+    "name": "İlik açma",
+    "record": {
+      "kind": "İlerleme",
+      "age": "8 yaş",
+      "code": "P-15",
+      "history": "Çocuk okul önlüğünün düğmelerini kendisi açmak istediğini söyledi.",
+      "obs": "Önlüğün düğmelerini açtı. Son düğmede bir kez sözel ipucu aldı. İlikleme denenmedi.",
+      "priority": "Çocuk önlüğünü kendisi çıkarmak istiyor.",
+      "prior": "Bir sözel ipucu kullanıldı.",
+      "measure": true,
+      "left": {
+        "task": "Düğme açma",
+        "unit": "adet",
+        "value": "2",
+        "support": "Sözel ipucu",
+        "side": "İki el",
+        "surface": "Okul önlüğü",
+        "method": "Bir dakika"
+      },
+      "right": {
+        "task": "Düğme açma",
+        "unit": "adet",
+        "value": "3",
+        "support": "Sözel ipucu",
+        "side": "İki el",
+        "surface": "Okul önlüğü",
+        "method": "Bir dakika"
+      },
+      "target": "4"
+    },
+    "expected": "Düğme",
+    "keep": "bir kez",
+    "reject": "yardımsız"
+  },
+  {
+    "name": "Oyun sırasında sıra",
+    "record": {
+      "kind": "İlerleme",
+      "age": "5 yaş",
+      "code": "P-16",
+      "history": "Öğretmen grup oyununda sıra aldığını bildirdi.",
+      "obs": "Sırası gelince zarı attı. Bir tur sonra “ben izleyeyim” dedi.",
+      "priority": "Çocuğun önceliği oyun seçmek.",
+      "prior": "Zar oyunu kullanıldı.",
+      "measure": true,
+      "left": {
+        "task": "Sıra alma",
+        "unit": "kez",
+        "value": "2",
+        "support": "Desteksiz",
+        "side": "Uygulanmaz",
+        "surface": "Oyun masası",
+        "method": "Dört tur"
+      },
+      "right": {
+        "task": "Sıra alma",
+        "unit": "kez",
+        "value": "2",
+        "support": "Desteksiz",
+        "side": "Uygulanmaz",
+        "surface": "Oyun masası",
+        "method": "Dört tur"
+      },
+      "target": ""
+    },
+    "expected": "Sıra alma",
+    "keep": "izleyeyim",
+    "reject": "gruptan ayrıldı"
+  },
+  {
+    "name": "Kâğıt kesme",
+    "record": {
+      "kind": "İlerleme",
+      "age": "7 yaş",
+      "code": "P-17",
+      "history": "Önceki oturumda kâğıdı bir yetişkin tuttu.",
+      "obs": "Kâğıdı sol eliyle çevirdi. Makasla iki kısa kesik yaptı. Devam etmek istemedi.",
+      "priority": "Çocuk şekil kesmeyi denemek istiyor.",
+      "prior": "Önceki ölçümde kağıt sabitlendi.",
+      "measure": true,
+      "left": {
+        "task": "Kısa kesik",
+        "unit": "adet",
+        "value": "1",
+        "support": "El desteği",
+        "side": "İki el",
+        "surface": "İnce kâğıt",
+        "method": "Bir deneme"
+      },
+      "right": {
+        "task": "Kısa kesik",
+        "unit": "adet",
+        "value": "2",
+        "support": "Desteksiz",
+        "side": "İki el",
+        "surface": "İnce kâğıt",
+        "method": "Bir deneme"
+      },
+      "target": ""
+    },
+    "expected": "Makasla kesme",
+    "keep": "istemedi",
+    "reject": "makas kullanamadı"
+  },
+  {
+    "name": "Basamak inişi",
+    "record": {
+      "kind": "İlerleme",
+      "age": "6 yaş",
+      "code": "P-18",
+      "history": "Önceki kayıtta yüzey belirtilmedi.",
+      "obs": "Merdivenden inerken korkuluğa tutundu. Son basamakta durdu.",
+      "priority": "Aile girişteki basamakları öncelikli görüyor.",
+      "prior": "Önceki yüzey bilinmiyor.",
+      "measure": true,
+      "left": {
+        "task": "Merdiven inişi",
+        "unit": "basamak",
+        "value": "5",
+        "support": "Korkuluk",
+        "side": "Uygulanmaz",
+        "surface": "",
+        "method": "Tek geçiş"
+      },
+      "right": {
+        "task": "Merdiven inişi",
+        "unit": "basamak",
+        "value": "4",
+        "support": "Korkuluk",
+        "side": "Uygulanmaz",
+        "surface": "Taş basamak",
+        "method": "Tek geçiş"
+      },
+      "target": ""
+    },
+    "expected": "Basamak inme",
+    "keep": "korkuluğa",
+    "reject": "desteksiz indi"
+  },
+  {
+    "name": "Bisiklet sürüşü",
+    "record": {
+      "kind": "İlerleme",
+      "age": "10 yaş",
+      "code": "P-19",
+      "history": "Baba hafta sonu pedalı çevirdiğini aktardı.",
+      "obs": "Bisiklette iki ayağını pedallara koydu. Pedal çevirirken gidonu çevirmedi.",
+      "priority": "Çocuk ailesiyle bisiklete binmek istiyor.",
+      "prior": "Aynı bisiklet kullanıldı.",
+      "measure": true,
+      "left": {
+        "task": "Pedal çevirme",
+        "unit": "tur",
+        "value": "4",
+        "support": "Desteksiz",
+        "side": "İki ayak",
+        "surface": "Düz zemin",
+        "method": "İlk deneme"
+      },
+      "right": {
+        "task": "Pedal çevirme",
+        "unit": "tur",
+        "value": "6",
+        "support": "Desteksiz",
+        "side": "İki ayak",
+        "surface": "Düz zemin",
+        "method": "İlk deneme"
+      },
+      "target": "6"
+    },
+    "expected": "Bisiklet",
+    "keep": "çevirmedi",
+    "reject": "dönemedi"
+  },
+  {
+    "name": "İletişim panosu",
+    "record": {
+      "kind": "İlerleme",
+      "age": "6 yaş",
+      "code": "P-20",
+      "history": "Öğretmen iki farklı sembol sunduğunu belirtti.",
+      "obs": "İletişim panosunda mola simgesini gösterdi. Ara verildi. Sonraki etkinliği seçti.",
+      "priority": "Aile tercih bildirmeyi önemsiyor.",
+      "prior": "Aynı iki simge sunuldu.",
+      "measure": true,
+      "left": {
+        "task": "Sembol seçme",
+        "unit": "kez",
+        "value": "2",
+        "support": "Desteksiz",
+        "side": "Uygulanmaz",
+        "surface": "Sınıf panosu",
+        "method": "Üç fırsat"
+      },
+      "right": {
+        "task": "Sembol seçme",
+        "unit": "kez",
+        "value": "3",
+        "support": "Desteksiz",
+        "side": "Uygulanmaz",
+        "surface": "Sınıf panosu",
+        "method": "Üç fırsat"
+      },
+      "target": "3"
+    },
+    "expected": "Araçla iletişim",
+    "keep": "mola simgesini",
+    "reject": "konuşmadı"
+  },
+  {
+    "name": "Mutfakta görev",
+    "record": {
+      "kind": "Sonlandırma",
+      "age": "9 yaş",
+      "code": "P-21",
+      "history": "Baba aile sofrasını hazırladıklarını anlattı.",
+      "obs": "Peçeteleri masaya koydu. Tabakları kaldırma gözlenmedi.",
+      "priority": "Aile sofrada görev paylaşımına önem veriyor.",
+      "reason": "Planlanan gözlem dönemi bitti.",
+      "follow": "Aile ile görev dağılımı notları paylaşıldı."
+    },
+    "expected": "Masa hazırlama",
+    "keep": "gözlenmedi",
+    "reject": "kaldıramadı"
+  },
+  {
+    "name": "Görsel sıra",
+    "record": {
+      "kind": "Sonlandırma",
+      "age": "6 yaş",
+      "code": "P-22",
+      "history": "Aile, sabah için görsel çizelge kullandığını aktardı.",
+      "obs": "Görsel programdaki ilk kartı çevirdi. İkinci kartı bir ipucuyla buldu.",
+      "priority": "Ailenin önceliği sabah rutinine katılım.",
+      "reason": "Staj dönemi sona erdi.",
+      "follow": "Görsel programın bir örneği öğretmene iletildi."
+    },
+    "expected": "Görsel program",
+    "keep": "bir ipucuyla",
+    "reject": "tüm adımları"
+  },
+  {
+    "name": "Ayakkabı bağı",
+    "record": {
+      "kind": "Sonlandırma",
+      "age": "8 yaş",
+      "code": "P-23",
+      "history": "Çocuk spor ayakkabısını giymek istediğini söyledi.",
+      "obs": "Bağcıkları çaprazladı. Düğümü bir yetişkin tamamladı. Fiyonk için yeni deneme yapılmadı.",
+      "priority": "Çocuk ayakkabısını kendi seçmek istiyor.",
+      "reason": "Aile taşınacağını bildirdi.",
+      "follow": "İzlem tarihi kararlaştırılmadı."
+    },
+    "expected": "Bağcık",
+    "keep": "bir yetişkin",
+    "reject": "terapist tamamladı"
+  },
+  {
+    "name": "Okuma köşesi",
+    "record": {
+      "kind": "Sonlandırma",
+      "age": "7 yaş",
+      "code": "P-24",
+      "history": "Öğretmen kısa kitapları tercih ettiğini bildirdi.",
+      "obs": "Kitabın sayfalarını çevirdi. Son sayfayı açmak için yardım istedi. Okuma hızı ölçülmedi.",
+      "priority": "Çocuk kitap seçmek istiyor.",
+      "reason": "Okul dönemi tamamlandı.",
+      "follow": "Okuma hızı hakkında ek veri bulunmuyor."
+    },
+    "expected": "Sayfa çevirme",
+    "keep": "ölçülmedi",
+    "reject": "yavaş okudu"
+  },
+  {
+    "name": "Gün sonu",
+    "record": {
+      "kind": "Sonlandırma",
+      "age": "5 yaş",
+      "code": "P-25",
+      "history": "Anne saç taramanın evde gerçekleştiğini söyledi.",
+      "obs": "Tarağı aldı. Saçını ön taraftan taradı. Arka bölüme geçmedi.",
+      "priority": "Anne saç bakımına katılımı önemsiyor.",
+      "reason": "Son görüşme ailenin isteğiyle yapıldı.",
+      "follow": ""
+    },
+    "expected": "Saç bakımı",
+    "keep": "geçmedi",
+    "reject": "istemedi"
+  },
+  {
+    "name": "Oyun sonrası düzen",
+    "record": {
+      "kind": "Sonlandırma",
+      "age": "8 yaş",
+      "code": "P-26",
+      "history": "Baba oyuncakları birlikte topladıklarını söyledi.",
+      "obs": "Oyunu bitirdi. Kırmızı blokları kutuya koydu. Kutunun kapağını denemedi.",
+      "priority": "Aile oyuncakların toplanmasını önemsiyor.",
+      "reason": "Planlanan görüşmeler tamamlandı.",
+      "follow": "Evdeki gözlemler aile ile değerlendirildi."
+    },
+    "expected": "Oyunu sonlandırma",
+    "keep": "denemedi",
+    "reject": "açamadı"
+  },
+  {
+    "name": "Sınıf malzemeleri",
+    "record": {
+      "kind": "Sonlandırma",
+      "age": "11 yaş",
+      "code": "P-27",
+      "history": "Öğretmen çantasını kontrol etmeyi seçtiğini aktardı.",
+      "obs": "Defterini okul çantasına koydu. Kalemini öğretmen hatırlattı. Silgi hakkında kayıt yok.",
+      "priority": "Öğretmen ders hazırlığına katılımı önemsiyor.",
+      "reason": "Okul değişikliği nedeniyle kayıt kapatıldı.",
+      "follow": "Notlar aileye teslim edildi."
+    },
+    "expected": "Çanta düzeni",
+    "keep": "hatırlattı",
+    "reject": "tüm eşyaları"
+  },
+  {
+    "name": "İki aşamalı görev",
+    "record": {
+      "kind": "Sonlandırma",
+      "age": "6 yaş",
+      "code": "P-28",
+      "history": "Daha önce gösterim yapıldığı kaydedildi.",
+      "obs": "Gösterilen ilk hareketi taklit etti. İkinci hareket için “tekrar göster” dedi.",
+      "priority": "Çocuk hareket oyunlarına katılmak istiyor.",
+      "reason": "Gözlem süresi doldu.",
+      "follow": "İzlem kararı kayıtta belirtilmedi."
+    },
+    "expected": "Taklit ve sıralama",
+    "keep": "tekrar göster",
+    "reject": "dispraksi"
+  },
+  {
+    "name": "Müzik grubu",
+    "record": {
+      "kind": "Sonlandırma",
+      "age": "9 yaş",
+      "code": "P-29",
+      "history": "Aile evde şarkı seçtiğini bildirdi.",
+      "obs": "Ritmi iki kez tekrarladı. Davulu arkadaşına uzattı. Kendi isteğiyle mola verdi.",
+      "priority": "Çocuk bir sonraki şarkıyı seçmek istiyor.",
+      "reason": "Grup çalışması sona erdi.",
+      "follow": "Çocuğun şarkı tercihi aileyle paylaşıldı."
+    },
+    "expected": "Ritim ve müzik",
+    "keep": "iki kez",
+    "reject": "üç kez"
+  },
+  {
+    "name": "Okul geçişi",
+    "record": {
+      "kind": "Sonlandırma",
+      "age": "10 yaş",
+      "code": "P-30",
+      "history": "Öğretmen yeni sınıfa geçiş olacağını belirtti.",
+      "obs": "Sınıfa girdi ve sırasına oturdu. Sıranın yerini kendi seçti. İkinci ortamda gözlem yapılmadı.",
+      "priority": "Çocuk arkadaşına yakın oturmak istiyor.",
+      "reason": "",
+      "follow": ""
+    },
+    "expected": "Okula giriş",
+    "keep": "yapılmadı",
+    "reject": "uyum sağladı"
+  }
+]

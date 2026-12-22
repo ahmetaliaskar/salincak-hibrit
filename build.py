@@ -52,5 +52,5 @@ def encode(v):return json.dumps(v,ensure_ascii=False,separators=(',',':')).repla
 (root/'examples.json').write_text(json.dumps(cases,ensure_ascii=False,indent=2))
 if (root/'index.html').exists():
  payload=dict(**lib,reportCases=json.loads(read("data/reportCases.json")),examples=[dict(name=c['name'],record=c['record']) for c in cases],papers=json.loads(read('data/yayinlar.json')))
- out=read('index.html').replace('/*STYLE*/',read('style.css')).replace('/*PAYLOAD*/',encode(payload)).replace('/*APP*/','\n'.join(read(f+'.js') for f in ['engine','language','guard','clinical','synthesis','compose','word','app']))
- (root/'Salincak-Pilot.html').write_text(out,encoding='utf-8')
+ out=read('index.html').replace('/*STYLE*/',read('style.css')).replace('/*PAYLOAD*/',encode(payload)).replace('/*APP*/','\n'.join(read(f+'.js') for f in ['engine','language','guard','clinical','synthesis','ai','compose','word','app']))
+ (root/'Salincak-Hibrit.html').write_text(out,encoding='utf-8')

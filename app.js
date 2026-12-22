@@ -24,7 +24,7 @@ const options=arr=>arr.map(t=>'<option>'+esc(t)+'</option>').join('');
 const link=(url,label)=>'<a target="_blank" rel="noreferrer" href="'+esc(url)+'">'+esc(label)+' ↗</a>';
 const groups=Array.from(new Set(DATA.cards.map(c=>c.group)));
 const dialog=$('#dialog'),form=$('#entry'),field=k=>form.elements.namedItem(k);
-const storeKey='salincak.pilot.v2.archive',listKey='salincak.pilot.v2.reading';
+const storeKey='salincak.hibrit.archive',listKey='salincak.hibrit.reading';
 let example=null,changed=false,current,showFav=false,limit=20,active='case',timer;
 function toast(msg){
  clearTimeout(timer);$('#toast').textContent=msg;show('#toast');
@@ -140,11 +140,12 @@ $('#rewrite').onclick=()=>{
  if(!rows.length){go('obs');toast('Önce bir gözlem yazın.');return}
  open('Türkçe düzenleme','<p class="fine">Cümleleri ve olası anlamları kontrol edin. Etiketler yalnızca inceleme içindir. Özgün not saklanır.</p>'+
  '<div class="analysisList">'+rows.map(describe).join('')+'</div>'+
- '<label>Düzenlenebilir öneri<textarea id="revision" rows="6">'+esc(Turkish.paragraph(rows))+'</textarea></label>'+
+ '<div class="aiLine"><button type="button" id="aiEdit">Gemini ile düzelt</button><span id="aiEditStatus" class="fine" role="status"></span></div><label>Düzenlenebilir öneri<textarea id="revision" rows="6">'+esc(Turkish.paragraph(rows))+'</textarea></label>'+
  '<p class="fine">Ölçüleri, aktaran kişiyi ve olumsuz ifadeleri ilk notla karşılaştırın. Not değişirse bağlantılı yorumlar yeniden incelenir.</p>'+
  '<label class="tick"><input type="checkbox" id="acceptEdit"> Anlamı ve ayrıntıları kontrol ettim.</label><div class="actions"><button id="putEdit" class="primary">Notu güncelle</button><button id="noEdit">Vazgeç</button></div>');
  checkApproval('#acceptEdit','#putEdit',['#revision']);
  $('#noEdit').onclick=()=>dialog.close();
+ $('#aiEdit').onclick=()=>aiEdit(f);
  $('#putEdit').onclick=()=>{
   if(!f.original)field('original').value=f.obs;
   field('obs').value=$('#revision').value.trim();submitEdit('obs');
@@ -218,7 +219,7 @@ function clinicalDialog(index=-1){
 $('#clinical').onclick=$('#assist').onclick=()=>clinicalDialog();
 $('#stale').onclick=()=>go('review');
 
-const draftKey='salincak.04.draft';
+const draftKey='salincak.hibrit.draft';
 let documentId='',recovering=false,hasStorage=true,sessionExample=null;
 function remember(){
  if(recovering)return;
@@ -245,7 +246,7 @@ function recover(){
  if(data?.record&&hasStorage)$('#draftStatus').textContent='Son taslak geri yüklendi. Değişiklikler bu tarayıcıda saklanır.';
 }
 $('#labTest').onclick=()=>{
- const key='salincak.04.lab';
+ const key='salincak.hibrit.lab';
  let saved={};
  try{saved=JSON.parse(localStorage.getItem(key))||{}}catch{}
  open('Kurgusal cümlelerle dene','<p class="fine">Her satıra tek bir kurgusal gözlem yazın. Satırlar birbirinden bağımsız incelenir. Sonuçlar vaka raporuna eklenmez. Bu deneme otomatik öğrenme sağlamaz.</p>'+
@@ -287,13 +288,119 @@ function showcase(){
   if(changed)confirmAction('Örnek açılsın mı?','Açık taslağın yerine örnek gelecek. Arşive alınmış kayıtlarınız korunur.','Örneği aç',start);else start();
  };
 }
+// ---- Gemini ----
+const aiKey='salincak.hibrit.gemini';
+let aiConfig={key:'',ok:false};
+try{const x=JSON.parse(localStorage.getItem(aiKey));if(typeof x?.key==='string')aiConfig={key:x.key,ok:x.ok===true}}catch{}
+const aiReady=()=>!!(aiConfig.key&&aiConfig.ok);
+function aiBadge(){$('#aiState').textContent=aiReady()?'Gemini hazır':'Gemini kapalı';$('#aiSettings').classList.toggle('off',!aiReady())}
+let aiAbort=null;
+dialog.addEventListener('close',()=>{aiAbort?.abort();aiAbort=null});
+function aiSettings(then){
+ open('Gemini ayarları','<p>Gemini yalnızca siz bir Gemini düğmesine bastığınızda çalışır. Anahtar olmadan diğer bütün bölümler kullanılabilir.</p>'+
+ '<label>API anahtarı<input id="aiKeyInput" type="password" autocomplete="off" spellcheck="false" value="'+esc(aiConfig.key)+'"></label>'+
+ '<p class="fine">Anahtar bu tarayıcıda şifrelenmeden saklanır, vaka dosyasına ve arşive yazılmaz. '+link('https://aistudio.google.com/apikey','Anahtar al')+'</p>'+
+ '<div class="warning">Yaş, öncelik, ortam, araçlar, güçlü yönler, önceki durum, öykü ve gözlem metni Google’a gönderilir. Vaka kodu ve tarih gönderilmez. Ücretsiz kullanımda Google bu içeriği ürünlerini geliştirmek için kullanabilir. Gerçek danışan bilgisi yazmayın.</div>'+
+ '<label class="tick"><input type="checkbox" id="aiConsent" '+(aiConfig.ok?'checked':'')+'> Yalnızca kurgusal vaka göndereceğim.</label>'+
+ '<p id="aiMessage" class="fine" role="status"></p><div class="actions"><button id="aiForget" class="link">Anahtarı sil</button><button id="aiSave" class="primary">Dene ve kaydet</button></div>');
+ const inp=$('#aiKeyInput'),ok=$('#aiConsent'),btn=$('#aiSave');
+ const update=()=>btn.disabled=!inp.value.trim()||!ok.checked;inp.oninput=ok.onchange=update;update();
+ $('#aiForget').onclick=()=>{aiConfig={key:'',ok:false};try{localStorage.removeItem(aiKey)}catch{}aiBadge();dialog.close();toast('Gemini anahtarı silindi.')};
+ btn.onclick=async()=>{
+  const key=inp.value.trim(),mine=aiAbort=new AbortController();btn.disabled=true;$('#aiMessage').textContent='Bağlantı deneniyor…';
+  try{
+   await AI.test(key,{signal:mine.signal});
+   aiConfig={key,ok:true};let stored=true;
+   try{localStorage.setItem(aiKey,JSON.stringify(aiConfig))}catch{stored=false}
+   aiBadge();
+   if(then)then();else{dialog.close();toast(stored?'Gemini hazır.':'Gemini hazır. Anahtar bu tarayıcıda saklanamadı.')}
+  }catch(e){if(mine.signal.aborted)return;$('#aiMessage').textContent=e.message;update()}
+ };
+}
+$('#aiSettings').onclick=()=>aiSettings();
+// Returns true when the text may be sent.
+function aiAllowed(f,retry){
+ if(Guard.scan(f)){open('Klinik inceleme gerekli','<p class="warning">'+esc(Guard.alert)+'</p>');return false}
+ const found=AI.personal(f);
+ if(found){open('Metin gönderilmedi','<p class="warning">Notlarda '+esc(found)+' var. Kişisel bilgiyi kaldırıp yeniden deneyin.</p>');return false}
+ if(!aiReady()){aiSettings(retry);return false}
+ return true;
+}
+function aiDraft(f,goal){
+ if(!aiAllowed(f,()=>aiDraft(f,goal)))return;
+ open('Gemini taslağı hazırlanıyor','<p id="aiProgress" role="status">Notlar okunuyor…</p><p class="fine">Pencereyi kapatırsanız istek iptal edilir. Notlarınız değişmez.</p><div class="actions"><button id="aiCancel">Vazgeç</button></div>');
+ $('#aiCancel').onclick=()=>dialog.close();
+ const mine=aiAbort=new AbortController(),began=Date.now();
+ const tick=setInterval(()=>{const el=$('#aiProgress');if(el&&!mine.signal.aborted)el.textContent='Notlar okunuyor… '+Math.round((Date.now()-began)/1000)+' sn'},1000);
+ AI.draft(aiConfig.key,f,{signal:mine.signal}).then(d=>{
+  if(mine.signal.aborted)return;
+  if(d.risks.length)aiRiskDialog(f,d,goal);else aiReview(f,d,goal);
+ }).catch(e=>{
+  if(mine.signal.aborted)return;
+  open('Gemini taslağı alınamadı','<p class="warning">'+esc(e.message)+'</p><p>Notlarınız duruyor. Kurallı taslakla devam edebilirsiniz.</p><div class="actions"><button id="aiBack">Rapor hazırlığına dön</button><button id="aiRetry" class="primary">Yeniden dene</button></div>');
+  $('#aiBack').onclick=()=>{dialog.close();wizard()};$('#aiRetry').onclick=()=>aiDraft(f,goal);
+ }).finally(()=>clearInterval(tick));
+}
+function aiRiskDialog(f,d,goal,resume=false){
+ const rows=new Map(Synthesis.inspect(f).rows.map(r=>[r.id,r.raw]));
+ field('airisk').value=Synthesis.flagRisk(f,d.risks);changed=true;render();
+ open('Klinik inceleme gerekli','<p class="warning">'+esc(Guard.alert)+'</p>'+d.risks.map(r=>'<div class="evidence"><b>'+r.id+'</b> '+esc(rows.get(r.id))+'<p class="fine">'+esc(r.reason)+'</p></div>').join('')+
+ '<label class="tick"><input type="checkbox" id="aiNoRisk"> Bu kayıtları inceledim. Sağlık veya güvenlik olayı değil.</label><div class="actions"><button id="aiStop">Kapat</button><button id="aiGo" class="primary" disabled>'+(resume?'Rapor hazırlığına dön':'Yorum taslağını göster')+'</button></div>');
+ $('#aiNoRisk').onchange=e=>$('#aiGo').disabled=!e.target.checked;
+ $('#aiStop').onclick=()=>dialog.close();
+ $('#aiGo').onclick=()=>{field('airisk').value=Synthesis.flagRisk(f,d.risks,true);render();if(resume)wizard();else aiReview(f,d,goal)};
+}
+function aiReview(f,d,goal,chosen=false){
+ const rows=new Map(Synthesis.inspect(f).rows.map(r=>[r.id,r.raw]));
+ const proof=ids=>'<div class="proof">'+ids.map(i=>'<p><b>'+i+'</b> '+esc(rows.get(i))+'</p>').join('')+'</div>';
+ const flags=x=>x.flags.length?'<p class="warning">'+x.flags.map(esc).join('<br>')+'</p>':'';
+ const area=(id,text)=>'<textarea id="'+id+'" rows="'+Math.max(3,Math.ceil(text.length/60)+1)+'">'+esc(text)+'</textarea>';
+ const measured=goal&&Synthesis.measure(goal);
+ open('Gemini yorum taslağı','<div id="workflow"><p class="fine">Rapora yalnızca işaretledikleriniz girer. Yorumu dayanak cümleleriyle karşılaştırın, gerekirse düzeltin. Dayanağın notta bulunması yorumun doğru olduğunu göstermez.</p>'+
+ (d.dropped.length?'<p class="warning">'+d.dropped.length+' öneri denetimden geçmediği için gösterilmedi · '+esc([...new Set(d.dropped)].join(', '))+'</p>':'')+
+ (d.participation?'<section class="aiCard"><label class="tick"><input type="checkbox" data-take="p" '+(chosen?'checked':'')+'> <b>Günlük yaşama katılım</b></label>'+proof(d.participation.ids)+flags(d.participation)+area('ai-p',d.participation.text)+'</section>':'')+
+ (d.hypotheses.map((h,i)=>'<section class="aiCard"><label class="tick"><input type="checkbox" data-take="'+i+'" '+(chosen?'checked':'')+'> <b>'+esc(h.area)+'</b></label>'+proof(h.ids)+flags(h)+'<label>Hipotez'+area('ai-t'+i,h.text)+'</label><label>Diğer olası açıklamalar'+area('ai-o'+i,h.other)+'</label></section>').join('')||'<p class="blank">Gemini bu kayıtlardan dayanaklı bir yorum çıkarmadı. Daha ayrıntılı gözlem ekleyebilir veya kurallı taslağı kullanabilirsiniz.</p>')+
+ (d.questions.length?'<div class="notice"><b>Sıradaki gözlem için sorular</b>'+d.questions.map(q=>'<p>'+esc(q)+'</p>').join('')+'<p class="fine">Rapora girmez.</p></div>':'')+
+ (measured?.goal?'<div class="evidence"><b>Katılım hedefi</b>'+Object.values(measured).map(v=>'<p>'+esc(v)+'</p>').join('')+'</div>':'')+
+ '<div class="actions"><button id="aiAgain">Rapor hazırlığına dön</button><button id="aiApply" class="primary">Seçilenleri rapora ekle</button></div></div>');
+ const boxes=all('[data-take]'),btn=$('#aiApply');
+ const update=()=>{const on=boxes.filter(b=>b.checked);
+  btn.disabled=!on.some(b=>b.dataset.take!=='p')||on.some(b=>(b.dataset.take==='p'?['#ai-p']:['#ai-t'+b.dataset.take,'#ai-o'+b.dataset.take]).some(s=>!$(s).value.trim()))};
+ for(const b of boxes)b.onchange=update;for(const t of all('.aiCard textarea'))t.oninput=update;update();
+ $('#aiAgain').onclick=()=>{dialog.close();wizard()};
+ btn.onclick=()=>{
+  const on=k=>boxes.some(b=>b.dataset.take===String(k)&&b.checked);
+  const items=d.hypotheses.map((h,i)=>on(i)?{area:h.area,ids:h.ids,text:$('#ai-t'+i).value.trim(),other:$('#ai-o'+i).value.trim()}:null).filter(Boolean);
+  const participation=d.participation&&on('p')?{ids:d.participation.ids,text:$('#ai-p').value.trim()}:null;
+  field('synthesis').value=Synthesis.approveAI(f,items,participation,goal);
+  dialog.close();changed=true;render();$('#paper').scrollIntoView({block:'start'});toast(items.length+' yorum rapora eklendi.');
+ };
+}
+async function aiEdit(f){
+ if(!aiAllowed(f,()=>{$('#rewrite').click();$('#aiEdit').click()}))return;
+ const mine=aiAbort=new AbortController(),btn=$('#aiEdit'),status=$('#aiEditStatus'),before=$('#revision').value;
+ btn.disabled=true;status.textContent='Düzeltiliyor…';
+ try{
+  const out=await AI.edit(aiConfig.key,f,{signal:mine.signal});
+  if(mine.signal.aborted)return;
+  if($('#revision').value!==before){status.textContent='Siz düzenlerken metin değişti. Gemini önerisi uygulanmadı.';return}
+  $('#revision').value=out.map(r=>r.text).join(' ');$('#revision').dispatchEvent(new Event('input'));
+  const kept=out.filter(r=>r.kept).length;
+  status.textContent=kept?kept+' cümlede sayı, kişi, taraf veya olumsuzluk değiştiği için özgün hali bırakıldı.':'Öneri hazır. Özgün notla karşılaştırın.';
+ }catch(e){if(!mine.signal.aborted)status.textContent=e.message}
+ finally{btn.disabled=false}
+}
+aiBadge();
 function wizard(){
  const f=readForm(),m=Synthesis.inspect(f),old=Synthesis.read(f);
+ const flagged=Synthesis.aiRisk(f);
+ if(!m.risk&&flagged){aiRiskDialog(f,{risks:flagged.items},null,true);return}
  if(m.risk){open('Klinik inceleme gerekli','<p class="warning">'+esc(Guard.alert)+'</p>');return}
  if(!f.obs){go('obs');toast('Önce gözlem notu girin.');return}
  const prior=old&&!old.stale?old:null;
  const demo=sessionExample&&!changed?sessionExample:null;
- const initial=prior?.focus||demo?.focus||m.focus;
+ const rulePrior=prior?.ai?null:prior;
+ const initial=rulePrior?.focus||demo?.focus||m.focus;
  const g=prior?prior.g:demo?.goal;
  const rows=m.rows.map(r=>'<label class="recordChoice'+(r.why?' blocked':'')+'"><input type="checkbox" data-source="'+r.id+'" '+(r.why?'disabled':'')+'><span><b>'+r.id+'</b> '+esc(r.raw)+'<small>'+esc(r.why||r.keys.map(k=>Synthesis.labels[k]).join(' · ')||'Bağlam')+'</small></span></label>').join('');
  const nums=[['base','Başlangıç'],['total','Fırsat sayısı'],['aim','Hedef'],['weeks','Süre (hafta)']];
@@ -306,7 +413,7 @@ function wizard(){
  '<label class="tick"><input type="checkbox" id="useGoal" '+(g?'checked':'')+'> Ölçülebilir katılım hedefi ekle</label>'+
  '<div id="builder"><p class="fine">'+(demo?'Kurgusal örnek değerleri. ':'')+'Aynı koşullarda başarılı olunan fırsatları girin. Eksik değerler tahmin edilmez.</p>'+
  inputs(['activity','Başarı olarak sayılacak eylem'])+'<div class="row">'+inputs(['setting','Ortam'])+inputs(['help','Destek koşulu'])+'</div><div class="row">'+nums.map(inputs).join('')+'</div>'+inputs(['by','İzlem aracı ve kaydı tutacak kişi'])+'</div>'+
- '<p id="invalidGoal" class="warning" role="status" hidden></p><div class="actions">'+(old?'<button id="removeSummary">Yorumu kaldır</button>':'')+'<button id="makeDraft" class="primary">Taslağı oluştur</button></div></div><div id="editSummary" hidden></div></div>');
+ '<p id="invalidGoal" class="warning" role="status" hidden></p><div class="actions">'+(old?'<button id="removeSummary">Yorumu kaldır</button>':'')+'<button id="makeDraft">Kurallarla taslak</button><button id="aiDraft" class="primary">Gemini ile taslak</button></div><p class="fine">Gemini bütün öykü ve gözlem cümlelerini okur, dayanaklarını kendisi gösterir. Yukarıdaki seçim yalnızca kurallı taslak içindir. Hedef ikisinde de kullanılır.</p>'+(prior?.ai?'<button id="aiReopen" class="link">Onaylı Gemini yorumunu düzenle</button>':'')+'</div><div id="editSummary" hidden></div></div>');
  const routine=$('#routine'),checks=all('[data-source]'),useGoal=$('#useGoal');
  const selected=()=>checks.filter(c=>c.checked).map(c=>c.dataset.source);
  const refresh=()=>{
@@ -316,13 +423,22 @@ function wizard(){
   show('#builder',useGoal.checked);show('#invalidGoal',false);
  };
  const check=ids=>{for(const c of checks)c.checked=!c.disabled&&ids.includes(c.dataset.source);refresh()};
- routine.value=initial;check(prior?.ids|| (demo?m.rows.filter(r=>!r.why).map(r=>r.id):Synthesis.selected(m,initial)));
+ routine.value=initial;check(rulePrior?.ids|| (demo?m.rows.filter(r=>!r.why).map(r=>r.id):Synthesis.selected(m,initial)));
  routine.onchange=()=>{useGoal.checked=false;check(Synthesis.selected(m,routine.value))};
  for(const c of checks)c.onchange=refresh;
  useGoal.onchange=refresh;
  if(old)$('#removeSummary').onclick=()=>confirmAction('Bütüncül yorum kaldırılsın mı?','Yorum ve bağlantılı hedef kaldırılır. İlk gözlemler saklanır.','Kaldır',()=>{field('synthesis').value='';submitEdit('obs')});
  const cache=new Map();
- if(prior)cache.set(JSON.stringify([prior.focus,prior.ids]),Object.fromEntries(prior.blocks.map(b=>[b.key,b.text])));
+ if(rulePrior)cache.set(JSON.stringify([prior.focus,prior.ids]),Object.fromEntries(prior.blocks.map(b=>[b.key,b.text])));
+ const goalForm=()=>useGoal.checked?Object.fromEntries(['activity','setting','help','base','total','aim','weeks','by'].map(k=>[k,$('#goal-'+k).value.trim()])):null;
+ const goalError=g=>!g?'':!f.priority?'Hedeften önce çocuk veya aile önceliğini kaydedin.':Synthesis.measure(g).error||'';
+ const viaAI=start=>{
+  const goal=goalForm(),error=goalError(goal);
+  if(error){$('#invalidGoal').textContent=error;show('#invalidGoal');$('#invalidGoal').scrollIntoView({block:'center'});return}
+  start(goal);
+ };
+ $('#aiDraft').onclick=()=>viaAI(goal=>aiDraft(f,goal));
+ if(prior?.ai)$('#aiReopen').onclick=()=>viaAI(goal=>aiReview(f,{hypotheses:prior.items.map(h=>({...h,flags:[]})),participation:prior.participation&&{...prior.participation,flags:[]},questions:[],dropped:[]},goal,true));
  $('#makeDraft').onclick=()=>{
   const goal=useGoal.checked?Object.fromEntries(['activity','setting','help','base','total','aim','weeks','by'].map(k=>[k,$('#goal-'+k).value.trim()])):null;
   const result=Synthesis.build(f,routine.value,selected(),goal);

@@ -5,21 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Salıncak · Çevrimdışı pilot</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src https://generativelanguage.googleapis.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Salıncak · Hibrit</title>
 <style>/*STYLE*/</style>
 </head>
 <body><div id="previewHelp" class="warning">Etkileşimli pilot yüklenmediyse bu dosyayı önizleme yerine bir tarayıcıda açın. iPad için paket içindeki Safari kılavuzuna bakın.</div>
 <svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
 <symbol id="swing" viewBox="0 0 42 42"><path d="M9 4v19m24-19v19" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="21" cy="14" r="4.7" fill="currentColor"/><path d="M13.8 27q1-7 7.2-7t7.2 7M9 25q12 7 24 0l2 4q-14 10-28 0Z" fill="currentColor"/></symbol>
 </defs></svg>
-<header class="top"><div class="wrap topline"><button id="home" class="brand" title="Vaka raporuna dön"><span><svg viewBox="0 0 42 42"><use href="#swing"/></svg></span>Salıncak <small>PİLOT</small></button>
+<header class="top"><div class="wrap topline"><button id="home" class="brand" title="Vaka raporuna dön"><span><svg viewBox="0 0 42 42"><use href="#swing"/></svg></span>Salıncak <small>HİBRİT</small></button>
 <nav id="nav" aria-label="Modüller">
 <button data-page="case" data-icon="page" class="active">Vaka raporu</button>
 <button data-page="cards" data-icon="grid">Kitaplık</button>
 <button data-page="papers" data-icon="book">Literatür</button>
 <button data-page="archive" data-icon="folder">Arşiv</button>
-</nav><span class="offline" title="Raporlama için ağ veya API anahtarı gerekmez"><i></i>Çevrimdışı</span></div></header>
+</nav><button id="aiSettings" type="button" title="Gemini ayarları"><i></i><span id="aiState">Gemini kapalı</span></button></div></header>
 <main class="wrap">
 <section id="case">
 <div class="pagehead"><div><h1>Vaka raporu</h1><p id="current"></p></div><div class="actions"><button id="samples" data-icon="layers">Örnek vakalar <small>30</small></button><button class="primary" id="new" data-icon="plus">Yeni vaka</button></div></div>
@@ -32,7 +32,7 @@
 <button class="active" data-step="notes" data-icon="edit">Notlar</button><button data-step="metric" data-icon="ruler">Ölçümler</button><button data-step="interpret" data-icon="bulb">Yorum ve plan</button>
 </div>
 <form id="entry" autocomplete="off">
-<textarea name="synthesis" hidden></textarea><textarea name="original" hidden></textarea><textarea name="reviews" hidden></textarea><div id="notes">
+<textarea name="synthesis" hidden></textarea><textarea name="airisk" hidden></textarea><textarea name="original" hidden></textarea><textarea name="reviews" hidden></textarea><div id="notes">
 <div class="row three">
 <label>Rapor türü<select name="kind"><option>İlk değerlendirme</option><option>İlerleme</option><option>Sonlandırma</option></select></label>
 <label>Vaka kodu<input name="code" placeholder="P-01" maxlength="60" required></label>
@@ -97,10 +97,10 @@
 <div class="lab"><span id="pubCount"></span><a id="online" target="_blank" rel="noreferrer">PubMed’de ara ↗</a></div><div id="pubResults"></div><button id="more">Daha fazla göster</button>
 </section>
 <section id="archive" hidden>
-<div class="pagehead"><div><h1>Pilot arşivi</h1><p>Bu tarayıcıda saklanan bağımsız vaka kopyaları</p></div><button id="import" data-icon="folder">Dosyadan aç</button><input type="file" accept=".json,application/json" hidden id="file"></div>
+<div class="pagehead"><div><h1>Arşiv</h1><p>Bu tarayıcıda saklanan bağımsız vaka kopyaları</p></div><button id="import" data-icon="folder">Dosyadan aç</button><input type="file" accept=".json,application/json" hidden id="file"></div>
 <p class="fine">Arşiv bu dosyanın tarayıcı depolamasına bağlıdır. Taşımak için vaka dosyasını indirin. Yeni bir kayıt önceki sürümü değiştirmez.</p><div id="archives"></div>
 </section>
-<footer>Salıncak · 0.4　/　Eğitim amaçlı pilot　·　Gerçek kişisel bilgi girmeyin.</footer>
+<footer>Salıncak · Hibrit 0.5　/　Eğitim amaçlı pilot　·　Gerçek kişisel bilgi girmeyin.</footer>
 </main>
 <dialog id="dialog" aria-labelledby="dialogTitle"><div class="dialoghead"><h2 id="dialogTitle"></h2><button id="dismiss" data-icon="close" aria-label="Kapat"></button></div><div id="inside"></div></dialog>
 <div id="toast" role="status" hidden></div>
