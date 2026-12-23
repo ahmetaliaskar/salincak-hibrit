@@ -57,7 +57,7 @@ for line in data('cases'):
 assert len(cases)==30
 for c in cases:assert c['expected'] in {r['name'] for r in cards},c['expected']
 lib.pop('cases')
-lib['version']='0.7'
+lib['version']='0.8'
 lib['use']='Kurgusal eğitim örnekleri. Raporlardan çevrilen kartlar dışında kart, soru ve cümleler tasarım önerisidir. Uzman doğrulaması yapılmadı.'
 def papers():
  # Sayfaya yalnızca kullanılan alanlar girer. Kanıt türü PubMed yayın türünden gelir.
@@ -73,7 +73,7 @@ def encode(v):return json.dumps(v,ensure_ascii=False,separators=(',',':')).repla
 (root/'examples.json').write_text(json.dumps(cases,ensure_ascii=False,indent=2))
 if (root/'index.html').exists():
  payload=dict(**lib,reportCases=json.loads(read("data/reportCases.json")),examples=[dict(name=c['name'],record=c['record']) for c in cases],papers=papers())
- out=read('index.html').replace('/*STYLE*/',read('style.css')).replace('/*PAYLOAD*/',encode(payload)).replace('/*APP*/','\n'.join(read(f+'.js') for f in ['engine','language','guard','clinical','synthesis','ai','compose','word','app']))
+ out=read('index.html').replace('/*STYLE*/',read('style.css')).replace('/*PAYLOAD*/',encode(payload)).replace('/*APP*/','\n'.join(read(f+'.js') for f in ['engine','language','guard','clinical','synthesis','ai','compose','word','sablon','uzun','app']))
  (root/'Salincak-Hibrit.html').write_text(out,encoding='utf-8')
  (root/'docs').mkdir(exist_ok=True)
  (root/'docs/index.html').write_text(out,encoding='utf-8')

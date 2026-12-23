@@ -8,7 +8,7 @@ const engine=process.env.ENGINE||'chromium',out=process.env.TEST_OUT||'test-outp
  const p=await ctx.newPage(),errors=[],net=[];
  p.setDefaultTimeout(5500);p.on('pageerror',e=>errors.push(e.message));p.on('request',r=>{if(/^http/.test(r.url()))net.push(r.url())});
  const tap=s=>p.locator(s).tap(),fill=(s,v)=>p.fill(s,v),text=s=>p.textContent(s);
- const home=pathToFileURL(path.resolve('Salincak-Hibrit.html')).href;
+ const home=pathToFileURL(path.resolve('Salincak-Hibrit.html')).href+'#not';
  await p.goto(home);await tap('#new');await fill('[name=code]','T-01');await fill('#obs','Hamura dokunmak istemedi.');
  await p.reload();assert.equal(await p.inputValue('#obs'),'Hamura dokunmak istemedi.');assert((await text('#draftStatus')).includes('geri yüklendi'));
  await tap('#save');await fill('#obs','Çorap dikişinden rahatsız oluyor.');await tap('#save');

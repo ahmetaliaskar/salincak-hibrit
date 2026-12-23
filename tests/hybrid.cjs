@@ -16,7 +16,7 @@ const engine=process.env.ENGINE||'chromium',out=process.env.TEST_OUT||'test-outp
  });
  const tap=s=>p.locator(s).tap(),fill=(s,v)=>p.fill(s,v),text=s=>p.textContent(s);
  const fits=async()=>assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth&&document.querySelector('#dialog').scrollWidth<=document.querySelector('#dialog').clientWidth+1));
- await p.goto(pathToFileURL(path.resolve('Salincak-Hibrit.html')).href);
+ await p.goto(pathToFileURL(path.resolve('Salincak-Hibrit.html')).href+'#not');
  assert.equal(await text('#aiState'),'Gemini kapalı');
  await tap('#new');await fill('[name=code]','GIZLI-7');await fill('[name=age]','6 yaş');await fill('[name=history]','Annesi saç yıkarken ağladığını anlattı.');
  await fill('[name=priority]','Aile banyonun rahat geçmesini istiyor.');await fill('#obs','Tıraş köpüğüne parmak ucuyla değdi ve hemen havluya uzandı. Topu göğsünde tuttu.');

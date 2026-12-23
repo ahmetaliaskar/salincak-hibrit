@@ -9,7 +9,7 @@ const engine=process.env.ENGINE||'chromium',out=process.env.TEST_OUT||'test-outp
  p.setDefaultTimeout(6000);p.on('pageerror',e=>errors.push(e.message));let fail=false;
  await ctx.route(/^https?:/,r=>{urls.push(r.request().url());return fail?r.abort():r.fulfill({status:200,headers:{'access-control-allow-origin':'*'},contentType:'text/xml',body:'<A><Abstract><AbstractText Label="METHODS">Kids &lt;img src=x onerror=alert(1)&gt; played.</AbstractText><AbstractText>End.</AbstractText></Abstract></A>'})});
  const tap=s=>p.locator(s).tap(),shot=n=>p.screenshot({path:out+'/'+n+'.png'});
- await p.goto(pathToFileURL(path.resolve('Salincak-Hibrit.html')).href);await shot('rapor');
+ await p.goto(pathToFileURL(path.resolve('Salincak-Hibrit.html')).href+'#not');await shot('rapor');
  await tap('#examplesMenu summary');await shot('menu');await tap('#case h1');assert(!await p.isVisible('#samples'));
  await tap('nav [data-page=cards]');await shot('konular');await p.locator('[data-group]').nth(1).tap();await shot('kartlar');
  await p.locator('#cardResults [data-id]').first().tap();await shot('kart');await tap('[data-phrase="0"]');await tap('#confirmPhrase');await tap('#addPhrase');assert(await p.isVisible('#paper'));

@@ -66,10 +66,12 @@ function nav(page){
  if(page==='cards')drawCards();
  if(page==='papers')drawPapers();
  if(page==='archive')drawArchive();
+ if(page==='uzun')longReport.visible();
  window.scrollTo(0,0);
 }
 for(const b of all('[data-page]'))b.onclick=()=>nav(b.dataset.page);
-$('#home').onclick=()=>nav('case');
+$('#home').onclick=()=>nav('uzun');
+const longReport=LongReport({$,all,html,show,esc,link,open,confirmAction,toast,saveFile});
 function step(name){
  for(const b of all('[data-step]')){
   const chosen=b.dataset.step===name;
@@ -718,5 +720,5 @@ $('#exportPubs').onclick=()=>{
 window.addEventListener('beforeunload',e=>{if(changed){e.preventDefault();e.returnValue=''}});
 window.addEventListener('pagehide',()=>{if(changed&&!hasStorage)remember()});
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&changed&&!hasStorage)remember()});
- recover();show('#previewHelp',false);
+ recover();nav(location.hash==='#not'?'case':'uzun');show('#previewHelp',false);
 })();

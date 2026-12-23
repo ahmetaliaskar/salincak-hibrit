@@ -12,7 +12,7 @@ fs.mkdirSync(out,{recursive:true});
   p.on('pageerror',e=>errors.push(e.message));
   p.on('request',r=>{if(/^https?:/.test(r.url()))requests.push(r.url())});
   p.on('console',m=>{if(m.type()==='error')errors.push(m.text())});
-  await p.goto(pathToFileURL(path.resolve('Salincak-Hibrit.html')).href);
+  await p.goto(pathToFileURL(path.resolve('Salincak-Hibrit.html')).href+'#not');
   const click=selector=>p.locator(selector).click(),text=s=>p.locator(s).textContent(),fill=(s,v)=>p.locator(s).fill(v);
   for(const [i,{record:r}] of cases.entries()){
    await click('#examplesMenu summary');await click('#samples');await click('[data-sample="'+i+'"]');
@@ -70,12 +70,12 @@ fs.mkdirSync(out,{recursive:true});
   await click('[data-delete]');await click('#apply');assert.equal(await p.locator('[data-open]').count(),0);
   for(const width of [375,768,1024]){
    await p.setViewportSize({width,height:820});
-   for(const page of ['case','cards','papers','archive']){
+   for(const page of ['uzun','case','cards','papers','archive']){
     if(page==='papers')await click('#library [data-page=papers]');else await click('nav [data-page='+page+']');
     assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),page+' '+width);
    }
   }
-  await click('[data-page=case]');await click('#new');await fill('[name=code]','TEST-03');
+  await click('nav [data-page=case]');await click('#new');await fill('[name=code]','TEST-03');
   const raw='zil çalınca kulaklarını kapattı. Rahatsız olduğunu söylemedi.\nsol tek ayak 3,5 sn desteksiz';
   await fill('#obs',raw);
   await p.setViewportSize({width:375,height:812});

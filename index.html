@@ -13,15 +13,17 @@
 <svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
 <symbol id="swing" viewBox="0 0 42 42"><path d="M9 4v19m24-19v19" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="21" cy="14" r="4.7" fill="currentColor"/><path d="M13.8 27q1-7 7.2-7t7.2 7M9 25q12 7 24 0l2 4q-14 10-28 0Z" fill="currentColor"/></symbol>
 </defs></svg>
-<header class="top"><div class="wrap topline"><button id="home" class="brand" title="Vaka raporuna dön"><span><svg viewBox="0 0 42 42"><use href="#swing"/></svg></span>Salıncak</button>
+<header class="top"><div class="wrap topline"><button id="home" class="brand" title="Kişilere dön"><span><svg viewBox="0 0 42 42"><use href="#swing"/></svg></span>Salıncak</button>
 <nav id="nav" aria-label="Modüller">
-<button data-page="case" data-icon="page" class="active">Rapor</button>
+<button data-page="uzun" data-icon="grid" class="active">Kişiler</button>
+<button data-page="case" data-icon="edit">Kısa not</button>
 <button data-page="cards" data-icon="book">Kitaplık</button>
 <button data-page="archive" data-icon="folder">Arşiv</button>
 </nav><button id="aiSettings" type="button" title="Gemini ayarları"><i></i><span id="aiState">Gemini kapalı</span></button></div></header>
 <main class="wrap">
-<section id="case">
-<div class="pagehead"><div><h1>Vaka raporu</h1><p id="current"></p></div><div class="actions"><details class="menu" id="examplesMenu"><summary>Örnekler</summary><div><button id="reports" type="button">Hazır rapor örnekleri<small>Baştan sona doldurulmuş 4 vaka</small></button><button id="samples" type="button">Kısa vakalar<small>Denemek için 30 kurgusal not</small></button><button id="labTest" type="button">Cümle dene<small>Rapora eklemeden cümle inceleyin</small></button></div></details><button id="new" data-icon="plus">Yeni vaka</button></div></div>
+<section id="uzun"></section>
+<section id="case" hidden>
+<div class="pagehead"><div><h1>Kısa not</h1><p id="current"></p></div><div class="actions"><details class="menu" id="examplesMenu"><summary>Örnekler</summary><div><button id="reports" type="button">Hazır rapor örnekleri<small>Baştan sona doldurulmuş 4 vaka</small></button><button id="samples" type="button">Kısa vakalar<small>Denemek için 30 kurgusal not</small></button><button id="labTest" type="button">Cümle dene<small>Rapora eklemeden cümle inceleyin</small></button></div></details><button id="new" data-icon="plus">Yeni vaka</button></div></div>
 <p id="safety" role="alert" hidden></p><p id="changedSummary" class="warning" hidden>Notlar değişti. Önceki yorum ve hedef rapordan çıkarıldı. Raporu yeniden hazırlayın.</p>
 <div class="workspace">
 <div class="input-side">
@@ -99,10 +101,10 @@
 <p class="fine foot">PubMed’den 23 Aralık 2026’da otomatik derlendi, tek tek değerlendirilmedi. Rapora girmez. <a id="online" target="_blank" rel="noreferrer">PubMed’de ara ↗</a></p>
 </section>
 <section id="archive" hidden>
-<div class="pagehead"><div><h1>Arşiv</h1><p>Bu tarayıcıda sakladığınız vakalar</p></div><button id="import" data-icon="folder">Dosyadan aç</button><input type="file" accept=".json,application/json" hidden id="file"></div>
+<div class="pagehead"><div><h1>Arşiv</h1><p>Bu tarayıcıda sakladığınız kısa notlar. Kişi kartları ve raporlar “Kişiler” bölümünde durur.</p></div><button id="import" data-icon="folder">Dosyadan aç</button><input type="file" accept=".json,application/json" hidden id="file"></div>
 <p class="fine">Tarayıcı verileri silinirse arşiv de silinir. Önemli vakaları “Dosyaya kaydet” ile ayrıca saklayın.</p><div id="archives"></div>
 </section>
-<footer>Salıncak 0.7 · Eğitim amaçlıdır. Yalnızca kurgusal vakalar yazın, gerçek kişi bilgisi girmeyin.</footer>
+<footer>Salıncak 0.8 · Eğitim amaçlıdır. Yalnızca kurgusal vakalar yazın, gerçek kişi bilgisi girmeyin.</footer>
 </main>
 <dialog id="dialog" aria-labelledby="dialogTitle"><div class="dialoghead"><h2 id="dialogTitle"></h2><button id="dismiss" data-icon="close" aria-label="Kapat"></button></div><div id="inside"></div></dialog>
 <div id="toast" role="status" hidden></div>

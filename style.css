@@ -241,3 +241,59 @@ label small,summary small{font-weight:400;color:var(--sub);margin-left:4px;font-
 
 .card b small{flex:none;font-size:12px;font-weight:500;color:var(--sub)}
 .quote{margin:4px 2px 14px;overflow-wrap:anywhere}
+
+/* 0.8: adım adım uzun rapor */
+#uzun>h2{margin:26px 0 12px}
+#uzun>.notice,#uzun>details{margin-top:22px}
+.typeGroup{margin:22px 0 0;font-size:15px}
+.typeGroup+.grid{margin-top:9px}
+#longBody .grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.longPaper h5{margin:12px 0 4px;font:600 16px/1.3 'Times New Roman',serif;color:#111}
+.longList{background:#fff;border:1px solid var(--hair);border-radius:14px;overflow:hidden}
+.longItem{display:flex;align-items:center;gap:12px;padding-right:18px}
+.longItem+.longItem{border-top:1px solid var(--hair)}
+.longItem .pick{flex:1;min-width:0;justify-content:flex-start;text-align:left;border:0;box-shadow:none;border-radius:0;padding:13px 18px;overflow-wrap:anywhere}
+.longWork{display:grid;grid-template-columns:270px minmax(0,1fr);gap:24px;align-items:start}
+.longSteps{flex-direction:column;align-items:stretch;gap:3px;position:sticky;top:16px}
+.longSteps button{justify-content:flex-start;text-align:left;font-size:14px;padding:9px 10px;border-radius:10px}
+.longSteps i{flex:none;display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:#e4eae5;box-shadow:none;color:var(--deep);font:600 12px/1 -apple-system,Arial,sans-serif}
+.longSteps .done i,.longSteps .active i{background:var(--pine);color:#fff}
+.longSteps span{flex:1}
+.longSteps small{background:none;padding:0;font-weight:500;color:var(--sub)}
+.longBody{padding:24px 28px 28px;min-width:0}
+.longBody h2+p{margin-top:5px}
+.longBody>h2:not(:first-child){margin-top:26px}
+.idRow{margin-bottom:26px;align-items:end}
+.longField:not(:empty){margin-top:26px;scroll-margin-top:16px}
+.longField>label,.longField h3{font-size:16px;font-weight:600;color:var(--deep)}
+.longField>.fine{margin-top:3px}
+.longField>textarea{min-height:112px;max-height:none}
+.longRow{border-top:1px solid var(--hair);padding:12px 0 16px}
+.longRows{margin-top:10px}
+.longRowHead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
+.longCells{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:flex-start}
+.longCells label{flex:1 1 200px;min-width:0}
+.longCells .wide{flex-basis:100%}
+.longCells .level{flex-basis:140px}
+.longCells textarea{min-height:44px;max-height:none}
+.longPager{display:flex;justify-content:space-between;gap:12px;margin-top:32px;padding-top:18px;border-top:1px solid var(--hair)}
+.longCheck .line{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px solid var(--hair);font-size:14px;overflow-wrap:anywhere}
+.longPaper{margin:14px 0 28px;padding:28px 32px;border:1px solid var(--hair);background:#fff;font-family:'Times New Roman',serif;font-size:16px;color:#1b1b1b;overflow-wrap:anywhere}
+.longPaper p{color:inherit;margin:0 0 9px;line-height:1.6}
+.longPaper h3,.longPaper h4{font-family:inherit;color:#111}
+.longPaper h3{font-size:19px;margin:26px 0 8px}
+.longPaper h3.t{font-size:22px;margin-top:0}
+.longPaper h4{font-size:16px;margin:16px 0 6px}
+.scroll{overflow-x:auto;margin:6px 0 14px}
+.longPaper table{border-collapse:collapse;width:100%;font-size:14px}
+.longPaper th,.longPaper td{border:1px solid #999;padding:6px 8px;text-align:left;vertical-align:top;white-space:pre-wrap;min-width:90px}
+.longPaper th:first-child{min-width:34px}
+@media(max-width:850px){
+ .longWork{grid-template-columns:minmax(0,1fr);gap:14px}
+ .longSteps{order:0;min-width:0;flex-direction:row;overflow-x:auto;position:static;padding:4px 2px;justify-content:flex-start}
+ .longSteps button{flex:none;padding:6px}
+ .longSteps button:not(.active) span,.longSteps small{display:none}
+ .longBody{padding:18px 16px 22px}
+ .longPaper{padding:18px 16px}
+}
+@media print{#uzun{display:none!important}}
