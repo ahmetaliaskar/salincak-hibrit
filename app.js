@@ -58,9 +58,11 @@ function nav(page){
  active=page;
  for(const btn of all('[data-page]')){
   const same=btn.dataset.page===page;
-  show('#'+btn.dataset.page,same);btn.classList.toggle('active',same);
-  if(same)btn.setAttribute('aria-current','page');else btn.removeAttribute('aria-current');
+  const lit=same||btn.dataset.page==='cards'&&page==='papers'&&!!btn.closest('nav');
+  show('#'+btn.dataset.page,same);btn.classList.toggle('active',lit);
+  if(lit)btn.setAttribute('aria-current','page');else btn.removeAttribute('aria-current');
  }
+ show('#library',page==='cards'||page==='papers');
  if(page==='cards')drawCards();
  if(page==='papers')drawPapers();
  if(page==='archive')drawArchive();
@@ -82,9 +84,8 @@ function go(key){
  if(['measure','left','right'].includes(key))step('metric');
  else if(['basis','hypothesis','alternative','plan','goal','reason','follow'].includes(key))step('interpret');
  else step('notes');
- if(['tool','strength'].includes(key))$('#extra').open=true;
  const f=field(key==='left'||key==='right'?key+'.value':key);
- if(f){f.focus({preventScroll:true});f.scrollIntoView({block:'center'})}
+ if(f){const fold=f.closest('details');if(fold)fold.open=true;f.focus({preventScroll:true});f.scrollIntoView({block:'center'})}
 }
 const dim={...Pilot.dims,value:'Değer'};
 const placeholders={task:'Tek ayak duruşu',unit:'saniye',support:'Desteksiz',side:'Sağ',surface:'Düz zemin',method:'İlk deneme',value:'5'};
@@ -101,7 +102,7 @@ function load(record,name=null,id=''){
  for(const k of ['kind',...Object.keys(Pilot.keys)])field(k).value=x[k];
  field('measure').checked=x.measure;
  for(const t of ['left','right'])for(const k of Object.keys(dim))field(t+'.'+k).value=x[t][k];
- example=name;changed=false;$('#extra').open=false;
+ example=name;changed=false;$('#extra').open=false;$('#ownIdea').open=!!x.hypothesis;
  step('notes');nav('case');render();
 }
 function switchTo(record,name,id){
@@ -138,7 +139,7 @@ function checkApproval(box,apply,fields){
 $('#rewrite').onclick=()=>{
  const f=readForm(),rows=Turkish.analyze(f.obs,DATA.cards);
  if(!rows.length){go('obs');toast('Önce bir gözlem yazın.');return}
- open('Türkçe düzenleme','<p class="fine">Cümleleri ve olası anlamları kontrol edin. Etiketler yalnızca inceleme içindir. Özgün not saklanır.</p>'+
+ open('Türkçeyi düzelt','<p class="fine">Cümleleri ve olası anlamları kontrol edin. Etiketler yalnızca inceleme içindir. Özgün not saklanır.</p>'+
  '<div class="analysisList">'+rows.map(describe).join('')+'</div>'+
  '<div class="aiLine"><button type="button" id="aiEdit">Gemini ile düzelt</button><span id="aiEditStatus" class="fine" role="status"></span></div><label>Düzenlenebilir öneri<textarea id="revision" rows="6">'+esc(Turkish.paragraph(rows))+'</textarea></label>'+
  '<p class="fine">Ölçüleri, aktaran kişiyi ve olumsuz ifadeleri ilk notla karşılaştırın. Not değişirse bağlantılı yorumlar yeniden incelenir.</p>'+
@@ -216,7 +217,7 @@ function clinicalDialog(index=-1){
  };
  sel.onchange=draw;draw();
 }
-$('#clinical').onclick=$('#assist').onclick=()=>clinicalDialog();
+$('#assist').onclick=()=>clinicalDialog();
 $('#stale').onclick=()=>go('review');
 
 const draftKey='salincak.hibrit.draft';
@@ -226,7 +227,7 @@ function remember(){
  try{
   localStorage.setItem(draftKey,JSON.stringify({record:readForm(),name:example,id:documentId,changed}));
   hasStorage=true;
-  $('#draftStatus').textContent='Form taslağı bu tarayıcıda saklandı · Yalnızca kurgusal veri girin.';
+  $('#draftStatus').textContent='Taslak bu tarayıcıda saklandı.';
  }catch{
   hasStorage=false;
   $('#draftStatus').textContent='Otomatik kayıt kullanılamıyor. Ayrılmadan önce Dosyaya kaydet düğmesini kullanın.';
@@ -243,7 +244,7 @@ function recover(){
   render();
  }else load(DATA.examples[0].record,DATA.examples[0].name);
  recovering=false;remember();
- if(data?.record&&hasStorage)$('#draftStatus').textContent='Son taslak geri yüklendi. Değişiklikler bu tarayıcıda saklanır.';
+ if(data?.record&&hasStorage)$('#draftStatus').textContent='Son taslak geri yüklendi.';
 }
 $('#labTest').onclick=()=>{
  const key='salincak.hibrit.lab';
@@ -337,8 +338,8 @@ function aiDraft(f,goal){
   if(d.risks.length)aiRiskDialog(f,d,goal);else aiReview(f,d,goal);
  }).catch(e=>{
   if(mine.signal.aborted)return;
-  open('Gemini taslağı alınamadı','<p class="warning">'+esc(e.message)+'</p><p>Notlarınız duruyor. Kurallı taslakla devam edebilirsiniz.</p><div class="actions"><button id="aiBack">Rapor hazırlığına dön</button><button id="aiRetry" class="primary">Yeniden dene</button></div>');
-  $('#aiBack').onclick=()=>{dialog.close();wizard()};$('#aiRetry').onclick=()=>aiDraft(f,goal);
+  open('Gemini taslağı alınamadı','<p class="warning">'+esc(e.message)+'</p><p>Notlarınız duruyor. Gemini olmadan da devam edebilirsiniz.</p><div class="actions"><button id="aiBack">Gemini olmadan devam et</button><button id="aiRetry" class="primary">Yeniden dene</button></div>');
+  $('#aiBack').onclick=()=>{dialog.close();wizard(true)};$('#aiRetry').onclick=()=>aiDraft(f,goal);
  }).finally(()=>clearInterval(tick));
 }
 function aiRiskDialog(f,d,goal,resume=false){
@@ -391,7 +392,7 @@ async function aiEdit(f){
  finally{btn.disabled=false}
 }
 aiBadge();
-function wizard(){
+function wizard(manual=false){
  const f=readForm(),m=Synthesis.inspect(f),old=Synthesis.read(f);
  const flagged=Synthesis.aiRisk(f);
  if(!m.risk&&flagged){aiRiskDialog(f,{risks:flagged.items},null,true);return}
@@ -402,18 +403,19 @@ function wizard(){
  const rulePrior=prior?.ai?null:prior;
  const initial=rulePrior?.focus||demo?.focus||m.focus;
  const g=prior?prior.g:demo?.goal;
- const rows=m.rows.map(r=>'<label class="recordChoice'+(r.why?' blocked':'')+'"><input type="checkbox" data-source="'+r.id+'" '+(r.why?'disabled':'')+'><span><b>'+r.id+'</b> '+esc(r.raw)+'<small>'+esc(r.why||r.keys.map(k=>Synthesis.labels[k]).join(' · ')||'Bağlam')+'</small></span></label>').join('');
+ const rows=m.rows.map(r=>'<label class="recordChoice'+(r.why?' blocked':'')+'"><input type="checkbox" data-source="'+r.id+'" '+(r.why?'disabled':'')+'><span><b>'+r.id+'</b> '+esc(r.raw)+'<small>'+esc(r.why||r.keys.map(k=>Synthesis.labels[k]).join(' · '))+'</small></span></label>').join('');
  const nums=[['base','Başlangıç'],['total','Fırsat sayısı'],['aim','Hedef'],['weeks','Süre (hafta)']];
  const inputs=([k,label])=>'<label>'+label+'<input id="goal-'+k+'" value="'+esc(g?.[k])+'" '+(nums.some(n=>n[0]===k)?'inputmode="numeric"':'')+'></label>';
- open('Bütüncül rapor hazırla','<div id="workflow"><div id="pickSources"><p class="fine">Ö, öyküyü ve G, gözlem notunu gösterir. Aynı etkinlikle ilgili cümleleri seçin. Seçmedikleriniz de özgün kayıtta görünür.</p>'+
+ open('Yorum taslağı hazırla','<div id="workflow"><div id="pickSources">'+
  (old?.stale?'<p class="warning">Kayıt değişti. Önceki yorum ve hedef çıktıdan kaldırıldı. Yeni dayanakları inceleyin.</p>':'')+
  '<div class="notice"><b>Öncelik</b> · '+esc(f.priority||'Girilmedi')+'</div>'+
- '<label>Günlük etkinlik<select id="routine">'+Object.entries(Synthesis.routines).map(([k,v])=>'<option value="'+k+'">'+v[0]+'</option>').join('')+'</select></label>'+
- '<div class="choices">'+rows+'</div><div class="fine" id="selectionCount"></div>'+
  '<label class="tick"><input type="checkbox" id="useGoal" '+(g?'checked':'')+'> Ölçülebilir katılım hedefi ekle</label>'+
  '<div id="builder"><p class="fine">'+(demo?'Kurgusal örnek değerleri. ':'')+'Aynı koşullarda başarılı olunan fırsatları girin. Eksik değerler tahmin edilmez.</p>'+
  inputs(['activity','Başarı olarak sayılacak eylem'])+'<div class="row">'+inputs(['setting','Ortam'])+inputs(['help','Destek koşulu'])+'</div><div class="row">'+nums.map(inputs).join('')+'</div>'+inputs(['by','İzlem aracı ve kaydı tutacak kişi'])+'</div>'+
- '<p id="invalidGoal" class="warning" role="status" hidden></p><div class="actions">'+(old?'<button id="removeSummary">Yorumu kaldır</button>':'')+'<button id="makeDraft">Kurallarla taslak</button><button id="aiDraft" class="primary">Gemini ile taslak</button></div><p class="fine">Gemini bütün öykü ve gözlem cümlelerini okur, dayanaklarını kendisi gösterir. Yukarıdaki seçim yalnızca kurallı taslak içindir. Hedef ikisinde de kullanılır.</p>'+(prior?.ai?'<button id="aiReopen" class="link">Onaylı Gemini yorumunu düzenle</button>':'')+'</div><div id="editSummary" hidden></div></div>');
+ '<p id="invalidGoal" class="warning" role="status" hidden></p><div class="actions">'+(old?'<button id="removeSummary">Yorumu kaldır</button>':'')+(prior?.ai?'<button id="aiReopen">Onaylı yorumu düzenle</button>':'')+'<button id="aiDraft" class="primary">Gemini ile taslak hazırla</button></div><p class="fine">Gemini notlarınızı okur ve yorumlar önerir. Hangisinin rapora gireceğini siz seçersiniz.</p>'+
+ '<details id="manual"'+(manual||!aiReady()||demo||rulePrior?' open':'')+'><summary>Gemini olmadan hazırla</summary><p class="fine">Bir günlük etkinlik seçin ve onunla ilgili cümleleri işaretleyin. Ö öyküyü, G gözlemi gösterir.</p>'+
+ '<label>Günlük etkinlik<select id="routine">'+Object.entries(Synthesis.routines).map(([k,v])=>'<option value="'+k+'">'+v[0]+'</option>').join('')+'</select></label>'+
+ '<div class="choices">'+rows+'</div><div class="fine" id="selectionCount"></div><div class="actions"><button id="makeDraft">Seçtiklerimle taslak hazırla</button></div></details></div><div id="editSummary" hidden></div></div>');
  const routine=$('#routine'),checks=all('[data-source]'),useGoal=$('#useGoal');
  const selected=()=>checks.filter(c=>c.checked).map(c=>c.dataset.source);
  const refresh=()=>{
@@ -464,25 +466,28 @@ function wizard(){
   };
  };
 }
-$('#writeReport').onclick=wizard;$('#reports').onclick=showcase;
+$('#writeReport').onclick=()=>wizard();
+for(const b of all('#examplesMenu button'))b.addEventListener('click',()=>$('#examplesMenu').open=false);
+document.addEventListener('click',e=>{if(!e.target.closest('#examplesMenu'))$('#examplesMenu').open=false});
+$('#reports').onclick=showcase;
 
 function render(){
  const f=readForm(),r=Pilot.report(f);current=r;renderReviews(f);remember();
  show('#safety',!!r.risk);show('#changedSummary',r.stale&&!r.risk);
  if(r.risk)$('#safety').textContent=r.risk.hit+' · '+Guard.alert;
- $('#writeReport').textContent=r.summary?'Raporu düzenle':'Rapor hazırla';
+ $('#writeReport').textContent=r.summary?'Yorum taslağını düzenle':'Yorum taslağı hazırla';
  $('#reviewList').hidden=!!r.risk;
  requestAnimationFrame(mobileLabel);
 
- html('#current',example?'<b>Kurgusal örnek</b>　·　'+esc(example)+(changed?' · Düzenlendi':''):changed?'Kaydedilmemiş değişiklikler var.':'Yalnızca eğitim için kurgusal bilgi kullanın.');
+ html('#current',example?'<b>Kurgusal örnek</b>　·　'+esc(example)+(changed?' · Düzenlendi':''):changed?'Arşivlenmemiş değişiklikler var.':'Soldaki alanları doldurun, rapor kendiliğinden oluşur.');
  show('#priorBox',f.kind!=='İlk değerlendirme');show('#closeFields',f.kind==='Sonlandırma');show('#pairs',f.measure);
  if(f.measure){
   $('#diff').classList.toggle('warn',!r.comparison.ok);
   $('#diff').textContent=r.comparison.ok?r.comparison.text:'Fark hesaplanmadı. '+r.comparison.why;
  }
  const hits=Pilot.find(f.obs,DATA.cards).slice(0,3);
- html('#tags',hits.length?'<small>İlgili kartlar</small>'+hits.map(({card})=>'<button type="button" data-id="'+card.id+'">'+esc(card.name)+'</button>').join(''):'<small>Gözlem yazdıkça ilgili kartlar burada önerilir.</small>');
- html('#paper','<div class="stationery"><div><div class="paperlabel">SALINCAK　/　PİLOT</div><h2>'+esc(r.heading)+'</h2><div class="meta">'+esc(r.meta)+'</div></div>'+tree+'</div>'+
+ html('#tags',hits.length?'<small>İlgili kartlar</small>'+hits.map(({card})=>'<button type="button" data-id="'+card.id+'">'+esc(card.name)+'</button>').join(''):'');
+ html('#paper','<div class="stationery"><div><div class="paperlabel">SALINCAK</div><h2>'+esc(r.heading)+'</h2><div class="meta">'+esc(r.meta)+'</div></div>'+tree+'</div>'+
  (r.sections.map((s,i)=>'<section class="block"><h3><span>'+String(i+1).padStart(2,'0')+'</span>'+s.title+'</h3>'+s.lines.map(l=>'<p class="paragraph" '+(l.id==='calculated'?'':'data-path="'+l.id+'" title="İlgili alanı düzenle"')+'>'+(l.label?'<b>'+esc(l.label)+'　</b>':'')+esc(l.text)+'</p>').join('')+'</section>').join('')||'<p class="fine">Girdiğiniz bilgiler burada rapora dönüşecek. Boş bırakılan bölümler gösterilmez.</p>')+'<p class="note">'+r.note+'</p>');
  for(const id of ['word','pdf','copy'])$('#'+id).disabled=!r.ready;
  const opened=$('#checks details')?.open||false;
@@ -597,23 +602,23 @@ $('#goalBuilder').onclick=()=>{
 function cardDialog(id){
  const c=DATA.cards.find(c=>c.id===id);
  if(!c)return;
- open(c.name,`<span class="pill">${c.group} · ${c.id}</span>
- <h3>${esc(c.ask)}</h3><p>${esc(c.fields.join(' · '))}</p>
- <div class="warning">${esc(c.limit)}</div>
- <h3>Örnekten not oluştur</h3>
- <p class="fine">Yalnızca vakada gözlenen bir ifadeyi seçin. Düzenleyip onaylamadan hiçbir cümle rapora eklenmez.</p>
+ open(c.name,`<h3>Notunuza cümle ekleyin</h3>
+ <p class="fine">Gördüğünüze uyan örneği seçin, gerekirse değiştirin.</p>
  ${c.phrases.map((t,i)=>'<button class="sentence" data-phrase="'+i+'">'+esc(t)+'</button>').join('')}
  <textarea id="phraseText" placeholder="Seçtiğiniz cümleyi düzenleyin veya kendi gözleminizi yazın." rows="3" aria-label="Eklenecek gözlem"></textarea>
- <label class="tick"><input id="confirmPhrase" type="checkbox"> Bu cümle kurgusal vaka notuyla uyumlu.</label>
+ <label class="tick"><input id="confirmPhrase" type="checkbox"> Bu cümle vaka notuma uyuyor.</label>
+ <div class="notice"><b>Not alırken sorun:</b> ${esc(c.ask)}<br><b>Kaydedin:</b> ${esc(c.fields.join(', '))}<br><b>Dikkat:</b> ${esc(c.limit)}</div>
  <div class="actions"><button id="backCards">Diğer kartlar</button><button class="primary" id="addPhrase" disabled>Gözleme ekle</button></div>
- <details><summary>İlgili kaynak notları</summary><p class="fine">Örnek cümleler ve sorular pilota aittir. Kaynaklar konuyla ilgili okuma bağlantılarıdır.</p>${c.refs.map(k=>refHtml(DATA.refs.find(r=>r.id===k))).join('')}</details>`);
+ <button id="cardPapers" class="link">Bu konudaki makaleler: ${esc(topicOf(c))} →</button>
+ <details><summary>Kaynak notları</summary><p class="fine">Örnek cümleler bu siteye aittir. Kaynaklar konuyla ilgili okuma bağlantılarıdır.</p>${c.refs.map(k=>refHtml(DATA.refs.find(r=>r.id===k))).join('')}</details>`);
  const msg=$('#phraseText'),check=$('#confirmPhrase'),add=$('#addPhrase');
  for(const b of all('.sentence'))b.onclick=()=>{
   all('.sentence').forEach(t=>t.classList.toggle('active',b===t));msg.value=c.phrases[+b.dataset.phrase];check.checked=false;add.disabled=true;
  };
  check.onchange=()=>add.disabled=!(check.checked&&msg.value.trim());
  msg.oninput=()=>{check.checked=false;add.disabled=true};
- $('#backCards').onclick=pickCard;
+ $('#backCards').onclick=()=>active==='case'?pickCard():dialog.close();
+ $('#cardPapers').onclick=()=>openTopic(topicOf(c));
  add.onclick=()=>{
   if(!check.checked||!msg.value.trim())return;
   if(field('obs').value.includes(msg.value.trim())){check.checked=false;add.disabled=true;msg.setCustomValidity('Aynı ifade gözlemde zaten var.');msg.reportValidity();msg.setCustomValidity('');return}
@@ -628,39 +633,82 @@ function pickCard(){
 }
 $('#choose').onclick=pickCard;
 $('#refs').onclick=()=>open('Kaynak notları','<p>Bu notlar klinik puanlama kuralları içermez. Bağlantılar çevrimiçi açılır.</p>'+DATA.refs.map(refHtml).join(''));
-html('#cardGroup',groupOptions(groups,'Tüm alanlar'));
+$('#nCards').textContent=DATA.cards.length;$('#nPapers').textContent=DATA.papers.length.toLocaleString('tr-TR');
+let cardGroup='';
+const cardButton=c=>'<button class="card" data-id="'+c.id+'"><b>'+esc(c.name)+'</b><span>'+esc(c.phrases[0])+'</span></button>';
 function drawCards(){
- const found=cardFilter($('#cardGroup').value,$('#cardQuery').value);
- $('#cardCount').textContent=found.length+' kart · Eşleşmeler inceleme içindir. Kendiliğinden rapora girmez.';
- html('#cardResults',found.map(c=>'<article class="item"><small class="pill">'+c.id+'  ·  '+esc(c.group)+'</small><h3>'+esc(c.name)+'</h3><p>'+esc(c.ask)+'</p><div class="lab"><button class="link" data-id="'+c.id+'">Kartı incele '+icon('arrow')+'</button></div></article>').join('')||'<p class="blank">Bu seçimde eşleşme yok.</p>');
+ const q=$('#cardQuery').value.trim(),browsing=!q&&!cardGroup;
+ const found=cardFilter(q?'':cardGroup,q);
+ $('#cardTitle').textContent=q?found.length+' kart bulundu':cardGroup||'Bir konu seçin';
+ show('#allCards',!browsing);
+ html('#cardResults',browsing?'<div class="grid">'+groups.map((g,i)=>{const list=cardFilter(g,'');return '<button class="topic" data-group="'+i+'"><b>'+esc(g)+'<small>'+list.length+'</small></b><span>'+esc(list.slice(0,4).map(c=>c.name).join(', '))+'…</span></button>'}).join('')+'</div>':
+  found.length?'<div class="grid">'+found.map(cardButton).join('')+'</div>':'<p class="blank">Bu aramada kart bulunamadı. Daha kısa bir sözcük deneyin.</p>');
+ for(const b of all('[data-group]'))b.onclick=()=>{cardGroup=groups[+b.dataset.group];drawCards();window.scrollTo(0,0)};
 }
-$('#cardQuery').oninput=$('#cardGroup').onchange=drawCards;
+$('#cardQuery').oninput=drawCards;
+$('#allCards').onclick=()=>{cardGroup='';$('#cardQuery').value='';drawCards()};
+// Kart alanından ilgili makale konusuna geçiş.
+const paperTopic={'Günlük yaşam':'Giyinme','Öz bakım':'Giyinme','Beslenme':'Beslenme','Okul':'Okul','Oyun':'Oyun','Hareket':'Denge','Duyusal bağlam':'Duyusal özellikler','Rutin':'Çevre ve katılım','Belgeleme':'Raporlama','El becerileri':'El kullanımı','Dikkat ve düzenleme':'Yürütücü işlevler','İletişim ve etkileşim':'Çevre ve katılım','Görsel algı ve düzen':'Yazı','Ev ve toplum yaşamı':'Çevre ve katılım'};
+const topicOf=c=>/uyku|gece|akşam/i.test(c.name)?'Uyku':/tuvalet/i.test(c.name)?'Tuvalet':/yazı|kalem|harf|dikte/i.test(c.name)?'Yazı':/taklit/i.test(c.name)?'Praksis':paperTopic[c.group];
 let fav=new Set(read(listKey));
-html('#pubGroup',groupOptions([...new Set(DATA.papers.flatMap(p=>p.topics))].sort((a,b)=>a.localeCompare(b,'tr')),'Tüm yayın konuları'));
-const pivots=DATA.papers.map(p=>Pilot.fold([p.pmid,p.title,p.author,p.doi,p.journal,p.year,...p.topics].join(' ')));
+const tally=f=>{const n={};for(const p of DATA.papers)for(const k of f(p))if(k)n[k]=(n[k]||0)+1;return n};
+const counted=(n,keys,title)=>'<option value="">'+title+'</option>'+keys.map(k=>'<option value="'+esc(k)+'">'+esc(k)+' ('+n[k]+')</option>').join('');
+{const t=tally(p=>p.topics),k=tally(p=>[p.kind]);
+ html('#pubGroup',counted(t,Object.keys(t).sort((a,b)=>a.localeCompare(b,'tr')),'Tüm konular'));
+ html('#pubKind',counted(k,['Sistematik derleme','Meta-analiz','Derleme','Randomize çalışma','Olgu sunumu','Kılavuz','Çalışma planı'].filter(x=>k[x]),'Tüm çalışma türleri'))}
+const pivots=DATA.papers.map(p=>Pilot.fold([p.pmid,p.title,p.author,p.doi,p.journal,p.year,p.kind,...p.topics].join(' ')));
+// Başlıklar İngilizce. Türkçe arama sözcükleri karşılıklarıyla birlikte aranır.
+const dictionary=Object.entries({otizm:'autis',otist:'autis',dehb:'adhd|attention deficit',dikkat:'attention',hiperaktiv:'hyperactiv',duyu:'sensory',butunle:'integration',islemle:'processing',modulasyon:'modulation',uyku:'sleep|bedtime',yemek:'mealtime|feeding|eating|food',beslen:'feeding|mealtime|food',secici:'selectiv|picky',tuvalet:'toilet',giyin:'dressing|self-care',ozbakim:'self-care',bakim:'care',oyun:'play',okul:'school',sinif:'classroom',ogretmen:'teacher',yazi:'handwriting|writing|dysgraphi',kalem:'pencil|handwriting',el:'hand',motor:'motor',ince:'fine',kaba:'gross',denge:'balance|postural',durus:'postur',vestibuler:'vestibular',proprio:'propriocept',dokun:'tactile|touch',taktil:'tactile',isitsel:'auditory',ses:'sound|auditory|noise',gorsel:'visual',algi:'percept',praksis:'praxi|dysprax|motor planning',dispraksi:'dysprax',taklit:'imitation',koordinasyon:'coordination',aile:'famil|parent|caregiver',anne:'mother|parent',baba:'father|parent',ebeveyn:'parent',hedef:'goal',degerlendir:'assessment|evaluation',olcek:'scale|measure',olcum:'measure',profil:'profile',guvenirlik:'reliab',gecerlik:'valid',katilim:'participation',cevre:'environment',serebral:'cerebral',palsi:'palsy',down:'down',prematur:'preterm|premature',bebek:'infant|bab',ergen:'adolescen',okuloncesi:'preschool',erken:'early',mudahale:'intervention',tedavi:'therapy|treatment',terapi:'therap',ergoterapi:'occupational therap',egzersiz:'exercise',kaygi:'anxi',davranis:'behavio',duygu:'emotion',sosyal:'social',iletisim:'communicat',teknoloji:'technology',sanal:'virtual',robot:'robot',uzaktan:'tele',salincak:'swing|vestibular',yelek:'vest',battaniye:'blanket',agirlik:'weighted',turk:'turk',cocuk:'child',yurutucu:'executive',islev:'function',egitim:'training|education',makas:'scissor|cutting',ogrenci:'student',kardes:'sibling',saglik:'health',beceri:'skill'}).map(([k,v])=>[k,v.split('|')]);
+const variants=w=>[w,...dictionary.filter(([k])=>k.length<4?w===k||w.startsWith(k+'i')&&w.length<6:w.startsWith(k)).flatMap(x=>x[1])];
+const abstracts=new Map();
+async function readAbstract(pmid){
+ if(abstracts.has(pmid))return abstracts.get(pmid);
+ const stop=new AbortController(),limitTimer=setTimeout(()=>stop.abort(),20000);
+ try{
+  const r=await fetch('https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id='+encodeURIComponent(pmid),{signal:stop.signal,credentials:'omit'});
+  if(!r.ok)throw Error();
+  const doc=new DOMParser().parseFromString(await r.text(),'text/xml');
+  const parts=[...doc.querySelectorAll('Abstract > AbstractText')].map(x=>[x.getAttribute('Label')||'',x.textContent.trim()]).filter(x=>x[1]);
+  if(!parts.length)throw Error();
+  abstracts.set(pmid,parts);return parts;
+ }finally{clearTimeout(limitTimer)}
+}
 function drawPapers(){
- const search=$('#pubQuery').value.trim(),q=Pilot.fold(search).split(' '),g=$('#pubGroup').value,pmc=$('#pmc').checked;
- const hits=DATA.papers.filter((p,i)=>(!pmc||p.pmc)&&(!g||p.topics.includes(g))&&(!showFav||fav.has(p.pmid))&&q.every(w=>pivots[i].includes(w)));
- $('#pubCount').textContent=hits.length+' eşleşme · '+Math.min(limit,hits.length)+' kayıt gösteriliyor';
- $('#favorites').textContent='Okuma listem ('+fav.size+')';$('#favorites').classList.toggle('active',showFav);
+ const search=$('#pubQuery').value.trim(),q=Pilot.fold(search).split(/\s+/).filter(Boolean).map(variants),g=$('#pubGroup').value,kind=$('#pubKind').value,pmc=$('#pmc').checked;
+ const hits=DATA.papers.filter((p,i)=>(!pmc||p.pmc)&&(!g||p.topics.includes(g))&&(!kind||p.kind===kind)&&(!showFav||fav.has(p.pmid))&&q.every(w=>w.some(v=>pivots[i].includes(v))));
+ const saved=DATA.papers.filter(p=>fav.has(p.pmid)).length;
+ $('#pubCount').textContent=hits.length.toLocaleString('tr-TR')+' makale · '+(showFav?'okuma listeniz':'sistematik derlemeler önce');
+ $('#favorites').textContent=showFav?'Tüm makaleler':'Okuma listem ('+saved+')';$('#favorites').classList.toggle('active',showFav);
  $('#favorites').setAttribute('aria-pressed',String(showFav));
- $('#exportPubs').disabled=!fav.size;
+ show('#exportPubs',showFav&&saved>0);
  show('#more',limit<hits.length);
  $('#online').href='https://pubmed.ncbi.nlm.nih.gov/?term='+encodeURIComponent(search);
- $('#online').textContent=search?'Sorguyu PubMed’de aç ↗':'PubMed’i aç ↗';
- html('#pubResults',hits.slice(0,limit).map(p=>`<article class="item"><h3>${esc(p.title)}</h3><p>${esc([p.author,p.journal,p.year].filter(Boolean).join(' · '))}</p>
- <div class="lab">${link(p.url,'PMID '+p.pmid)} ${p.doi?link('https://doi.org/'+p.doi,'DOI'):''} ${p.pmc?link('https://pmc.ncbi.nlm.nih.gov/articles/'+p.pmc+'/','PMC tam metin'):''}<button data-paper="${p.pmid}">${fav.has(p.pmid)?'Listeden çıkar':'Listeye ekle'}</button></div></article>`).join('')||'<p class="blank">Bu filtrelerde yayın bulunamadı.</p>');
+ html('#pubResults',hits.slice(0,limit).map(p=>`<article class="item">${p.kind?'<small class="pill">'+esc(p.kind)+'</small>':''}<h3 lang="en">${esc(p.title)}</h3><p>${esc([p.author&&p.author+(p.more?' ve ark.':''),p.year,p.journal].filter(Boolean).join(' · '))}</p>
+ <div class="actions"><button data-abstract="${p.pmid}" aria-expanded="false">Özeti oku</button><button data-paper="${p.pmid}">${fav.has(p.pmid)?'Listeden çıkar':'Listeme ekle'}</button>${p.pmc?link('https://pmc.ncbi.nlm.nih.gov/articles/'+p.pmc+'/','Tam metin'):''}${link(p.url,'PubMed')}</div><div class="abstract" lang="en" hidden></div></article>`).join('')||'<p class="blank">'+(showFav&&!saved?'Okuma listeniz boş. Makalelerdeki “Listeme ekle” düğmesini kullanın.':'Bu aramada makale bulunamadı. Filtreleri kaldırın veya daha az sözcük yazın.')+'</p>');
  for(const b of all('[data-paper]'))b.onclick=()=>{
   const next=new Set(fav),id=b.dataset.paper;
   if(next.has(id))next.delete(id);else next.add(id);
   fav=next;
   if(!write(listKey,[...fav]))toast('Liste yalnızca sekme açıkken korunacak.');
-  drawPapers();
+  if(showFav){drawPapers();return}
+  b.textContent=fav.has(id)?'Listeden çıkar':'Listeme ekle';
+  $('#favorites').textContent='Okuma listem ('+DATA.papers.filter(p=>fav.has(p.pmid)).length+')';
+ };
+ for(const b of all('[data-abstract]'))b.onclick=async()=>{
+  const box=b.closest('.item').querySelector('.abstract'),opened=!box.hidden;
+  box.hidden=opened;b.setAttribute('aria-expanded',String(!opened));b.textContent=opened?'Özeti oku':'Özeti kapat';
+  if(opened)return;
+  box.textContent='Özet PubMed’den alınıyor…';
+  try{box.innerHTML=(await readAbstract(b.dataset.abstract)).map(([k,t])=>'<p>'+(k?'<b>'+esc(k)+'</b> ':'')+esc(t)+'</p>').join('')}
+  catch{box.textContent='Özet alınamadı. İnternet bağlantısını kontrol edin veya PubMed bağlantısını açın.'}
  };
 }
 $('#favorites').onclick=()=>{limit=20;showFav=!showFav;drawPapers()};
 $('#more').onclick=()=>{limit+=20;drawPapers()};
-$('#pubGroup').onchange=$('#pubQuery').oninput=$('#pmc').onchange=()=>{limit=20;drawPapers()};
+$('#pubGroup').onchange=$('#pubKind').onchange=$('#pubQuery').oninput=$('#pmc').onchange=()=>{limit=20;drawPapers()};
+function openTopic(topic){
+ dialog.close();$('#pubQuery').value='';$('#pubKind').value='';$('#pmc').checked=false;$('#pubGroup').value=topic;showFav=false;limit=20;nav('papers');
+}
 $('#exportPubs').onclick=()=>{
  const list=DATA.papers.filter(p=>fav.has(p.pmid)).map(p=>[p.title,p.author,p.journal,p.year,p.url,p.doi?'https://doi.org/'+p.doi:'',p.pmc?'https://pmc.ncbi.nlm.nih.gov/articles/'+p.pmc+'/':''].filter(Boolean).join('\n'));
  saveFile('Salincak-Okuma-Listesi.txt',new Blob([list.join('\n\n')],{type:'text/plain;charset=utf-8'}));

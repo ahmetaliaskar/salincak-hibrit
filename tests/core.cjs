@@ -33,9 +33,9 @@ const records=cases.map(({record:r,name,keep,reject,expected},i)=>{
  return {id:r.code,name,kind:r.kind,expected,place,top,delta:out.comparison?.delta,reason:out.comparison?.why,keep,report:out.plain};
 });
 test('Kart ve kaynak bütünlüğü',()=>{
- assert.equal(lib.cards.length,150);assert.equal(lib.refs.length,42);
- assert.equal(new Set(lib.cards.flatMap(c=>c.phrases)).size,300);
- assert.equal(new Set(lib.cards.map(c=>c.id)).size,150);
+ assert.equal(lib.cards.length,200);assert.equal(lib.refs.length,56);
+ assert.equal(new Set(lib.cards.flatMap(c=>c.phrases)).size,400);
+ assert.equal(new Set(lib.cards.map(c=>c.id)).size,200);
  for(const c of lib.cards){
   assert(c.ask&&c.limit&&c.terms.length&&c.fields.length&&c.phrases.length===2);
   for(const id of c.refs)assert(lib.refs.some(r=>r.id===id&&r.url.startsWith('https://')));

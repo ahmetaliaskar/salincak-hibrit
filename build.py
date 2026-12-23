@@ -21,9 +21,9 @@ for c in cards:
 lib['refs'] += [
  dict(id='N1',name='Evelina London NHS • Günlük etkinlikler',note='Görevi, katılımı ve çevreyi birlikte kaydet.',url='https://www.evelinalondon.nhs.uk/our-services/community/community-occupational-therapy/overview.aspx'),
  dict(id='N2',name='NELFT NHS • Öz bakım',note='Giyinme, tuvalet ve yemek adımlarını ayrı tut.',url='https://www.nelft.nhs.uk/what-we-can-help-with/'),
- dict(id='N3',name='Bridgewater NHS • İnce motor etkinlikler',note='Araç kullanımı ve küçük nesne hareketlerine ilişkin gözlem alanları.',url='https://bridgewater.nhs.uk/wp-content/uploads/2025/04/Fine-motor-General-advice-Childrens-Occupational-Therapy.pdf')]
-assert len(cards)==len(set(c['name'] for c in cards))==150
-assert len(set(x for c in cards for x in c['phrases']))==300
+ dict(id='N3',name='Bridgewater NHS • İnce motor etkinlikler',note='Araç kullanımı ve küçük nesne hareketlerine ilişkin gözlem alanları.',url='https://bridgewater.nhs.uk/wp-content/uploads/2025/04/Fine-motor-General-advice-Childrens-Occupational-Therapy.pdf')] + json.loads(read('data/refs-ek.json'))
+assert len(cards)==len(set(c['name'] for c in cards))==200
+assert len(set(x for c in cards for x in c['phrases']))==400
 assert all(set(c['refs'])<={s['id'] for s in lib['refs']} for c in cards)
 cases=[]
 for line in data('cases'):
@@ -45,13 +45,22 @@ for line in data('cases'):
 assert len(cases)==30
 for c in cases:assert c['expected'] in {r['name'] for r in cards},c['expected']
 lib.pop('cases')
-lib['version']='0.4'
+lib['version']='0.6'
 lib['use']='Kurgusal eğitim örnekleri. Kartlar, soru ve cümleler tasarım önerisidir. Uzman doğrulaması yapılmadı.'
+def papers():
+ # Sayfaya yalnızca kullanılan alanlar girer. Kanıt türü PubMed yayın türünden gelir.
+ kinds=[('Meta-analiz',{'Meta-Analysis'}),('Sistematik derleme',{'Systematic Review'}),('Kılavuz',{'Practice Guideline','Guideline','Consensus Statement'}),('Derleme',{'Review','Scoping Review'}),('Randomize çalışma',{'Randomized Controlled Trial'}),('Olgu sunumu',{'Case Reports'})]
+ out=[]
+ for p in json.loads(read('data/yayinlar.json')):
+  t=set(p['types']);kind='Çalışma planı' if 'Clinical Trial Protocol' in t or re.search(r'\bprotocol (for|of)\b|study protocol|: protocol',p['title'],re.I) else next((k for k,v in kinds if t&v),'')
+  out.append({**{k:p[k] for k in ['pmid','doi','pmc','title','author','year','journal','topics']},'kind':kind,'more':p['n']>1})
+ # Kanıtı toplu gören yayınlar önce, her grupta yeniden eskiye.
+ return sorted(out,key=lambda p:(p['kind'] not in ('Meta-analiz','Sistematik derleme','Kılavuz'),-int(p['year'] or 0)))
 def encode(v):return json.dumps(v,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
 (root/'library.json').write_text(json.dumps(lib,ensure_ascii=False,indent=2))
 (root/'examples.json').write_text(json.dumps(cases,ensure_ascii=False,indent=2))
 if (root/'index.html').exists():
- payload=dict(**lib,reportCases=json.loads(read("data/reportCases.json")),examples=[dict(name=c['name'],record=c['record']) for c in cases],papers=json.loads(read('data/yayinlar.json')))
+ payload=dict(**lib,reportCases=json.loads(read("data/reportCases.json")),examples=[dict(name=c['name'],record=c['record']) for c in cases],papers=papers())
  out=read('index.html').replace('/*STYLE*/',read('style.css')).replace('/*PAYLOAD*/',encode(payload)).replace('/*APP*/','\n'.join(read(f+'.js') for f in ['engine','language','guard','clinical','synthesis','ai','compose','word','app']))
  (root/'Salincak-Hibrit.html').write_text(out,encoding='utf-8')
  (root/'docs').mkdir(exist_ok=True)

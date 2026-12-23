@@ -200,3 +200,41 @@ a{color:#1c6b57;text-decoration:none;font-size:14px;font-weight:600}
 .proof p{margin:4px 0;color:var(--text)}
 @media(max-width:850px){#aiSettings{order:2}}
 @media(max-width:560px){#aiSettings{font-size:12px;padding:6px 9px}}
+
+/* 0.6: sade rapor ekranı ve birleşik kitaplık */
+.menu{position:relative;border:0;margin:0;padding:0}
+.menu>summary{list-style:none;display:inline-flex;align-items:center;min-height:44px;padding:0 15px;border:1px solid #cfdad3;border-radius:9px;background:#fff;color:var(--deep)}
+.menu>summary::-webkit-details-marker{display:none}
+.menu>summary:after{content:'▾';margin-left:8px;color:var(--sub)}
+.menu[open]>summary{margin:0}
+.menu>div{position:absolute;right:0;top:calc(100% + 6px);z-index:4;width:290px;max-width:88vw;padding:6px;background:#fff;border:1px solid var(--hair);border-radius:12px;box-shadow:0 10px 30px #0d302e26}
+.menu>div button{display:block;width:100%;text-align:left;border:0;box-shadow:none;padding:10px 12px}
+.menu>div small{display:block;background:none;padding:2px 0 0;font-weight:400;letter-spacing:0;font-size:13px;color:var(--sub)}
+#notes>.alone{margin-bottom:0}
+label small,summary small{font-weight:400;color:var(--sub);margin-left:4px;font-size:13px}
+.finish{padding:16px 25px 20px;border-top:1px solid var(--hair)}
+.finish button{width:100%;min-height:48px;font-size:16px}
+.finish p{margin-top:8px}
+#interpret h2:not(:first-child){margin-top:26px}
+#draftStatus{font-size:13px;color:var(--sub)}
+#library .seg{margin:0 0 16px;max-width:520px}
+.seg button small{margin-left:2px}
+.filters{padding:0;background:none;border:0;box-shadow:none;margin-bottom:18px}
+.filters input[type=search]{min-height:48px;font-size:16px}
+.card,.topic{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;text-align:left;padding:16px 18px;border-radius:14px;border-color:var(--hair);font-weight:400;overflow-wrap:anywhere}
+.card b,.topic b{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:16px}
+.card span,.topic span{display:block;margin-top:5px;color:var(--sub);line-height:1.45}
+#cardResults{margin-top:4px}
+#papers .item h3{margin:6px 0}
+#papers .item .actions{margin-top:12px;flex-wrap:wrap;gap:10px 16px}
+#papers .item button{margin-left:0;font-size:13px;padding:7px 12px}
+.abstract{margin-top:14px;padding:14px 16px;background:var(--soft);border-radius:10px;font-size:15px;line-height:1.6}
+.abstract p{color:var(--text);font-size:15px}
+.abstract p+p{margin-top:8px}
+.foot{margin-top:22px}
+.foot button.link,.foot a{font-size:13px;min-height:0}
+#manual{margin-top:18px}
+#inside .notice+.actions{margin-top:16px}
+#cardPapers{margin-top:14px}
+@media(max-width:560px){.menu>div{right:auto;left:0}.finish{padding:14px 13px 16px}.filters select{flex:1 1 100%}.pagehead .actions{justify-content:flex-start}}
+@media print{#library,.finish,.savebar{display:none!important}}

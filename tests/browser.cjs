@@ -15,7 +15,7 @@ fs.mkdirSync(out,{recursive:true});
   await p.goto(pathToFileURL(path.resolve('Salincak-Hibrit.html')).href);
   const click=selector=>p.locator(selector).click(),text=s=>p.locator(s).textContent(),fill=(s,v)=>p.locator(s).fill(v);
   for(const [i,{record:r}] of cases.entries()){
-   await click('#samples');await click('[data-sample="'+i+'"]');
+   await click('#examplesMenu summary');await click('#samples');await click('[data-sample="'+i+'"]');
    const body=await text('#paper');
    assert(body.includes(r.obs));assert(body.includes(r.code));assert(body.includes(r.history));assert(!body.includes('undefined'));
    assert.equal(await p.isEnabled('#word'),true);
@@ -41,7 +41,7 @@ fs.mkdirSync(out,{recursive:true});
   await click('[data-phrase="1"]');assert(await p.isDisabled('#addPhrase'));
   await p.check('#confirmPhrase');await fill('#phraseText','Kendi gözlemim.');assert(await p.isDisabled('#addPhrase'));
   await p.check('#confirmPhrase');await click('#addPhrase');assert((await text('#paper')).includes('Kendi gözlemim.'));
-  await click('[data-step=interpret]');await fill('[name=hypothesis]','Dayanaksız yorum');assert(!(await text('#paper')).includes('Dayanaksız yorum'));
+  await click('[data-step=interpret]');await click('#ownIdea summary');await fill('[name=hypothesis]','Dayanaksız yorum');assert(!(await text('#paper')).includes('Dayanaksız yorum'));
   await fill('[name=basis]','Örnek dayanak');assert((await text('#paper')).includes('Dayanaksız yorum'));
   await click('#goalBuilder');assert(await p.isDisabled('#addGoal'));
   for(const [k,v] of Object.entries({owner:'Aile',routine:'Ödev',place:'Ev',criterion:'İki satır yazma',help:'Sözel ipucu',when:'Üç hafta sonra'}))await fill('#g-'+k,v);
@@ -54,9 +54,15 @@ fs.mkdirSync(out,{recursive:true});
   await click('#new');await click('[data-page=archive]');await click('[data-open="0"]');assert((await text('#paper')).includes('Kendi gözlemim.'));
   await click('#new');await click('[data-page=archive]');await p.setInputFiles('#file',file);
   await p.waitForSelector('#paper:visible');assert((await text('#paper')).includes('Kendi gözlemim.'));
-  await click('[data-page=cards]');assert.equal(await p.locator('#cardResults .item').count(),150);
-  await click('#refs');assert.equal(await p.locator('#inside .ref').count(),42);await click('#dismiss');
-  await click('[data-page=papers]');await fill('#pubQuery','autism');await p.check('#pmc');assert(await p.locator('[data-paper]').count()>0);
+  await click('nav [data-page=cards]');assert.equal(await p.locator('[data-group]').count(),14);
+  await p.locator('[data-group]').first().click();assert.equal(await p.locator('#cardResults [data-id]').count(),18);await click('#allCards');
+  await fill('#cardQuery','labirent');await click('#cardResults [data-id]');await click('#cardPapers');assert(await p.isVisible('#papers'));assert.equal(await p.inputValue('#pubGroup'),'Yazı');
+  await click('#library [data-page=cards]');
+  await click('#refs');assert.equal(await p.locator('#inside .ref').count(),56);await click('#dismiss');
+  await click('#library [data-page=papers]');await p.selectOption('#pubGroup','');
+  await fill('#pubQuery','otizm uyku');const tr=await p.locator('#pubResults h3').allTextContents();assert(tr.length>5&&tr.some(t=>/sleep/i.test(t)));
+  await p.selectOption('#pubKind','Sistematik derleme');assert((await p.locator('#pubResults .pill').allTextContents()).every(t=>t==='Sistematik derleme'));await p.selectOption('#pubKind','');
+  await fill('#pubQuery','autism');await p.check('#pmc');assert(await p.locator('[data-paper]').count()>0);
   await p.locator('[data-paper]').first().click();await click('#favorites');assert.equal(await p.locator('[data-paper]').count(),1);
   const dl2=p.waitForEvent('download');await click('#exportPubs');const pubfile=path.join(out,'papers.txt');await (await dl2).saveAs(pubfile);
   assert(!fs.readFileSync(pubfile,'utf8').includes('TEST-KOD'));
@@ -65,7 +71,7 @@ fs.mkdirSync(out,{recursive:true});
   for(const width of [375,768,1024]){
    await p.setViewportSize({width,height:820});
    for(const page of ['case','cards','papers','archive']){
-    await click('[data-page='+page+']');
+    if(page==='papers')await click('#library [data-page=papers]');else await click('nav [data-page='+page+']');
     assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),page+' '+width);
    }
   }
@@ -78,7 +84,7 @@ fs.mkdirSync(out,{recursive:true});
   await click('#noEdit');assert.equal(await p.inputValue('#obs'),raw);
   await click('#rewrite');await p.check('#acceptEdit');await click('#putEdit');
   assert((await text('#paper')).includes('3,5 saniye desteksiz durdu.'));
-  await click('#clinical');assert(await p.isDisabled('#putIdea'));
+  await click('[data-step=interpret]');await click('#assist');assert(await p.isDisabled('#putIdea'));
   assert.equal(await p.inputValue('#method'),'asi');assert(!(await text('#paper')).includes('İşitsel yanıt'));
   await p.selectOption('#sentence','1');assert.equal(await p.locator('#idea').count(),0);
   await p.selectOption('#sentence','0');await p.check('#acceptIdea');

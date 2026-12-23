@@ -124,3 +124,57 @@ Araçla iletişim|iletişim kartı,iletişim panosu,sembol|Kullanılan sembol ve
 Akşam hazırlığı|yatmadan,pijama,akşam rutini|Uykuya geçiş ile hazırlık ayrıldı mı?|Pijamasını hazırladı.|Yatmadan önce okuyacağı kitabı seçti.
 Gece uyanması|gece uyan,gece boyunca,uyandı|Kaç gece ve kimin kaydı var?|Gece uyanma saati kaydedildi.|Yeniden uykuya geçiş süresi kaydedilmedi.
 Aile etkinliği|aileyle,aile etkinliği,birlikte yemek,ev işi|Katılımı kim nasıl tanımladı?|Aile etkinliği için malzeme seçti.|Ev işinin bir bölümüne katıldı.
+#Dikkat ve düzenleme|E1 E2 E3 E5|görev,süre,ortam,ipucu|Tek bir oturumdaki süre veya davranıştan dikkat eksikliği ya da başka bir tanı çıkarma.
+Göreve odaklanma|dikkatini ver,göreve odaklan,dikkatini sürdür,görevle kesintisiz,çevresine baktı|Görev neydi ve kaç dakika sürdü?|Görevle kesintisiz ilgilendi.|Görev sürerken birkaç kez çevresine baktı.
+Dikkatin dağılması|dikkati dağıl,dikkati başka,ilgisi dağıl,elindeki işi bırak,başını o yöne|Hemen öncesinde ortamda ne oldu?|Kapı açılınca başını o yöne çevirdi.|Konuşma başlayınca elindeki işi bıraktı.
+Göreve geri dönme|göreve geri dön,işine geri dön,kaldığı yerden|Kendiliğinden mi, ipucuyla mı döndü?|Kaldığı yerden devam etti.|Adı söylendikten sonra göreve geri döndü.
+Yerinde kalma|yerinden kalk,yerinde duram,sandalyesinden kalk|Kaç kez ve hangi görev sırasında kalktı?|Etkinlik bitmeden yerinden kalktı.|Kalktıktan sonra kendisi yerine oturdu.
+Oturuş değiştirme|kıpırdan,oturuşunu değiştir,sandalyede sallan|Görev bu sırada sürdü mü?|Sandalyede oturuşunu değiştirdi.|Kıpırdanırken görevini sürdürdü.
+Sırasını bekleme|sırasını bekle,beklemekte zorlan,bekleyem,okunana kadar bekle,sırası gelmeden|Bekleme süresi ve ipucu neydi?|Adı okunana kadar bekledi.|Sırası gelmeden malzemeye uzandı.
+Planlama|planını anlat,plan yaptı,önce ne yapacağını,sonraki adımı sor|Planı kendisi mi söyledi, sorulunca mı?|Başlamadan önce ne yapacağını anlattı.|İlk adımı seçti, sonraki adımı sordu.
+Hatasını fark etme|hatasını fark,yanlışını düzelt,hatasını düzelt,yanlış yerleştir,hatası göster|Hatayı kim fark etti?|Yanlış yerleştirdiği parçayı kendisi değiştirdi.|Hatası gösterildikten sonra düzeltti.
+Yöntem değiştirme|başka yol dene,farklı bir yol,yöntemini değiştir,aynı yolu|Yeni yolu kendisi mi buldu?|İlk yol olmayınca farklı bir yol denedi.|Aynı yolu birkaç kez yineledi.
+Sakinleşme|sakinleş,rahatladığını,sessiz köşe|Öncesinde ne oldu ve ne kadar sürdü?|Sessiz köşede oturduktan sonra etkinliğe katıldı.|Sakinleşmek için battaniyesini istedi.
+Duyguyu ifade etme|kızdığını,üzüldüğünü,mutlu olduğunu,korktuğunu,duygusunu|Çocuğun kendi sözü veya işareti neydi?|Kızdığını söyledi.|Duygusunu göstermek için yüz kartı seçti.
+Beklenmedik değişiklik|planın değiş,beklenmedik,program değiş,yeni planı|Değişiklik önceden haber verildi mi?|Program değişince nedenini sordu.|Yeni planı duyunca etkinliğe ara verdi.
+Etkinliği tamamlama|sonuna kadar,tamamlayamadan,yarım bırak|Hangi adımda bitti ya da bırakıldı?|Etkinliği sonuna kadar sürdürdü.|Son iki adımı yarım bıraktı.
+#İletişim ve etkileşim|S1 S2 S3|kişi,ortam,söz veya işaret,yanıt|Göz teması, konuşma miktarı veya tek bir etkileşimden sosyal beceri düzeyi ya da tanı çıkarma.
+Selamlaşma|selamlaş,selam ver,günaydın,el salla|Selamı kim başlattı?|Odaya girince el salladı.|Selam verilince gülümsedi.
+İsmine yanıt|adı söylen,ismi söylen,adıyla seslen,seslenişte|Kaç kez ve hangi uzaklıktan seslenildi?|Adı söylenince döndü.|İkinci seslenişte başını kaldırdı.
+Bakış yönü|göz tema,yüzüne bak,göz göze|Bakış hangi etkileşimde görüldü?|Konuşurken karşısındakinin yüzüne baktı.|Soruyu yanıtlarken elindeki oyuncağa baktı.
+İşaret etme|parmağıyla göster,işaret et,parmağıyla işaret|İstemek için mi, göstermek için mi işaret etti?|İstediği oyuncağı parmağıyla gösterdi.|Penceredeki kuşu yanındakine işaret etti.
+İlgisini paylaşma|göstermek için getir,bak dedi,ilgisini paylaş,yanındakine uzat|Paylaşımı kim başlattı?|Yaptığı resmi göstermek için getirdi.|Bulduğu taşı yanındakine uzattı.
+Soru sorma|soru sor,neden diye sor,merak edip sor,adını sordu,nedenini sor|Soru kime ve hangi konuda soruldu?|Oyunun kuralı hakkında soru sordu.|Merak ettiği nesnenin adını sordu.
+Sorulan soruyu yanıtlama|soruyu yanıtla,soruya cevap,sorulara cevap,soruya|Yanıt söz, işaret veya seçimle mi verildi?|Soruyu tek sözcükle yanıtladı.|Soruya seçeneklerden birini göstererek karşılık verdi.
+Sohbeti sürdürme|sohbet,konuşmayı sürdür,karşılıklı konuş,birkaç cümle anlat,konu değiş|Konuyu kim açtı, kaç karşılıklı söz oldu?|Hafta sonu hakkında birkaç cümle anlattı.|Konu değişince konuşmayı bıraktı.
+Reddetme ve itiraz|hayır dedi,itiraz et,istemediğini söyle|İtiraz nasıl karşılandı?|İstemediğini söyledi.|Başını iki yana sallayarak kabul etmedi.
+Kişisel alan|kişisel alan,çok yaklaş,yanına sokul,geri çekil|Uzaklığı kim değiştirdi?|Konuşurken bir adım geri çekildi.|Arkadaşına yaklaşınca biraz yer açması istendi.
+Anlaşmazlık|tartış,anlaşmazlık,anlaşamadı|Öncesinde ne oldu, nasıl çözüldü?|Oyuncak konusunda arkadaşıyla anlaşamadı.|Anlaşmazlıktan sonra bir yetişkinden destek istedi.
+Grup etkinliği|grup etkinliği,grup çalış,halka saati,grubun|Grupta kaç kişi vardı ve çocuğun rolü neydi?|Grup çalışmasında malzemeleri dağıttı.|Etkinliği grubun yanından izledi.
+#Görsel algı ve düzen|V1 V2 H4|malzeme,uzaklık,ipucu,süre|Tek görevdeki hatadan görsel algı bozukluğu veya öğrenme güçlüğü sonucu çıkarma.
+Benzer şekilleri ayırma|benzer harf,benzer şekil,b ile d,benzer iki|Hangi şekiller ayrıldı veya karıştı?|Benzer iki şekil arasındaki farkı gösterdi.|Benzer iki harfi aynı kutuya koydu.
+Şekil çizme|daire çiz,kare çiz,üçgen çiz,şekil çiz,üçgenin,karenin|Örneğe bakarak mı, bellekten mi çizdi?|Örneğe bakarak kare çizdi.|Çizdiği üçgenin köşelerini birleştirdi.
+Boyama|boyad,boyama,sınırların dışına|Araç ve boyanan alanın büyüklüğü neydi?|Resmin sınırları içinde boyadı.|Boyarken çizginin birkaç yerde dışına çıktı.
+İnsan figürü|insan resmi,insan çiz,ailesini çiz,çizdiği insan,çizdiği kişi|Hangi bölümler çizildi?|Çizdiği insana kol ve bacak ekledi.|Çizdiği kişileri isimleriyle tanıttı.
+Labirent ve yol izleme|labirent,çizgiyi izle,çizgi üzerinden,çıkmaz yol|Başlangıç ve bitişi kendisi buldu mu?|Labirentte yolu parmağıyla izledi.|Çıkmaz yola gelince başa döndü.
+Yarım resmi tamamlama|eksik parça,yarım resim,resmi tamamla,yarım resmin,eksik bölüm|Örnek görünür müydü?|Yarım resmin eksik bölümünü çizdi.|Eksik parçayı seçenekler arasından gösterdi.
+Kalabalık sayfada bulma|sayfada bul,gizli nesne,kalabalık sayfa,sayfanın bir|Sayfadaki öğe sayısı neydi?|Kalabalık sayfada istenen resmi buldu.|Sayfanın bir bölümü kapatılınca aradığını buldu.
+Sağ ve sol|sağını solunu,sağ ve sol,hangi eli sağ,sağ elini sor,sağ elini gös|Kendi bedeninde mi, karşısındakinde mi soruldu?|Sağ elini sorulduğunda gösterdi.|Sağ ve solu ayırmak için bileğindeki banda baktı.
+Konum sözcükleri|altına koy,arkasına koy,üstüne koy,yanına koy,doğru yere taşı|Yönerge söylendi mi, gösterildi mi?|Söylendiğinde topu kutunun altına koydu.|Yönerge gösterilince nesneyi doğru yere taşıdı.
+Blok modeli|blok model,modele bakarak,küpleri diz,bloklu model,modelin|Model kaç parçadan oluşuyordu?|Dört bloklu modeli bakarak kurdu.|Modelin son parçasını farklı yöne yerleştirdi.
+Sınıflama ve sıralama|büyükten küçüğe,renklerine göre,boylarına göre,kısadan uzun,uzundan kısa|Ölçütü kim belirledi?|Nesneleri renklerine göre ayırdı.|Çubukları kısadan uzuna dizdi.
+#Ev ve toplum yaşamı|H1 H2 H3 P5|görev,yer,eşlik eden kişi,yardım|Tek bir gezi veya görevden bağımsız yaşama hazır olma sonucu çıkarma.
+Oyuncak toplama|oyuncaklarını topla,oyuncakları topla,odasını topla,oyuncaklarını kutu,oyuncaklarının bir|Toplamayı kim başlattı?|Oyuncaklarını kutusuna koydu.|Hatırlatılınca oyuncaklarının bir bölümünü topladı.
+Sofra kaldırma|sofrayı kaldır,tabağını kaldır,tabağını mutfağa,tezgâha bırak|Hangi eşyalar taşındı?|Yemekten sonra tabağını mutfağa götürdü.|Boş bardağı tezgâha bıraktı.
+Basit yiyecek hazırlama|sandviç hazırla,sürerek hazırla,ekmeğe sür,peynir sür|Hangi adımları kendisi yaptı?|Ekmeğe peynir sürdü.|Malzemeleri çıkardı, kesme adımında yardım istedi.
+Çamaşır|çamaşır,çoraplarını eşle,kirli sepet,giysisini sepet|Görevin hangi bölümünü yaptı?|Kirli giysisini sepete attı.|Kuruyan çorapları çiftler hâlinde ayırdı.
+Bitki ve hayvan bakımı|çiçekleri sula,kedisini,köpeğini,mama kab,çiçeği sula,kedinin,köpeğin|Bakımın hangi adımı gözlendi?|Saksıdaki çiçeği suladı.|Kedinin kabına mama koydu.
+Alışveriş|alışveriş,market,sepete koy,raftan|Listeyi kim hazırladı?|Listedeki ürünü raftan aldı.|Markette aradığı ürünün yerini sordu.
+Para kullanma|para üstü,parayı ver,kasada öde,kasada|Ödeme gerçekten yapıldı mı?|Kasada parayı kendisi verdi.|Para üstünü almadan önce hatırlatma aldı.
+Karşıdan karşıya geçme|karşıdan karşıya,yaya geçidi,trafik ışığı,yolu yetişkin,yola çık|Eşlik eden kişi ne yaptı?|Yaya geçidinde durup iki yana baktı.|Yolu yetişkinin elini tutarak geçti.
+Toplu taşıma|otobüs,metroya,metroda,metrodan,dolmuş,toplu taşıma,ineceği durak,durakta|Yolculuk ne kadar sürdü ve kim eşlik etti?|Otobüste boş koltuğa oturdu.|İneceği durağı yanındaki yetişkine sordu.
+Araba yolculuğu|arabada,emniyet kemeri,araba koltuğu,yolculuk|Yolculuk süresi ve koltuk düzeni neydi?|Emniyet kemerini kendisi taktı.|Yolculuk sırasında müziğin kısılmasını istedi.
+Bekleme salonu|bekleme salon,doktor sıra,berber|Beklerken ne yaptı?|Bekleme salonunda kitap karıştırdı.|Berber koltuğuna oturmadan önce makineyi inceledi.
+Misafir ve ziyaret|misafir,akraba ziyaret,doğum günü|Ortamda kaç kişi vardı?|Misafirler gelince odasından çıktı.|Doğum gününde mumları üfledi.
+Spor ve kurs|yüzme,spor kurs,antrenman,jimnastik|Hangi bölüme katıldı?|Yüzme dersinin ısınma bölümüne katıldı.|Antrenmanda hareketi izledikten sonra denedi.
+Ekran kullanımı|tablet,ekran süresi,telefonla oyna,televizyon|Süreyi ve içeriği kim aktardı?|Süre bitince tableti yerine koydu.|Televizyon kapatılınca yeniden açılmasını istedi.

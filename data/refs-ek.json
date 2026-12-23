@@ -1,0 +1,86 @@
+[
+ {
+  "id": "E1",
+  "name": "Yürütücü işlevler • Ergoterapi kapsam derlemesi",
+  "note": "Planlama, başlatma ve izleme davranışları için kavramsal çerçeve.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30264430/"
+ },
+ {
+  "id": "E2",
+  "name": "Yürütücü işlev araçları • Sistematik derleme",
+  "note": "Performansa dayalı araçların ölçüm özelliklerini inceler. Gözlem kartı test yerine geçmez.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34471400/"
+ },
+ {
+  "id": "E3",
+  "name": "Duyusal etkinlik çizelgeleri • Sistematik derleme",
+  "note": "Okul performansı üzerindeki çalışmaları derler.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41335028/"
+ },
+ {
+  "id": "E4",
+  "name": "Duyu temelli müdahaleler 2015–2024 • Sistematik derleme",
+  "note": "Çocuk ve gençlerle yapılmış çalışmaları derler.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41321460/"
+ },
+ {
+  "id": "E5",
+  "name": "Duyusal teknikler ve çevre düzenlemeleri • Sistematik derleme",
+  "note": "Çevresel değişiklikleri ayrı bir başlık olarak ele alır.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29280714/"
+ },
+ {
+  "id": "S1",
+  "name": "Otizmde sosyal iletişim • Kapsam derlemesi",
+  "note": "Ergoterapi müdahalelerini inceleyen çalışmaları derler.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38555904/"
+ },
+ {
+  "id": "S2",
+  "name": "Sosyal katılım, oyun ve boş zaman • Sistematik derleme",
+  "note": "Otizmli bireylerle yapılmış müdahale çalışmalarını derler.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26356653/"
+ },
+ {
+  "id": "S3",
+  "name": "Etkinlik temelli müdahaleler ve sosyal katılım • Sistematik derleme",
+  "note": "Ruh sağlığı, olumlu davranış ve sosyal katılım başlıklarını birlikte ele alır.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32204773/"
+ },
+ {
+  "id": "V1",
+  "name": "Görsel algı temelli program • Randomize çapraz çalışma",
+  "note": "Gelişimsel disleksili çocuklarla yapılmış tek kör bir çalışma.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38816983/"
+ },
+ {
+  "id": "V2",
+  "name": "Okula hazırlık, duyusal ve görsel algısal beceriler",
+  "note": "Anaokulu çocuklarında ilişkili etkenleri inceler.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37917938/"
+ },
+ {
+  "id": "H1",
+  "name": "Günlük yaşamın karmaşık etkinlikleri • Sistematik derleme",
+  "note": "5–21 yaş için ev işi, uyku ve dinlenme gibi alanları ele alır.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32204775/"
+ },
+ {
+  "id": "H2",
+  "name": "Otizmli gençlerde günlük yaşam becerileri • Kapsam derlemesi",
+  "note": "Ergen ve genç yetişkinlerle yapılmış çalışmaları derler.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35488176/"
+ },
+ {
+  "id": "H3",
+  "name": "Okul ortamı ve katılım • Kapsam derlemesi",
+  "note": "Çocuğu değil, ortamı hedefleyen çalışmaları derler.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36170879/"
+ },
+ {
+  "id": "H4",
+  "name": "Akademik katılım • Sistematik derleme",
+  "note": "Ergoterapi kapsamındaki müdahaleleri derler.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32204774/"
+ }
+]

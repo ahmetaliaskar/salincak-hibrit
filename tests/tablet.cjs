@@ -14,13 +14,13 @@ const engine=process.env.ENGINE||'chromium',out=process.env.TEST_OUT||'test-outp
  await tap('#save');await fill('#obs','Çorap dikişinden rahatsız oluyor.');await tap('#save');
  await tap('[data-page=archive]');assert.equal(await p.locator('[data-open]').count(),1);
  await tap('[data-open="0"]');assert.equal(await p.inputValue('#obs'),'Çorap dikişinden rahatsız oluyor.');
- await tap('#clinical');assert.equal(await p.inputValue('#method'),'asi');await tap('#dismiss');
+ await tap('[data-step=interpret]');await tap('#assist');assert.equal(await p.inputValue('#method'),'asi');await tap('#dismiss');await tap('[data-step=notes]');
  await fill('#obs','Makasla parmağını kesti. Zil çalınca kulaklarını kapattı.');
- assert(await p.isVisible('#safety'));for(const id of ['#clinical','#writeReport']){await tap(id);assert((await text('#inside')).includes('durduruldu'));assert(!await p.isVisible('#putIdea'));await tap('#dismiss')}
+ assert(await p.isVisible('#safety'));for(const id of ['#assist','#writeReport']){if(id==='#assist')await tap('[data-step=interpret]');await tap(id);assert((await text('#inside')).includes('durduruldu'));assert(!await p.isVisible('#putIdea'));await tap('#dismiss')}
  await tap('#new');await tap('#apply');
  for(let i=0;i<4;i++){
   await p.setViewportSize(i%2?{width:1180,height:820}:{width:820,height:1180});
-  await tap('#reports');await tap('[data-demo="'+i+'"]');
+  await tap('#examplesMenu summary');await tap('#reports');await tap('[data-demo="'+i+'"]');
   if(i===0){await fill('#goal-aim','6');await tap('#makeDraft');assert(await p.isVisible('#invalidGoal'));await fill('#goal-aim','4')}
   await tap('#makeDraft');assert(await p.isVisible('#summary-participation'));assert(await p.isDisabled('#addSummary'));
   assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth&&document.querySelector('#dialog').scrollWidth<=document.querySelector('#dialog').clientWidth+1));
@@ -38,9 +38,9 @@ const engine=process.env.ENGINE||'chromium',out=process.env.TEST_OUT||'test-outp
  await p.setViewportSize({width:390,height:844});await p.evaluate(()=>window.scrollTo(0,0));
  await p.locator('#mobile').getByText('Önizlemeye git').waitFor({state:'visible',timeout:1500}).catch(()=>{});
  assert((await text('#mobile')).includes('Önizlemeye git'));
- await tap('#labTest');await fill('#labInput','Makasla parmağını kesti.\nHamura dokunmak istemedi.');await tap('#labRun');
+ await tap('#examplesMenu summary');await tap('#labTest');await fill('#labInput','Makasla parmağını kesti.\nHamura dokunmak istemedi.');await tap('#labRun');
  assert((await text('#labRows')).includes('2 cümle · 1 güvenlik uyarısı'));assert((await text('#labRows')).includes('Dokunsal yanıt'));await fill('[data-comment="1"]','Deneme');
- await tap('#dismiss');await p.reload();await tap('#labTest');await tap('#labRun');assert.equal(await p.inputValue('[data-comment="1"]'),'Deneme');
+ await tap('#dismiss');await p.reload();await tap('#examplesMenu summary');await tap('#labTest');await tap('#labRun');assert.equal(await p.inputValue('[data-comment="1"]'),'Deneme');
  await tap('#labClear');await tap('#apply');assert.equal(await p.inputValue('#labInput'),'');await tap('#dismiss');
  await p.addInitScript(()=>{Object.defineProperty(window,'localStorage',{get(){throw Error('storage disabled')}})});
  await p.reload();await fill('#obs','Kayıt yok');assert((await text('#draftStatus')).includes('kullanılamıyor'));
