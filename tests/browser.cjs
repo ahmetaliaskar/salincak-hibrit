@@ -65,7 +65,7 @@ fs.mkdirSync(out,{recursive:true});
   await fill('#pubQuery','autism');await p.check('#pmc');assert(await p.locator('[data-paper]').count()>0);
   await p.locator('[data-paper]').first().click();await click('#favorites');assert.equal(await p.locator('[data-paper]').count(),1);
   const dl2=p.waitForEvent('download');await click('#exportPubs');const pubfile=path.join(out,'papers.txt');await (await dl2).saveAs(pubfile);
-  assert(!fs.readFileSync(pubfile,'utf8').includes('TEST-KOD'));
+  assert(!fs.readFileSync(pubfile,'utf8').includes('TEST-KOD'));assert(/pubmed\.ncbi\.nlm\.nih\.gov\/\d+/.test(fs.readFileSync(pubfile,'utf8')));
   await p.reload();await click('[data-page=archive]');assert.equal(await p.locator('[data-open]').count(),1);
   await click('[data-delete]');await click('#apply');assert.equal(await p.locator('[data-open]').count(),0);
   for(const width of [375,768,1024]){

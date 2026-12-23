@@ -14,6 +14,9 @@ const engine=process.env.ENGINE||'chromium',out=process.env.TEST_OUT||'test-outp
  await tap('nav [data-page=cards]');await shot('konular');await p.locator('[data-group]').nth(1).tap();await shot('kartlar');
  await p.locator('#cardResults [data-id]').first().tap();await shot('kart');await tap('[data-phrase="0"]');await tap('#confirmPhrase');await tap('#addPhrase');assert(await p.isVisible('#paper'));
  await tap('nav [data-page=cards]');await tap('#library [data-page=papers]');assert.equal(urls.length,0);
+ // Her bağlantı dolu ve dış adrese gitmeli.
+ const hrefs=await p.locator('#pubResults a').evaluateAll(a=>a.map(x=>x.getAttribute('href')));
+ assert(hrefs.filter(h=>/^https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/\d+\/$/.test(h)).length===20&&hrefs.every(h=>/^https:\/\/(pubmed|pmc)\.ncbi\.nlm\.nih\.gov\/./.test(h)),'makale bağlantıları');
  const first=p.locator('#pubResults .item').first();await first.locator('[data-abstract]').tap();await first.getByText('METHODS').waitFor();
  assert.equal(await first.locator('.abstract img').count(),0);assert(urls.length===1&&urls[0].startsWith('https://eutils.ncbi.nlm.nih.gov/'));await shot('makaleler');
  await first.locator('[data-abstract]').tap();await first.locator('[data-abstract]').tap();assert.equal(urls.length,1,'özet bir kez alınır');
