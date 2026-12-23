@@ -33,11 +33,15 @@ const records=cases.map(({record:r,name,keep,reject,expected},i)=>{
  return {id:r.code,name,kind:r.kind,expected,place,top,delta:out.comparison?.delta,reason:out.comparison?.why,keep,report:out.plain};
 });
 test('Kart ve kaynak bütünlüğü',()=>{
- assert.equal(lib.cards.length,200);assert.equal(lib.refs.length,56);
- assert.equal(new Set(lib.cards.flatMap(c=>c.phrases)).size,400);
- assert.equal(new Set(lib.cards.map(c=>c.id)).size,200);
+ assert.equal(lib.cards.length,287);assert.equal(lib.refs.length,72);
+ assert.equal(new Set(lib.cards.flatMap(c=>c.phrases)).size,525);
+ assert.equal(new Set(lib.cards.map(c=>c.id)).size,287);
  for(const c of lib.cards){
-  assert(c.ask&&c.limit&&c.terms.length&&c.fields.length&&c.phrases.length===2);
+  if(c.quotes){
+   assert(c.terms.length&&c.phrases.length>0&&c.phrases.length===c.quotes.length);
+   for(const q of c.quotes)assert(q.text.length>9&&c.refs.includes(q.ref));
+   assert(P.find(c.phrases.join(' '),[c]).length,c.name+' kendi cümlesiyle bulunmuyor');
+  }else assert(c.ask&&c.limit&&c.terms.length&&c.fields.length&&c.phrases.length===2);
   for(const id of c.refs)assert(lib.refs.some(r=>r.id===id&&r.url.startsWith('https://')));
  }
  for(const kind of P.kinds)assert.equal(cases.filter(c=>c.record.kind===kind).length,10);

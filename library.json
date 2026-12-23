@@ -1,6 +1,6 @@
 {
-  "version": "0.6",
-  "use": "Kurgusal eğitim örnekleri. Kartlar, soru ve cümleler tasarım önerisidir. Uzman doğrulaması yapılmadı.",
+  "version": "0.7",
+  "use": "Kurgusal eğitim örnekleri. Raporlardan çevrilen kartlar dışında kart, soru ve cümleler tasarım önerisidir. Uzman doğrulaması yapılmadı.",
   "cards": [
     {
       "group": "Günlük yaşam",
@@ -5500,6 +5500,2016 @@
         "Süre bitince tableti yerine koydu.",
         "Televizyon kapatılınca yeniden açılmasını istedi."
       ]
+    },
+    {
+      "id": "K201",
+      "group": "Günlük yaşam",
+      "name": "Fermuar ucunu yerleştirme",
+      "terms": [
+        "ucunu tutup yuva",
+        "fermuarın ucunu"
+      ],
+      "refs": [
+        "R1"
+      ],
+      "phrases": [
+        "Fermuarı kapatırken ucunu tutup yuvasına yerleştirmekte zorlandı."
+      ],
+      "quotes": [
+        {
+          "ref": "R1",
+          "text": "the child struggled to grasp the hook of the zipper and put it in the space provided in the closing phase"
+        }
+      ]
+    },
+    {
+      "id": "K202",
+      "group": "Günlük yaşam",
+      "name": "Giyinme ve soyunma farkı",
+      "terms": [
+        "soyunurken",
+        "soyundu",
+        "sweatshirt"
+      ],
+      "refs": [
+        "R1"
+      ],
+      "phrases": [
+        "Fermuarsız sweatshirtü çıkaramadı.",
+        "Giyinirken, soyunurken olduğundan daha çok zorlandı."
+      ],
+      "quotes": [
+        {
+          "ref": "R1",
+          "text": "the child could not remove a sweatshirt without a zipper"
+        },
+        {
+          "ref": "R1",
+          "text": "The child has greater difficulties dressing than undressing."
+        }
+      ]
+    },
+    {
+      "id": "K203",
+      "group": "Günlük yaşam",
+      "name": "Ayakkabıyı ayağına geçirme",
+      "terms": [
+        "ayakkabıyı giymek için",
+        "ayakkabısını zorlanmadan"
+      ],
+      "refs": [
+        "R1"
+      ],
+      "phrases": [
+        "Ayakkabıyı giymek için ayağını kaldırınca sık sık dengesini kaybetti.",
+        "Ayakkabısını zorlanmadan, neredeyse tamamen kendisi giydi."
+      ],
+      "quotes": [
+        {
+          "ref": "R1",
+          "text": "the child often lost balance, lifting the lower limb and unbalancing backward"
+        },
+        {
+          "ref": "R1",
+          "text": "shoe dressing now occurs without difficulty and almost entirely independently"
+        }
+      ]
+    },
+    {
+      "id": "K204",
+      "group": "Günlük yaşam",
+      "name": "Çorap ve ayakkabıda ipucu",
+      "terms": [
+        "çorabını ve ayakkabı",
+        "fiziksel ipucu"
+      ],
+      "refs": [
+        "R2"
+      ],
+      "phrases": [
+        "Çorabını ve ayakkabısını giyemedi.",
+        "Ayakkabısını tek bir fiziksel ipucuyla giydi."
+      ],
+      "quotes": [
+        {
+          "ref": "R2",
+          "text": "She was unable to put on socks and shoes"
+        },
+        {
+          "ref": "R2",
+          "text": "She was able to put on her shoes with just one physical prompt"
+        }
+      ]
+    },
+    {
+      "id": "K205",
+      "group": "Günlük yaşam",
+      "name": "Bağcık bağlama basamakları",
+      "terms": [
+        "bağcıkları iki",
+        "birini alttan"
+      ],
+      "refs": [
+        "R12"
+      ],
+      "phrases": [
+        "Bağcıkları iki eliyle tuttu ama çaprazlayamadı.",
+        "Bağcıkları çaprazladı, birini alttan alarak tek aşamalı bağladı."
+      ],
+      "quotes": [
+        {
+          "ref": "R12",
+          "text": "Ayakkabı bağcıklarını iki eliyle tutar fakat çaprazlayamaz."
+        },
+        {
+          "ref": "R12",
+          "text": "çaprazlar ve bir bağcığı alttan alarak tek aşamalı bağlama yapar"
+        }
+      ]
+    },
+    {
+      "id": "K206",
+      "group": "Günlük yaşam",
+      "name": "Giyinmede kendine güven",
+      "terms": [
+        "giyinmeyi başar",
+        "giyinirken en"
+      ],
+      "refs": [
+        "R13"
+      ],
+      "phrases": [
+        "Giyinirken en üst düzeyde yardım aldı.",
+        "Giyinmeyi başaramayacağını düşünüyordu."
+      ],
+      "quotes": [
+        {
+          "ref": "R13",
+          "text": "Giyinme aktivitesinde maksimum yardım alan G"
+        },
+        {
+          "ref": "R13",
+          "text": "bu aktiviteyi başaramayacağını düşünüyordu"
+        }
+      ]
+    },
+    {
+      "id": "K207",
+      "group": "Öz bakım",
+      "name": "Sabunluk kullanımı",
+      "terms": [
+        "sabunluğu",
+        "sabunu kendisi"
+      ],
+      "refs": [
+        "R1"
+      ],
+      "phrases": [
+        "Sabunluğu doğru kullanamadı.",
+        "Sabunu kendisi aldı, ara sıra başaramadı."
+      ],
+      "quotes": [
+        {
+          "ref": "R1",
+          "text": "his failure to use the soap dispenser correctly"
+        },
+        {
+          "ref": "R1",
+          "text": "he started to put soap on independently, although he failed sporadically"
+        }
+      ]
+    },
+    {
+      "id": "K208",
+      "group": "Öz bakım",
+      "name": "Kâğıt havluyla kurulama",
+      "terms": [
+        "kâğıt havlu",
+        "kağıt havlu"
+      ],
+      "refs": [
+        "R1"
+      ],
+      "phrases": [
+        "Kâğıt havluyu buruşturdu ama ellerini kurulamadı.",
+        "Kâğıt havluyu ıslak yerlere sürerek ellerini kendisi kuruladı."
+      ],
+      "quotes": [
+        {
+          "ref": "R1",
+          "text": "he initially rolled up the paper without drying his hands"
+        },
+        {
+          "ref": "R1",
+          "text": "he began to dry his hands independently, rubbing the paper on the wet areas"
+        }
+      ]
+    },
+    {
+      "id": "K209",
+      "group": "Öz bakım",
+      "name": "El yıkamada sıra ve süre",
+      "terms": [
+        "el yıkama adım",
+        "suyla mümkün",
+        "suyla kısa"
+      ],
+      "refs": [
+        "R1"
+      ],
+      "phrases": [
+        "Ellerini yıkarken suyla mümkün olduğunca kısa temas etti.",
+        "El yıkama adımlarının sırasına uymadı."
+      ],
+      "quotes": [
+        {
+          "ref": "R1",
+          "text": "he tended to want to maintain contact with the water for as little time as possible"
+        },
+        {
+          "ref": "R1",
+          "text": "disregarded the correct sequence for performing the task"
+        }
+      ]
+    },
+    {
+      "id": "K210",
+      "group": "Öz bakım",
+      "name": "Yüz yıkarken gözlük",
+      "terms": [
+        "gözlüğünü"
+      ],
+      "refs": [
+        "R1"
+      ],
+      "phrases": [
+        "Yüzünü yıkarken gözlüğünü çıkarmayı reddetti."
+      ],
+      "quotes": [
+        {
+          "ref": "R1",
+          "text": "the child refused to remove his glasses"
+        }
+      ]
+    },
+    {
+      "id": "K211",
+      "group": "Beslenme",
+      "name": "Kendi kendine yeme",
+      "terms": [
+        "parmaklarıyla yiye",
+        "çatalla kendisi"
+      ],
+      "refs": [
+        "R10"
+      ],
+      "phrases": [
+        "Annesi, yalnızca parmaklarıyla yiyebildiğini aktardı.",
+        "Bir öğünün tamamını çatalla kendisi yedi."
+      ],
+      "quotes": [
+        {
+          "ref": "R10",
+          "text": "he was only able to “finger-feed” with inappropriate grasp"
+        },
+        {
+          "ref": "R10",
+          "text": "has fed himself an entire meal with a fork"
+        }
+      ]
+    },
+    {
+      "id": "K212",
+      "group": "Beslenme",
+      "name": "Yiyeceğe dokunmak istememe",
+      "terms": [
+        "yiyeceklere dokun",
+        "çatal kaşık kullan"
+      ],
+      "refs": [
+        "R3"
+      ],
+      "phrases": [
+        "Ailesi, yiyeceklere dokunmayı reddettiğini ve katı yiyeceklerde seçici olduğunu aktardı.",
+        "Öğünlerde çatal kaşık kullanmaya başladı."
+      ],
+      "quotes": [
+        {
+          "ref": "R3",
+          "text": "refusal to touch foods and being a picky eater especially in regard to solid foods"
+        },
+        {
+          "ref": "R3",
+          "text": "he started to use utensils at meals"
+        }
+      ]
+    },
+    {
+      "id": "K213",
+      "group": "Okul",
+      "name": "Derste yerinden ayrılma",
+      "terms": [
+        "ders sırasında tekrar",
+        "bahçeye koş"
+      ],
+      "refs": [
+        "R6",
+        "R16"
+      ],
+      "phrases": [
+        "Ders sırasında oturmakta zorlandı, sık sık bahçeye koştu.",
+        "Ders sırasında tekrar tekrar ayağa kalktı."
+      ],
+      "quotes": [
+        {
+          "ref": "R6",
+          "text": "she experienced difficulty remaining seated during lessons and frequently bolted toward the schoolyard"
+        },
+        {
+          "ref": "R16",
+          "text": "repeatedly getting up during class"
+        }
+      ]
+    },
+    {
+      "id": "K214",
+      "group": "Okul",
+      "name": "Söz isteme",
+      "terms": [
+        "söz verilmeden",
+        "el kaldırmadan"
+      ],
+      "refs": [
+        "R16"
+      ],
+      "phrases": [
+        "El kaldırmadan ve söz verilmeden konuştu."
+      ],
+      "quotes": [
+        {
+          "ref": "R16",
+          "text": "he frequently talks without raising his hand or being called on"
+        }
+      ]
+    },
+    {
+      "id": "K215",
+      "group": "Okul",
+      "name": "Boya kalemi tutma",
+      "terms": [
+        "boya kalemini tut"
+      ],
+      "refs": [
+        "R2"
+      ],
+      "phrases": [
+        "Boya kalemini tutmakta ve kullanmakta zorlandı."
+      ],
+      "quotes": [
+        {
+          "ref": "R2",
+          "text": "presented difficulties in holding or using crayons or other objects"
+        }
+      ]
+    },
+    {
+      "id": "K216",
+      "group": "Okul",
+      "name": "Çizimden yazıya geçiş",
+      "terms": [
+        "çizimi yazıya"
+      ],
+      "refs": [
+        "R2"
+      ],
+      "phrases": [
+        "Çizmekte ve çizimi yazıya bağlamakta zorlandı."
+      ],
+      "quotes": [
+        {
+          "ref": "R2",
+          "text": "She also had difficulties with drawing and with linking it to writing."
+        }
+      ]
+    },
+    {
+      "id": "K217",
+      "group": "Okul",
+      "name": "Kuralları kabul etme",
+      "terms": [
+        "kuralları kabul"
+      ],
+      "refs": [
+        "R2"
+      ],
+      "phrases": [
+        "Öğretmeni, dikkat süresinin kısa olduğunu ve kuralları kabul etmekte zorlandığını aktardı."
+      ],
+      "quotes": [
+        {
+          "ref": "R2",
+          "text": "had a limited attention span and struggled to accept rules"
+        }
+      ]
+    },
+    {
+      "id": "K218",
+      "group": "Oyun",
+      "name": "Topu bütün gövdeyle oynama",
+      "terms": [
+        "topu bırak",
+        "bütün gövdesini"
+      ],
+      "refs": [
+        "R2"
+      ],
+      "phrases": [
+        "Top oynarken bedenini sabitlemek yerine bütün gövdesini kullandı.",
+        "Topun gücünü ve topu bırakacağı anı ayarlayamadı."
+      ],
+      "quotes": [
+        {
+          "ref": "R2",
+          "text": "She was using her whole body rather than stabilising her body when playing with a ball."
+        },
+        {
+          "ref": "R2",
+          "text": "She could not grade the force or time to release of the ball."
+        }
+      ]
+    },
+    {
+      "id": "K219",
+      "group": "Oyun",
+      "name": "Top atma ve el-göz uyumu",
+      "terms": [
+        "top atmak",
+        "babasıyla top"
+      ],
+      "refs": [
+        "R1",
+        "R3"
+      ],
+      "phrases": [
+        "Top atmak gibi el-göz uyumu isteyen hareketlerde zorlandı.",
+        "Babasıyla top oynamaktan keyif aldı."
+      ],
+      "quotes": [
+        {
+          "ref": "R1",
+          "text": "especially those requiring eye-hand coordination (e.g., throwing a ball)"
+        },
+        {
+          "ref": "R3",
+          "text": "K now enjoyed ball play with his father"
+        }
+      ]
+    },
+    {
+      "id": "K220",
+      "group": "Oyun",
+      "name": "Oyuncağın parçasıyla ilgilenme",
+      "terms": [
+        "tekerleklerini döndür",
+        "oyuncakları sık"
+      ],
+      "refs": [
+        "R11"
+      ],
+      "phrases": [
+        "Oyuncakları sık sık fırlattı ve parçalarına odaklandı."
+      ],
+      "quotes": [
+        {
+          "ref": "R11",
+          "text": "Sık sık oyuncakları fırlattığı ve oyuncakların parçalarına odaklandığı"
+        }
+      ]
+    },
+    {
+      "id": "K221",
+      "group": "Oyun",
+      "name": "İtme ve çekme oyunları",
+      "terms": [
+        "nesneleri itme",
+        "çekme ve fırlat"
+      ],
+      "refs": [
+        "R3"
+      ],
+      "phrases": [
+        "Oyunu nesneleri itme, çekme ve fırlatma gibi etkinliklerle sınırlı kaldı."
+      ],
+      "quotes": [
+        {
+          "ref": "R3",
+          "text": "His play repertoire was limited to activities such as pushing, pulling, or throwing objects."
+        }
+      ]
+    },
+    {
+      "id": "K222",
+      "group": "Oyun",
+      "name": "Serbest oyunda fikir üretme",
+      "terms": [
+        "fikir üret",
+        "nasıl yapacağını planla"
+      ],
+      "refs": [
+        "R12"
+      ],
+      "phrases": [
+        "Serbest oyunda odadaki malzemelerle neler yapabileceğine dair fikir üretmekte zorlandı.",
+        "Alışık olmadığı bir hareket önerilince nasıl yapacağını planlayamadı."
+      ],
+      "quotes": [
+        {
+          "ref": "R12",
+          "text": "neler yapabileceği konunda fikir üretmede zorlandığı"
+        },
+        {
+          "ref": "R12",
+          "text": "vücudunu bilindik olmayan şekilde kullanması gereken aktiviteler önerildiğinde ise nasıl yapacağını planlayamadığı"
+        }
+      ]
+    },
+    {
+      "id": "K223",
+      "group": "Oyun",
+      "name": "Akranla oyun süresi",
+      "terms": [
+        "akranıyla 10",
+        "dakika kesintisiz"
+      ],
+      "refs": [
+        "R2"
+      ],
+      "phrases": [
+        "Akranıyla 10 dakika kesintisiz oynadı."
+      ],
+      "quotes": [
+        {
+          "ref": "R2",
+          "text": "she was able to play for 10 minutes without interruptions"
+        }
+      ]
+    },
+    {
+      "id": "K224",
+      "group": "Hareket",
+      "name": "Parkurda emekleme",
+      "terms": [
+        "parkuru geç",
+        "parkurdaki",
+        "tünel"
+      ],
+      "refs": [
+        "R3"
+      ],
+      "phrases": [
+        "Minder, tünel ve eğimli yüzeylerden oluşan parkuru geçemedi.",
+        "Parkurdaki çeşitli nesnelerin üzerinden emekledi."
+      ],
+      "quotes": [
+        {
+          "ref": "R3",
+          "text": "he was not able to navigate an obstacle course of uneven surfaces consisting of big mats, tunnels, and wedges"
+        },
+        {
+          "ref": "R3",
+          "text": "The child was able to crawl over various objects in the obstacle courses"
+        }
+      ]
+    },
+    {
+      "id": "K225",
+      "group": "Hareket",
+      "name": "Zıplama ve tırmanma",
+      "terms": [
+        "zıplama",
+        "zıplay",
+        "top havuz"
+      ],
+      "refs": [
+        "R2"
+      ],
+      "phrases": [
+        "Zıplaması istendiğinde zıplayamadı.",
+        "Top havuzuna atladı, tırmandı, yuvarlandı ve emekledi."
+      ],
+      "quotes": [
+        {
+          "ref": "R2",
+          "text": "When the therapist urged her to jump, she was unable to"
+        },
+        {
+          "ref": "R2",
+          "text": "engaged in jumping into a ball pit, climbing, rolling, and crawling"
+        }
+      ]
+    },
+    {
+      "id": "K226",
+      "group": "Hareket",
+      "name": "Tutunarak yürüme",
+      "terms": [
+        "tutunarak yürü",
+        "metre kendisi yürü"
+      ],
+      "refs": [
+        "R3",
+        "R9"
+      ],
+      "phrases": [
+        "Koltuğun kenarına tutunarak yürüdü.",
+        "Dengesini kaybetmeden önce yaklaşık 15 metre kendisi yürüdü."
+      ],
+      "quotes": [
+        {
+          "ref": "R3",
+          "text": "walk by holding on to the edge of the seat"
+        },
+        {
+          "ref": "R9",
+          "text": "independently for about 15 meters before losing balance"
+        }
+      ]
+    },
+    {
+      "id": "K227",
+      "group": "Hareket",
+      "name": "Parmak ucunda yürüme",
+      "terms": [
+        "parmak ucu"
+      ],
+      "refs": [
+        "R12"
+      ],
+      "phrases": [
+        "Ailesi parmak ucunda yürüdüğünü, el yazısının bozuk olduğunu ve spora katılmakta güçlük çektiğini aktardı."
+      ],
+      "quotes": [
+        {
+          "ref": "R12",
+          "text": "parmak ucu yürüme, bozuk el yazısı, zayıf özgüven, futbol gibi sportif aktivitelere katılım güçlüğü"
+        }
+      ]
+    },
+    {
+      "id": "K228",
+      "group": "Hareket",
+      "name": "Desteksiz oturma",
+      "terms": [
+        "desteksiz otur",
+        "kendini geriye"
+      ],
+      "refs": [
+        "R4"
+      ],
+      "phrases": [
+        "Desteksiz oturmakta zorlandı, otururken kendini geriye attı."
+      ],
+      "quotes": [
+        {
+          "ref": "R4",
+          "text": "had difficulty sitting independently and exhibited a behavior of throwing himself backwards while sitting"
+        }
+      ]
+    },
+    {
+      "id": "K229",
+      "group": "Hareket",
+      "name": "Arkadaşlarına çarpma",
+      "terms": [
+        "arkadaşlarına aşırı sık çarp",
+        "arkadaşına çarp",
+        "arkadaşlarına çarp"
+      ],
+      "refs": [
+        "R2"
+      ],
+      "phrases": [
+        "Öğretmeni, bahçede arkadaşlarına aşırı sık çarptığını aktardı.",
+        "Bahçede en fazla iki fiziksel ipucuyla dolaştı."
+      ],
+      "quotes": [
+        {
+          "ref": "R2",
+          "text": "she used to bump into peers excessively on the playground"
+        },
+        {
+          "ref": "R2",
+          "text": "L managed to navigate the playground with no more than two physical cues"
+        }
+      ]
+    },
+    {
+      "id": "K230",
+      "group": "Hareket",
+      "name": "Merdiven ve asansörde tereddüt",
+      "terms": [
+        "asansör",
+        "tereddüt"
+      ],
+      "refs": [
+        "R5"
+      ],
+      "phrases": [
+        "Asansöre binerken, merdiven inip çıkarken tereddüt etti veya korktu."
+      ],
+      "quotes": [
+        {
+          "ref": "R5",
+          "text": "stepping onto elevator, going up/down stairs"
+        }
+      ]
+    },
+    {
+      "id": "K231",
+      "group": "Hareket",
+      "name": "Mobilyaya tırmanma",
+      "terms": [
+        "mobilya"
+      ],
+      "refs": [
+        "R3"
+      ],
+      "phrases": [
+        "Ailesi, mobilyalara tırmanmaya ve evi incelemeye ilgi göstermeye başladığını aktardı."
+      ],
+      "quotes": [
+        {
+          "ref": "R3",
+          "text": "he started to climb on the furniture and to show more interest in exploring places at home"
+        }
+      ]
+    },
+    {
+      "id": "K232",
+      "group": "Duyusal bağlam",
+      "name": "Salıncağa oturma",
+      "terms": [
+        "salıncağa otur",
+        "salıncağı salla"
+      ],
+      "refs": [
+        "R3"
+      ],
+      "phrases": [
+        "Ailesi, salıncağa oturmaya çalışınca gerildiğini aktardı.",
+        "Terapist salıncağı sallarken oturdu ve keyif aldı."
+      ],
+      "quotes": [
+        {
+          "ref": "R3",
+          "text": "got stressed when he tried to sit on swing"
+        },
+        {
+          "ref": "R3",
+          "text": "He was able to sit and enjoy swings while the swing was moved by the therapist."
+        }
+      ]
+    },
+    {
+      "id": "K233",
+      "group": "Duyusal bağlam",
+      "name": "Başını dik tutma ve yükseklik",
+      "terms": [
+        "başını dik",
+        "yüksek platform"
+      ],
+      "refs": [
+        "R3"
+      ],
+      "phrases": [
+        "Başını dik konumdan çıkarmaktan ve yüksek platformlarda hareket etmekten kaçındı."
+      ],
+      "quotes": [
+        {
+          "ref": "R3",
+          "text": "He also avoided moving his head out of a vertical position or moving on high platforms."
+        }
+      ]
+    },
+    {
+      "id": "K234",
+      "group": "Duyusal bağlam",
+      "name": "Tıraş köpüğü",
+      "terms": [
+        "tıraş köpüğü",
+        "elleriyle daha çok"
+      ],
+      "refs": [
+        "R3"
+      ],
+      "phrases": [
+        "Tıraş köpüğüyle oynamayı reddetti.",
+        "Nesneleri elleriyle daha çok incelemeye başladı."
+      ],
+      "quotes": [
+        {
+          "ref": "R3",
+          "text": "rejected participation in messy activities such as playing in shaving cream"
+        },
+        {
+          "ref": "R3",
+          "text": "he started to explore objects more with his hands"
+        }
+      ]
+    },
+    {
+      "id": "K235",
+      "group": "Duyusal bağlam",
+      "name": "Dokunulmaya tepki",
+      "terms": [
+        "fiziksel temastan",
+        "dokunulunca"
+      ],
+      "refs": [
+        "R4"
+      ],
+      "phrases": [
+        "Dokunulunca belirgin tepki verdi, fiziksel temastan kaçındı."
+      ],
+      "quotes": [
+        {
+          "ref": "R4",
+          "text": "exaggerated responses to touch and avoidance of physical contact"
+        }
+      ]
+    },
+    {
+      "id": "K236",
+      "group": "Duyusal bağlam",
+      "name": "Belirli bir sese tepki",
+      "terms": [
+        "ıslık"
+      ],
+      "refs": [
+        "R8"
+      ],
+      "phrases": [
+        "Islık duyunca kulaklarını kapattı, tanımadığı kişilerden ıslığı kesmelerini istedi.",
+        "Islık hakkında konuştu ve ıslık videoları izledi."
+      ],
+      "quotes": [
+        {
+          "ref": "R8",
+          "text": "covering his ears, asking strangers to stop whistling or escape behaviors"
+        },
+        {
+          "ref": "R8",
+          "text": "he could talk about whistling and watch videos"
+        }
+      ]
+    },
+    {
+      "id": "K237",
+      "group": "Duyusal bağlam",
+      "name": "Suyla oynama arayışı",
+      "terms": [
+        "su birikinti",
+        "muslukla oyna"
+      ],
+      "refs": [
+        "R6"
+      ],
+      "phrases": [
+        "Muslukla tekrar tekrar oynadı, su birikintisinde oynarken şemsiyelere zarar verdi."
+      ],
+      "quotes": [
+        {
+          "ref": "R6",
+          "text": "repeated manipulation of faucets and damage to umbrellas when playing in puddles"
+        }
+      ]
+    },
+    {
+      "id": "K238",
+      "group": "Duyusal bağlam",
+      "name": "Başını ritmik sallama",
+      "terms": [
+        "başını ritmik"
+      ],
+      "refs": [
+        "R4"
+      ],
+      "phrases": [
+        "Başını ritmik biçimde iki yana salladı."
+      ],
+      "quotes": [
+        {
+          "ref": "R4",
+          "text": "shook his head rhythmically from side to side"
+        }
+      ]
+    },
+    {
+      "id": "K239",
+      "group": "Duyusal bağlam",
+      "name": "Kalabalık koridor",
+      "terms": [
+        "kalabalık koridor"
+      ],
+      "refs": [
+        "R5"
+      ],
+      "phrases": [
+        "Kalabalık koridorda ilerlerken aşırı tetikteydi."
+      ],
+      "quotes": [
+        {
+          "ref": "R5",
+          "text": "Hyper-vigilance navigating busy/crowded hallway."
+        }
+      ]
+    },
+    {
+      "id": "K240",
+      "group": "Dikkat ve düzenleme",
+      "name": "Yeni göreve tepki",
+      "terms": [
+        "alışık olmadığı görev",
+        "yeni kişi"
+      ],
+      "refs": [
+        "R2",
+        "R3"
+      ],
+      "phrases": [
+        "Alışık olmadığı görevle karşılaşınca görevi reddetti veya ağladı.",
+        "Annesi, yeni bir kişi, nesne veya ortamla karşılaşınca kaygılandığını aktardı."
+      ],
+      "quotes": [
+        {
+          "ref": "R2",
+          "text": "she refused or cried when confronted with unfamiliar tasks"
+        },
+        {
+          "ref": "R3",
+          "text": "a child who was anxious when confronted with a new person, object or environment"
+        }
+      ]
+    },
+    {
+      "id": "K241",
+      "group": "Dikkat ve düzenleme",
+      "name": "Zorlanınca ağlama",
+      "terms": [
+        "zorlanınca",
+        "engeli aş"
+      ],
+      "refs": [
+        "R2"
+      ],
+      "phrases": [
+        "Bir engeli aşmakta zorlanınca ağlamaya başladı."
+      ],
+      "quotes": [
+        {
+          "ref": "R2",
+          "text": "Whenever she felt overwhelmed or struggled to overcome an obstacle, she started crying."
+        }
+      ]
+    },
+    {
+      "id": "K242",
+      "group": "Dikkat ve düzenleme",
+      "name": "Odadan çıkma ve dönme",
+      "terms": [
+        "odadan çık"
+      ],
+      "refs": [
+        "R6"
+      ],
+      "phrases": [
+        "Odadan çıktı ama dönmesi eskisinden kısa sürdü."
+      ],
+      "quotes": [
+        {
+          "ref": "R6",
+          "text": "Even when the child exited the room, the time required for her to return was substantially reduced."
+        }
+      ]
+    },
+    {
+      "id": "K243",
+      "group": "Dikkat ve düzenleme",
+      "name": "Ortamda dolaşma",
+      "terms": [
+        "ortamda sık",
+        "yerinde durma",
+        "üzüldüğünde kendini"
+      ],
+      "refs": [
+        "R11"
+      ],
+      "phrases": [
+        "Ortamda sık sık dolaştı, yerinde durmadı.",
+        "Üzüldüğünde kendini sakinleştirmekte zorlandı."
+      ],
+      "quotes": [
+        {
+          "ref": "R11",
+          "text": "Ortamda sık sık dolaşıyor, yerinde durmuyor"
+        },
+        {
+          "ref": "R11",
+          "text": "üzüldüğü zaman kendini sakinleştirmekte zorlanıyordu"
+        }
+      ]
+    },
+    {
+      "id": "K244",
+      "group": "Dikkat ve düzenleme",
+      "name": "Seçim yapmakta zorlanma",
+      "terms": [
+        "seçim yapmakta"
+      ],
+      "refs": [
+        "R2"
+      ],
+      "phrases": [
+        "Annesi, seçim yapmakta zorlandığını ve hep hayır dediğini aktardı.",
+        "Daha az ipucuyla seçim yapmaya ve etkinliği başlatmaya başladı."
+      ],
+      "quotes": [
+        {
+          "ref": "R2",
+          "text": "L found it difficult to make choices and was fussy, always saying no"
+        },
+        {
+          "ref": "R2",
+          "text": "L started making choices, initiating, and participating with far fewer prompts."
+        }
+      ]
+    },
+    {
+      "id": "K245",
+      "group": "İletişim ve etkileşim",
+      "name": "İstemediğini bedeniyle gösterme",
+      "terms": [
+        "kollarını kavuştur"
+      ],
+      "refs": [
+        "R1"
+      ],
+      "phrases": [
+        "İstemediğini ses çıkararak ve kollarını kavuşturarak gösterdi."
+      ],
+      "quotes": [
+        {
+          "ref": "R1",
+          "text": "making a sound of displeasure and crossing his arms"
+        }
+      ]
+    },
+    {
+      "id": "K246",
+      "group": "İletişim ve etkileşim",
+      "name": "Odaya giriş ve ilk yönelme",
+      "terms": [
+        "oyuncaklara yönel",
+        "odaya girince"
+      ],
+      "refs": [
+        "R11"
+      ],
+      "phrases": [
+        "Odaya girince terapistle göz teması kurmadan oyuncaklara yöneldi."
+      ],
+      "quotes": [
+        {
+          "ref": "R11",
+          "text": "terapist ile göz teması kurmadan ünite içerisinde bulunan oyuncaklara yöneldi"
+        }
+      ]
+    },
+    {
+      "id": "K247",
+      "group": "İletişim ve etkileşim",
+      "name": "Jestle isteme ve yönergeye uyma",
+      "terms": [
+        "jestle",
+        "annesi oyuncağı"
+      ],
+      "refs": [
+        "R3",
+        "R11"
+      ],
+      "phrases": [
+        "Oyuncak getirmeleri için anne babasına jestle anlattı.",
+        "Annesi oyuncağı getirmesini isteyince yönergeye uydu."
+      ],
+      "quotes": [
+        {
+          "ref": "R3",
+          "text": "used gestures to ask his parents to do something for him such as bring a toy"
+        },
+        {
+          "ref": "R11",
+          "text": "dediğinde yönergeye uygun davrandı"
+        }
+      ]
+    },
+    {
+      "id": "K248",
+      "group": "İletişim ve etkileşim",
+      "name": "Konuşmayı yönlendirme",
+      "terms": [
+        "konuşmaya hâkim",
+        "arkadaşlarıyla konuşurken",
+        "arkadaşları onunla"
+      ],
+      "refs": [
+        "R16"
+      ],
+      "phrases": [
+        "Arkadaşlarıyla konuşurken evde yaptıklarını anlatarak konuşmaya hâkim oldu.",
+        "Arkadaşları onunla konuşurken dikkatini vermedi."
+      ],
+      "quotes": [
+        {
+          "ref": "R16",
+          "text": "he tends to dominate conversations by talking about what he does at home"
+        },
+        {
+          "ref": "R16",
+          "text": "does not pay attention when other students are talking to him"
+        }
+      ]
+    },
+    {
+      "id": "K249",
+      "group": "İletişim ve etkileşim",
+      "name": "Arkadaşına çok yakın durma",
+      "terms": [
+        "arkadaşlarına çok yak"
+      ],
+      "refs": [
+        "R16"
+      ],
+      "phrases": [
+        "Konuşurken ve oynarken arkadaşlarına çok yaklaştı."
+      ],
+      "quotes": [
+        {
+          "ref": "R16",
+          "text": "getting too close to his peers when talking and playing"
+        }
+      ]
+    },
+    {
+      "id": "K250",
+      "group": "El becerileri",
+      "name": "Nesneyi elinde tutma süresi",
+      "terms": [
+        "bir saniyeden",
+        "nesneleri kavra"
+      ],
+      "refs": [
+        "R5",
+        "R2"
+      ],
+      "phrases": [
+        "Nesneyi bir saniyeden uzun tutamadı.",
+        "Nesneleri kavraması çok zayıftı."
+      ],
+      "quotes": [
+        {
+          "ref": "R5",
+          "text": "Unable to sustain grasp on objects for more than one second"
+        },
+        {
+          "ref": "R2",
+          "text": "L demonstrated very poor grasp of objects"
+        }
+      ]
+    },
+    {
+      "id": "K251",
+      "group": "El becerileri",
+      "name": "Cüzdan ve şişe kapağı",
+      "terms": [
+        "cüzdan",
+        "şişe kapağı"
+      ],
+      "refs": [
+        "R1"
+      ],
+      "phrases": [
+        "Cüzdandan bozuk para çıkarmanın zorken kolaylaştığı bildirildi.",
+        "Şişe kapağını açmanın olanaksızken zor düzeyine geldiği bildirildi."
+      ],
+      "quotes": [
+        {
+          "ref": "R1",
+          "text": "the item “get coins from wallet” changed from “difficult” to “easy”"
+        },
+        {
+          "ref": "R1",
+          "text": "the item “unscrewing the cap of a bottle” changed from “impossible” to “difficult.”"
+        }
+      ]
+    },
+    {
+      "id": "K252",
+      "group": "Rutin",
+      "name": "Aileyle birlikte geç yatma",
+      "terms": [
+        "geç yattı"
+      ],
+      "refs": [
+        "R13"
+      ],
+      "phrases": [
+        "Ailesi geç yattığı ve onlarla vakit geçirmek istediği için uyumakta zorlandı."
+      ],
+      "quotes": [
+        {
+          "ref": "R13",
+          "text": "onlarla birlikte vakit geçirmek istediğinden uyumakta zorlanıyordu"
+        }
+      ]
+    },
+    {
+      "id": "K253",
+      "group": "Rutin",
+      "name": "Okuldan sonra ekran",
+      "terms": [
+        "okuldan gelince",
+        "üstünü değiştirmeden",
+        "sabah uyanama"
+      ],
+      "refs": [
+        "R7"
+      ],
+      "phrases": [
+        "Okuldan gelince üstünü değiştirmeden çevrim içi oyuna başladı.",
+        "Geç yatmaya alıştığı için sık sık sabah uyanamadı."
+      ],
+      "quotes": [
+        {
+          "ref": "R7",
+          "text": "upon returning from school, he would immediately begin playing without changing his clothes"
+        },
+        {
+          "ref": "R7",
+          "text": "often leaving him unable to wake up in the morning"
+        }
+      ]
+    },
+    {
+      "id": "K254",
+      "group": "Ev ve toplum yaşamı",
+      "name": "Tek başına alışveriş",
+      "terms": [
+        "tek başına alışveriş"
+      ],
+      "refs": [
+        "R7"
+      ],
+      "phrases": [
+        "Tek başına alışveriş yapabildi."
+      ],
+      "quotes": [
+        {
+          "ref": "R7",
+          "text": "he became able to shop on his own"
+        }
+      ]
+    },
+    {
+      "id": "K255",
+      "group": "Ev ve toplum yaşamı",
+      "name": "Tek başına yüzme korkusu",
+      "terms": [
+        "yüzmekten kork"
+      ],
+      "refs": [
+        "R13"
+      ],
+      "phrases": [
+        "Tek başına yüzmekten korkuyordu."
+      ],
+      "quotes": [
+        {
+          "ref": "R13",
+          "text": "Bağımsız yüzme korkusu olan G"
+        }
+      ]
+    },
+    {
+      "id": "K256",
+      "group": "Belgeleme",
+      "name": "Ailenin öncelik sırası",
+      "terms": [
+        "öncelikleri sırasıyla",
+        "önemli gördükleri"
+      ],
+      "refs": [
+        "R15",
+        "R14"
+      ],
+      "phrases": [
+        "Annesi öncelikleri sırasıyla denge, giyinme, saç taratma, oyun ve yazı yazma olarak belirtti.",
+        "Çocuk ve ailesinin önemli gördükleri sırasıyla düğme, fermuar, kemer, saç bağlama ve işitme cihazıydı."
+      ],
+      "quotes": [
+        {
+          "ref": "R15",
+          "text": "denge kontrolünü sağlama, kıyafet ve çorap giyip çıkarma, saç taratma, oyun planlama-organizasyon ve yazı yazma olmak üzere sıraladı"
+        },
+        {
+          "ref": "R14",
+          "text": "düğme ilikleme, fermuar çekme, kemer takma, saç bağlama ve işitme cihazı takma"
+        }
+      ]
+    },
+    {
+      "id": "K257",
+      "group": "Duyusal bağlam",
+      "name": "Dokulu ve pelüş oyuncaklar",
+      "terms": [
+        "pelüş",
+        "dokulu oyuncak",
+        "dokulu yeni"
+      ],
+      "refs": [
+        "R3"
+      ],
+      "phrases": [
+        "Fasulye, stres oyuncağı ve pelüş oyuncak gibi nesnelerin çoğuna dokunmaktan kaçındı.",
+        "Ailesi, özellikle dokulu yeni oyuncakları reddettiğini aktardı."
+      ],
+      "quotes": [
+        {
+          "ref": "R3",
+          "text": "K avoided touching most of the tactile objects provided such as beans, fidget toys, and plush toys."
+        },
+        {
+          "ref": "R3",
+          "text": "refused new toys, especially textured materials"
+        }
+      ]
+    },
+    {
+      "id": "K258",
+      "group": "Duyusal bağlam",
+      "name": "Yer değiştirilirken ağlama",
+      "terms": [
+        "oturur konuma",
+        "hareket ettirilince",
+        "yüksek sesle gül"
+      ],
+      "refs": [
+        "R9"
+      ],
+      "phrases": [
+        "Annesi onu oturur konuma getirince ağladı ve direndi.",
+        "Salıncaklarda ağlamadı, yüksek sesle gülmeye başladı."
+      ],
+      "quotes": [
+        {
+          "ref": "R9",
+          "text": "When his mother put him in sitting position or moved him, he cried and was resistant to being moved."
+        },
+        {
+          "ref": "R9",
+          "text": "not crying, and started to laugh out aloud and babbling"
+        }
+      ]
+    },
+    {
+      "id": "K259",
+      "group": "Duyusal bağlam",
+      "name": "Uyaranı bol ortamda dikkat",
+      "terms": [
+        "uyaranı bol"
+      ],
+      "refs": [
+        "R11"
+      ],
+      "phrases": [
+        "Duyusal uyaranı bol ortamda dikkati dağıldı."
+      ],
+      "quotes": [
+        {
+          "ref": "R11",
+          "text": "duyusal uyaran açısından zengin ortamlarda dikkatinin dağıldığı"
+        }
+      ]
+    },
+    {
+      "id": "K260",
+      "group": "Duyusal bağlam",
+      "name": "Gürültü engelleyici kulaklık",
+      "terms": [
+        "gürültü engelle",
+        "havai fişek"
+      ],
+      "refs": [
+        "R8"
+      ],
+      "phrases": [
+        "Son bir ayda gürültü engelleyici kulaklığı yalnızca bir kez, havai fişek gösterisinde taktığını söyledi."
+      ],
+      "quotes": [
+        {
+          "ref": "R8",
+          "text": "reported only one instance of wearing noise-canceling headphones in the past month while attending one of several fireworks displays"
+        }
+      ]
+    },
+    {
+      "id": "K261",
+      "group": "Hareket",
+      "name": "Düz zeminde ilk adımlar",
+      "terms": [
+        "düz zeminde emekle",
+        "düz zeminde birkaç"
+      ],
+      "refs": [
+        "R3"
+      ],
+      "phrases": [
+        "Annesi, düz zeminde emekleyebildiğini ve tutunarak ayağa kalktığını aktardı.",
+        "Düz zeminde birkaç adımı desteksiz attı."
+      ],
+      "quotes": [
+        {
+          "ref": "R3",
+          "text": "he was able to crawl on flat floors, stand up by holding on"
+        },
+        {
+          "ref": "R3",
+          "text": "the child started to take several independent steps on flat ground"
+        }
+      ]
+    },
+    {
+      "id": "K262",
+      "group": "Hareket",
+      "name": "Ayakta elini bırakma",
+      "terms": [
+        "ayaktayken elini",
+        "ayaktayken ellerini"
+      ],
+      "refs": [
+        "R3"
+      ],
+      "phrases": [
+        "Annesi, ayaktayken ellerini bırakmayı reddettiğini aktardı."
+      ],
+      "quotes": [
+        {
+          "ref": "R3",
+          "text": "he refused to free his hands while standing"
+        }
+      ]
+    },
+    {
+      "id": "K263",
+      "group": "Hareket",
+      "name": "Yerde otururken eller",
+      "terms": [
+        "w oturuş",
+        "yerde otururken",
+        "ellerine dayan"
+      ],
+      "refs": [
+        "R3",
+        "R9"
+      ],
+      "phrases": [
+        "Yerde otururken iki elini nesnelerle ilgilenmek için kullandı.",
+        "Ellerine dayanarak 30 saniye oturdu."
+      ],
+      "quotes": [
+        {
+          "ref": "R3",
+          "text": "K sits on floor with both hands free to manipulate objects."
+        },
+        {
+          "ref": "R9",
+          "text": "only being able to maintain a ring-sit position using his hands to prop himself up for 30 seconds"
+        }
+      ]
+    },
+    {
+      "id": "K264",
+      "group": "Hareket",
+      "name": "Motor etkinlikten kaçınma",
+      "terms": [
+        "tanıdığı nesne",
+        "motor etkinlik"
+      ],
+      "refs": [
+        "R2"
+      ],
+      "phrases": [
+        "Çoğu zaman tanıdığı nesneyi seçti ve motor etkinliklerden kaçındı."
+      ],
+      "quotes": [
+        {
+          "ref": "R2",
+          "text": "L would often choose a familiar object and avoid motor activities."
+        }
+      ]
+    },
+    {
+      "id": "K265",
+      "group": "Hareket",
+      "name": "Koşmayı tercih etme",
+      "terms": [
+        "koşturmayı"
+      ],
+      "refs": [
+        "R11"
+      ],
+      "phrases": [
+        "Oyun odasında sıklıkla koşturmayı tercih etti."
+      ],
+      "quotes": [
+        {
+          "ref": "R11",
+          "text": "Ünite içerisinde sıklıkla koşturmayı"
+        }
+      ]
+    },
+    {
+      "id": "K266",
+      "group": "Hareket",
+      "name": "Amaçsız dolaşma",
+      "terms": [
+        "belirli bir amaç"
+      ],
+      "refs": [
+        "R1"
+      ],
+      "phrases": [
+        "Alanda çoğu zaman belirli bir amacı olmadan dolaştı."
+      ],
+      "quotes": [
+        {
+          "ref": "R1",
+          "text": "often moves through ambulatory spaces without having a goal"
+        }
+      ]
+    },
+    {
+      "id": "K267",
+      "group": "Hareket",
+      "name": "Kısa mesafe yürüme",
+      "terms": [
+        "kısa mesafe",
+        "birkaç adım sonra"
+      ],
+      "refs": [
+        "R3",
+        "R5"
+      ],
+      "phrases": [
+        "Ev içinde kısa mesafeleri kendisi yürüdü.",
+        "Yürürken birkaç adım sonra durdu."
+      ],
+      "quotes": [
+        {
+          "ref": "R3",
+          "text": "K walks independently for short distances indoor."
+        },
+        {
+          "ref": "R5",
+          "text": "She walks (dysrhythmic and stops after a few steps)"
+        }
+      ]
+    },
+    {
+      "id": "K268",
+      "group": "Oyun",
+      "name": "Şarkı ve yapı blokları",
+      "terms": [
+        "yapı blok",
+        "şarkı söylemeyi"
+      ],
+      "refs": [
+        "R2"
+      ],
+      "phrases": [
+        "Şarkı söylemeyi ve yapı bloklarıyla oynamayı seviyor."
+      ],
+      "quotes": [
+        {
+          "ref": "R2",
+          "text": "loves to sing and play with building blocks"
+        }
+      ]
+    },
+    {
+      "id": "K269",
+      "group": "Oyun",
+      "name": "İlgi alanları",
+      "terms": [
+        "çizgi roman",
+        "kurabiye",
+        "büyükannesi"
+      ],
+      "refs": [
+        "R16"
+      ],
+      "phrases": [
+        "Dışarıda oynamayı, büyükannesiyle tatlı yapmayı ve çizgi roman hazırlamayı seviyor."
+      ],
+      "quotes": [
+        {
+          "ref": "R16",
+          "text": "He enjoys playing outside, watching cartoon TV and movies, baking desserts with his grandma, and creating his own comic book stories."
+        }
+      ]
+    },
+    {
+      "id": "K270",
+      "group": "Okul",
+      "name": "Boya kalemiyle çizim süresi",
+      "terms": [
+        "aralıksız çiz",
+        "boya kalemini uygun"
+      ],
+      "refs": [
+        "R2"
+      ],
+      "phrases": [
+        "Boya kalemini uygun biçimde kullanarak 10 dakika aralıksız çizim yaptı."
+      ],
+      "quotes": [
+        {
+          "ref": "R2",
+          "text": "L was able to draw using the crayon appropriately for 10 minutes without interruptions"
+        }
+      ]
+    },
+    {
+      "id": "K271",
+      "group": "Okul",
+      "name": "Ödevi hatırlatmayla yapma",
+      "terms": [
+        "ödevlerine",
+        "ödevlerini kendisi"
+      ],
+      "refs": [
+        "R7"
+      ],
+      "phrases": [
+        "Hatırlatılınca ödevlerine çalışmaya başladı.",
+        "Ödevlerini kendisi tamamladı."
+      ],
+      "quotes": [
+        {
+          "ref": "R7",
+          "text": "began working on his academic assignments when prompted"
+        },
+        {
+          "ref": "R7",
+          "text": "he was able to complete assignments independently"
+        }
+      ]
+    },
+    {
+      "id": "K272",
+      "group": "Okul",
+      "name": "Arkadaşlarına hikâye okuma",
+      "terms": [
+        "arkadaşlarına hikâye",
+        "hikâye okudu"
+      ],
+      "refs": [
+        "R6"
+      ],
+      "phrases": [
+        "Malzemeleri kendisi hazırladı ve arkadaşlarına sesli hikâye okudu."
+      ],
+      "quotes": [
+        {
+          "ref": "R6",
+          "text": "She gradually began preparing the materials independently and reading stories aloud to her peers."
+        }
+      ]
+    },
+    {
+      "id": "K273",
+      "group": "Öz bakım",
+      "name": "Okul öncesi yıkanma",
+      "terms": [
+        "yıkanmadan",
+        "yıkanıp"
+      ],
+      "refs": [
+        "R7"
+      ],
+      "phrases": [
+        "Okula sık sık yıkanmadan ve kişisel bakımını yapmadan gitti.",
+        "Okula gitmeden önce yıkanıp kişisel bakımını yaptı."
+      ],
+      "quotes": [
+        {
+          "ref": "R7",
+          "text": "often going to school without bathing or grooming"
+        },
+        {
+          "ref": "R7",
+          "text": "He also became able to bathe and groom himself before going to school."
+        }
+      ]
+    },
+    {
+      "id": "K274",
+      "group": "Öz bakım",
+      "name": "Lavaboya kendiliğinden yönelme",
+      "terms": [
+        "lavaboya kendi",
+        "basamağı gör"
+      ],
+      "refs": [
+        "R1"
+      ],
+      "phrases": [
+        "Basamağı görünce yönlendirme olmadan lavaboya kendisi yöneldi."
+      ],
+      "quotes": [
+        {
+          "ref": "R1",
+          "text": "he began to head independently and without prompting to the sink"
+        }
+      ]
+    },
+    {
+      "id": "K275",
+      "group": "Dikkat ve düzenleme",
+      "name": "Kural değişince tepki",
+      "terms": [
+        "kural değiş",
+        "kuralların değiş"
+      ],
+      "refs": [
+        "R2"
+      ],
+      "phrases": [
+        "Kuralların değişmesi onu hayal kırıklığına uğrattı.",
+        "Değerlendirmede bir şeyden rahatsız olunca öfke nöbeti geçirdi."
+      ],
+      "quotes": [
+        {
+          "ref": "R2",
+          "text": "Any changes to rules were perceived as frustrating"
+        },
+        {
+          "ref": "R2",
+          "text": "she threw tantrums during the assessment whenever she felt uncomfortable with something"
+        }
+      ]
+    },
+    {
+      "id": "K276",
+      "group": "Dikkat ve düzenleme",
+      "name": "Yeni ortama uyum",
+      "terms": [
+        "ortama uyum"
+      ],
+      "refs": [
+        "R4"
+      ],
+      "phrases": [
+        "Ortama uyum sağlamakta zorlandı, huzursuzdu ve dikkat süresi çok kısaydı."
+      ],
+      "quotes": [
+        {
+          "ref": "R4",
+          "text": "the child had difficulty adapting to the environment, exhibited significant restlessness and had a very short attention span"
+        }
+      ]
+    },
+    {
+      "id": "K277",
+      "group": "Dikkat ve düzenleme",
+      "name": "Kendi uyarılma düzeyini söyleme",
+      "terms": [
+        "uyarılma düzey"
+      ],
+      "refs": [
+        "R8"
+      ],
+      "phrases": [
+        "Uyarılma düzeyinin çok yüksek, çok düşük veya uygun olduğunu doğru belirtti."
+      ],
+      "quotes": [
+        {
+          "ref": "R8",
+          "text": "he could consistently and accurately identify his arousal level as too high, too low, or just right"
+        }
+      ]
+    },
+    {
+      "id": "K278",
+      "group": "Dikkat ve düzenleme",
+      "name": "Göreve isteksizlik",
+      "terms": [
+        "verilen görev"
+      ],
+      "refs": [
+        "R13"
+      ],
+      "phrases": [
+        "Ailesi, verilen görevleri çoğu zaman yapmak istemediğini aktardı."
+      ],
+      "quotes": [
+        {
+          "ref": "R13",
+          "text": "verilen görevleri ciddiye almamakta ve çoğu zaman yapmak istememekteydi"
+        }
+      ]
+    },
+    {
+      "id": "K279",
+      "group": "Dikkat ve düzenleme",
+      "name": "Kapanış toplantısına katılma",
+      "terms": [
+        "kapanış toplantı"
+      ],
+      "refs": [
+        "R6"
+      ],
+      "phrases": [
+        "Daha önce kaçındığı kapanış toplantısına katılmaya daha istekliydi."
+      ],
+      "quotes": [
+        {
+          "ref": "R6",
+          "text": "including the closing meeting, which she had previously avoided"
+        }
+      ]
+    },
+    {
+      "id": "K280",
+      "group": "İletişim ve etkileşim",
+      "name": "Eşyasını jestle isteme",
+      "terms": [
+        "şapkasını jest",
+        "şapkasını iste"
+      ],
+      "refs": [
+        "R1"
+      ],
+      "phrases": [
+        "Ceketini giydikten sonra şapkasını jestle istedi."
+      ],
+      "quotes": [
+        {
+          "ref": "R1",
+          "text": "the patient began to use gestures to ask for his hat"
+        }
+      ]
+    },
+    {
+      "id": "K281",
+      "group": "İletişim ve etkileşim",
+      "name": "Yüz ifadesi ve sesle anlatma",
+      "terms": [
+        "yüz ifadesiyle"
+      ],
+      "refs": [
+        "R5"
+      ],
+      "phrases": [
+        "Kendini yüz ifadesiyle ve ses çıkararak anlattı."
+      ],
+      "quotes": [
+        {
+          "ref": "R5",
+          "text": "She expresses herself using facial expression and vocalization."
+        }
+      ]
+    },
+    {
+      "id": "K282",
+      "group": "İletişim ve etkileşim",
+      "name": "Sözcük ve basit yönerge",
+      "terms": [
+        "5-10 sözcük",
+        "basit yönerge"
+      ],
+      "refs": [
+        "R3"
+      ],
+      "phrases": [
+        "5-10 basit sözcüğü var, bunları cümlede kullanamadı ve yalnızca basit yönergeleri anladı."
+      ],
+      "quotes": [
+        {
+          "ref": "R3",
+          "text": "He had 5 to 10 simple words, however, he was not able to use them in a sentence and he could only understand simple instructions."
+        }
+      ]
+    },
+    {
+      "id": "K283",
+      "group": "İletişim ve etkileşim",
+      "name": "Küçük çocuklarla ilgilenme",
+      "terms": [
+        "küçük çocuklarla"
+      ],
+      "refs": [
+        "R6"
+      ],
+      "phrases": [
+        "Kendinden küçük çocuklarla ilgilenmekten keyif aldı."
+      ],
+      "quotes": [
+        {
+          "ref": "R6",
+          "text": "the child showed enjoyment in caring for younger children"
+        }
+      ]
+    },
+    {
+      "id": "K284",
+      "group": "İletişim ve etkileşim",
+      "name": "Oyunda sesli sohbet",
+      "terms": [
+        "oyunun sohbet",
+        "sohbetinde"
+      ],
+      "refs": [
+        "R7"
+      ],
+      "phrases": [
+        "Arkadaşlarıyla oyunun sesli sohbetinde sık sık konuştu."
+      ],
+      "quotes": [
+        {
+          "ref": "R7",
+          "text": "he interacted often with friends through game voice chat"
+        }
+      ]
+    },
+    {
+      "id": "K285",
+      "group": "İletişim ve etkileşim",
+      "name": "İlk görüşmede çekingenlik",
+      "terms": [
+        "çekingen"
+      ],
+      "refs": [
+        "R12"
+      ],
+      "phrases": [
+        "Müdahale öncesi gözlemde sakin, çekingen ve uyumluydu."
+      ],
+      "quotes": [
+        {
+          "ref": "R12",
+          "text": "vaka sakin, çekingen ve uyumlu davranışlar sergilemiştir"
+        }
+      ]
+    },
+    {
+      "id": "K286",
+      "group": "Rutin",
+      "name": "Akşam ödev ve aile desteği",
+      "terms": [
+        "akşam ödev"
+      ],
+      "refs": [
+        "R16"
+      ],
+      "phrases": [
+        "Akşam ödevini anne babasının veya büyükanne ve büyükbabasının yardımıyla yapıyor."
+      ],
+      "quotes": [
+        {
+          "ref": "R16",
+          "text": "completing homework in the evening with the help of his parents or grandparents"
+        }
+      ]
+    },
+    {
+      "id": "K287",
+      "group": "Rutin",
+      "name": "Terapi rutinini tanıma",
+      "terms": [
+        "terapi rutin"
+      ],
+      "refs": [
+        "R1"
+      ],
+      "phrases": [
+        "Terapi rutinini tanımaya başladı."
+      ],
+      "quotes": [
+        {
+          "ref": "R1",
+          "text": "he became able to recognize the therapeutic routine"
+        }
+      ]
     }
   ],
   "forms": [
@@ -5984,6 +7994,102 @@
       "name": "Akademik katılım • Sistematik derleme",
       "note": "Ergoterapi kapsamındaki müdahaleleri derler.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/32204774/"
+    },
+    {
+      "id": "R1",
+      "name": "Lökodistrofi • Ergoterapi olgu sunumu",
+      "note": "Simeon ve ark., Children, 2023. CC BY.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37508754/"
+    },
+    {
+      "id": "R2",
+      "name": "Otizm • Duyu bütünleme olgu sunumu, Suudi Arabistan",
+      "note": "Alkhalifah ve ark., F1000Research, 2022. CC BY.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35923290/"
+    },
+    {
+      "id": "R3",
+      "name": "Rubinstein-Taybi sendromu • Duyu bütünleme olgu sunumu",
+      "note": "Balikci ve ark., Clinical Medicine Insights: Case Reports, 2023. CC BY-NC.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36760339/"
+    },
+    {
+      "id": "R4",
+      "name": "4p trizomi ve 10q monozomi • Ergoterapi olgu sunumu",
+      "note": "Buğday ve ark., BMC Pediatrics, 2025. CC BY-NC-ND.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41131493/"
+    },
+    {
+      "id": "R5",
+      "name": "Rett sendromu • Duyu bütünleme olgu sunumu",
+      "note": "Rocco ve ark., Clinical Medicine Insights: Pediatrics, 2023. CC BY-NC.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37529622/"
+    },
+    {
+      "id": "R6",
+      "name": "Okul sonrası bakım • Ergoterapi danışmanlığı olgu sunumu",
+      "note": "Ogiwara-Hirano ve ark., Cureus, 2026. CC BY.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42028501/"
+    },
+    {
+      "id": "R7",
+      "name": "Okula devamsızlık • Evde ergoterapi olgu sunumu",
+      "note": "Oto ve ark., Cureus, 2026. CC BY.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42713274/"
+    },
+    {
+      "id": "R8",
+      "name": "Hiperakuzi ve otizm • Ergoterapi ortamında olgu sunumu",
+      "note": "Carson ve ark., Frontiers in Psychiatry, 2024. CC BY.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39540009/"
+    },
+    {
+      "id": "R9",
+      "name": "Hipotonik serebral palsi • Vestibüler uyaran olgu sunumu",
+      "note": "An, Journal of Physical Therapy Science, 2015. Yazar ergoterapi bölümünden. CC BY-NC-ND.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25995606/"
+    },
+    {
+      "id": "R10",
+      "name": "Omurilik yaralanması • Ergoterapinin de yer aldığı rehabilitasyon olgusu",
+      "note": "Goode-Roberts ve ark., Frontiers in Pediatrics, 2022. CC BY.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35425730/"
+    },
+    {
+      "id": "R11",
+      "name": "Otizm • DIR/Floortime olgu sunumu",
+      "note": "Kars ve ark., Ergoterapi ve Rehabilitasyon Dergisi, 2020.",
+      "url": "https://dergipark.org.tr/en/download/article-file/831593"
+    },
+    {
+      "id": "R12",
+      "name": "DEHB • Duyu bütünleme temelli ergoterapi olgusu",
+      "note": "Balıkçı ve ark., Fenerbahçe Üniversitesi Sağlık Bilimleri Dergisi, 2021.",
+      "url": "https://dergipark.org.tr/en/download/article-file/2033386"
+    },
+    {
+      "id": "R13",
+      "name": "Serebral palsi • PEO temelli ergoterapi olgu raporu",
+      "note": "Batıhan ve Kayıhan, Ergoterapi ve Rehabilitasyon Dergisi, 2016.",
+      "url": "https://dergipark.org.tr/tr/download/article-file/388714"
+    },
+    {
+      "id": "R14",
+      "name": "Hemiparetik serebral palsi • İki el eğitimi olgu raporu",
+      "note": "Durmaz ve ark., Ergoterapi ve Rehabilitasyon Dergisi, 2018.",
+      "url": "https://dergipark.org.tr/en/download/article-file/463357"
+    },
+    {
+      "id": "R15",
+      "name": "Cri du chat sendromu • Ergoterapi olgu sunumu",
+      "note": "Erarslan ve ark., Fenerbahçe Üniversitesi Sağlık Bilimleri Dergisi, 2024.",
+      "url": "https://dergipark.org.tr/en/download/article-file/3340475"
+    },
+    {
+      "id": "R16",
+      "name": "Okulda ergoterapi • Örnek olgu",
+      "note": "Illinois Occupational Therapy Association. Kaynak, olgunun eğitim amaçlı ve kurgusal olduğunu belirtir.",
+      "url": "https://ilota.memberclicks.net/assets/Case%20Example-%20School-Based%20Practice%20041421.pdf"
     }
   ]
 }

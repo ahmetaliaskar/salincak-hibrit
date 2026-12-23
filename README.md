@@ -1,4 +1,4 @@
-# Salıncak • Hibrit 0.6
+# Salıncak • Hibrit 0.7
 
 Codex'in çevrimdışı pilotu 0.4 üzerine Gemini desteği eklenmiş sürüm. Yalnızca kurgusal eğitim vakaları içindir. Uzman değerlendirmesinden geçmedi. Canlı Salıncak sitesinden bağımsızdır.
 
@@ -19,7 +19,8 @@ Site: https://ahmetaliaskar.github.io/salincak-hibrit/
 Bu denetimler yorumun klinik olarak doğru olduğunu göstermez. Güvenlik listesi ve Gemini uyarısı birlikte çalışır, ikisi de kaçırabilir.
 
 ## Kitaplık
-- 200 gözlem kartı, 400 örnek cümle, 56 kaynak notu (`data/base.txt`, `data/extra.txt`, `data/refs.json`, `data/refs-ek.json`). Kartlar tasarım önerisidir, uzman onayından geçmedi.
+- 287 gözlem kartı, 525 örnek cümle, 72 kaynak notu (`data/base.txt`, `data/extra.txt`, `data/refs.json`, `data/refs-ek.json`). 200 kart tasarım önerisidir.
+- Kalan 87 kartın 125 cümlesi 16 ergoterapi yayınından çevrildi (`data/rapor-kartlari.txt`, `data/rapor-kaynaklari.json`). Her cümlenin yanında rapordaki özgün ifade durur. Bir kaynak (ILOTA) kurgusal eğitim olgusudur. Kartların hiçbiri uzman onayından geçmedi.
 - 2.631 PubMed kaydı (`data/yayinlar.json`). `python3 tools/yayin-topla.py` listeyi yeniler, geri çekilmiş yayınları çıkarır.
 - Özetler saklanmaz. **Özeti oku** düğmesi PubMed'e yalnızca makale numarasını gönderir.
 

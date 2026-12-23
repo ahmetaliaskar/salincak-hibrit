@@ -491,7 +491,7 @@ function render(){
  (r.sections.map((s,i)=>'<section class="block"><h3><span>'+String(i+1).padStart(2,'0')+'</span>'+s.title+'</h3>'+s.lines.map(l=>'<p class="paragraph" '+(l.id==='calculated'?'':'data-path="'+l.id+'" title="İlgili alanı düzenle"')+'>'+(l.label?'<b>'+esc(l.label)+'　</b>':'')+esc(l.text)+'</p>').join('')+'</section>').join('')||'<p class="fine">Girdiğiniz bilgiler burada rapora dönüşecek. Boş bırakılan bölümler gösterilmez.</p>')+'<p class="note">'+r.note+'</p>');
  for(const id of ['word','pdf','copy'])$('#'+id).disabled=!r.ready;
  const opened=$('#checks details')?.open||false;
- const checks=[...r.alerts,...hits.map(h=>({id:'obs',text:h.card.name+' · '+h.card.ask}))];
+ const checks=[...r.alerts,...hits.filter(h=>h.card.ask).map(h=>({id:'obs',text:h.card.name+' · '+h.card.ask}))];
  html('#checks',(r.ready?'':'<p class="warning">Çıktı için gerekli alanlar · '+esc(r.required.join(', '))+'</p>')+
   (checks.length?'<details '+(opened?'open':'')+'><summary>Kontrol soruları ve notlar　'+checks.length+'</summary><p class="fine">Bunlar otomatik hatırlatmalardır. Rapor çıktısına girmez.</p>'+checks.map(c=>'<div class="line"><span>'+esc(c.text)+'</span><button class="link" data-path="'+c.id+'">İncele</button></div>').join('')+'</details>':''));
 }
@@ -599,18 +599,19 @@ $('#goalBuilder').onclick=()=>{
   changed=true;dialog.close();render();go('goal');
  };
 };
+const quoteHtml=q=>{const r=DATA.refs.find(r=>r.id===q.ref);return '<p class="fine quote">Rapordaki ifade: “'+esc(q.text)+'” '+link(r.url,r.name)+'</p>'};
 function cardDialog(id){
  const c=DATA.cards.find(c=>c.id===id);
  if(!c)return;
  open(c.name,`<h3>Notunuza cümle ekleyin</h3>
  <p class="fine">Gördüğünüze uyan örneği seçin, gerekirse değiştirin.</p>
- ${c.phrases.map((t,i)=>'<button class="sentence" data-phrase="'+i+'">'+esc(t)+'</button>').join('')}
+ ${c.phrases.map((t,i)=>'<button class="sentence" data-phrase="'+i+'">'+esc(t)+'</button>'+(c.quotes?quoteHtml(c.quotes[i]):'')).join('')}
  <textarea id="phraseText" placeholder="Seçtiğiniz cümleyi düzenleyin veya kendi gözleminizi yazın." rows="3" aria-label="Eklenecek gözlem"></textarea>
  <label class="tick"><input id="confirmPhrase" type="checkbox"> Bu cümle vaka notuma uyuyor.</label>
- <div class="notice"><b>Not alırken sorun:</b> ${esc(c.ask)}<br><b>Kaydedin:</b> ${esc(c.fields.join(', '))}<br><b>Dikkat:</b> ${esc(c.limit)}</div>
+ <div class="notice">${c.quotes?'<b>Dikkat:</b> Bu cümleler yayımlanmış bir rapordaki başka bir çocuğu anlatır. Yalnızca kendi gözleminize uyuyorsa kullanın.':'<b>Not alırken sorun:</b> '+esc(c.ask)+'<br><b>Kaydedin:</b> '+esc(c.fields.join(', '))+'<br><b>Dikkat:</b> '+esc(c.limit)}</div>
  <div class="actions"><button id="backCards">Diğer kartlar</button><button class="primary" id="addPhrase" disabled>Gözleme ekle</button></div>
  <button id="cardPapers" class="link">Bu konudaki makaleler: ${esc(topicOf(c))} →</button>
- <details><summary>Kaynak notları</summary><p class="fine">Örnek cümleler bu siteye aittir. Kaynaklar konuyla ilgili okuma bağlantılarıdır.</p>${c.refs.map(k=>refHtml(DATA.refs.find(r=>r.id===k))).join('')}</details>`);
+ <details><summary>Kaynak notları</summary><p class="fine">${c.quotes?'Cümleler bu yayınlardan Türkçeye kısaltılarak aktarıldı. Çeviriyi uzman denetlemedi.':'Örnek cümleler bu siteye aittir. Kaynaklar konuyla ilgili okuma bağlantılarıdır.'}</p>${c.refs.map(k=>refHtml(DATA.refs.find(r=>r.id===k))).join('')}</details>`);
  const msg=$('#phraseText'),check=$('#confirmPhrase'),add=$('#addPhrase');
  for(const b of all('.sentence'))b.onclick=()=>{
   all('.sentence').forEach(t=>t.classList.toggle('active',b===t));msg.value=c.phrases[+b.dataset.phrase];check.checked=false;add.disabled=true;
@@ -635,7 +636,7 @@ $('#choose').onclick=pickCard;
 $('#refs').onclick=()=>open('Kaynak notları','<p>Bu notlar klinik puanlama kuralları içermez. Bağlantılar çevrimiçi açılır.</p>'+DATA.refs.map(refHtml).join(''));
 $('#nCards').textContent=DATA.cards.length;$('#nPapers').textContent=DATA.papers.length.toLocaleString('tr-TR');
 let cardGroup='';
-const cardButton=c=>'<button class="card" data-id="'+c.id+'"><b>'+esc(c.name)+'</b><span>'+esc(c.phrases[0])+'</span></button>';
+const cardButton=c=>'<button class="card" data-id="'+c.id+'"><b>'+esc(c.name)+(c.quotes?'<small>Rapordan</small>':'')+'</b><span>'+esc(c.phrases[0])+'</span></button>';
 function drawCards(){
  const q=$('#cardQuery').value.trim(),browsing=!q&&!cardGroup;
  const found=cardFilter(q?'':cardGroup,q);

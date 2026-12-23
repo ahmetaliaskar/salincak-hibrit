@@ -15,15 +15,27 @@ for line in data('extra'):
   continue
  name,terms,ask,first,second=line.split('|')
  cards.append(dict(id='K%02d'%(len(cards)+1),group=group,name=name,terms=terms.split(','),ask=ask,limit=limit,refs=refs.split(),fields=fields.split(','),phrases=[first,second]))
+# Yayımlanmış raporlardan çevrilen kartlar. quotes[i], phrases[i] cümlesinin rapordaki özgün ifadesidir.
+sources=json.loads(read('data/rapor-kaynaklari.json'))
+key={s.pop('key'):s['id'] for s in sources}
+for line in data('rapor-kartlari'):
+ if line.startswith('# '):continue
+ if line.startswith('#'):
+  group,name,terms=line[1:].split('|')
+  cards.append(dict(id='K%02d'%(len(cards)+1),group=group,name=name,terms=terms.split(','),refs=[],phrases=[],quotes=[]))
+  continue
+ source,text,quote=line[1:].split('|');c=cards[-1]
+ c['phrases'].append(text);c['quotes'].append(dict(ref=key[source],text=quote))
+ if key[source] not in c['refs']:c['refs'].append(key[source])
 extra_terms={'Ritim ve müzik':['müzik','müziğ','tempo tut','ritme'],'Bağcık':['ayakkabı bağı','ayakkabısının bağ','ayakkabı bağla','ayakkabı ipi'],'Görsel program':['resimli liste','resimli sıra','görsel sıra','rutin kartı'],'Yardım talebi':['yardımcı olur','yardım eder','destek istedi','yardım istiyor','yardım taleb'],'Tuvalet ihtiyacını iletme':['lazımlığa git','tuvaleti geldi','tuvalet kartı','tuvalete ihtiyaç'],'Saç bakımı':['taran','tararken','tarama','saçını','taradı'],'Boncuk dizme':['boncuğ'],'Yiyecekle etkileşim':['lokmayı','dilimini','yiyeceğ'],'Topu karşılama':['topu yakala','topu aldı'],'Ayakkabı yönü':['ayakkabının yönü']}
 for c in cards:
  c['terms']=list(dict.fromkeys(c['terms']+extra_terms.get(c['name'],[])))
 lib['refs'] += [
  dict(id='N1',name='Evelina London NHS • Günlük etkinlikler',note='Görevi, katılımı ve çevreyi birlikte kaydet.',url='https://www.evelinalondon.nhs.uk/our-services/community/community-occupational-therapy/overview.aspx'),
  dict(id='N2',name='NELFT NHS • Öz bakım',note='Giyinme, tuvalet ve yemek adımlarını ayrı tut.',url='https://www.nelft.nhs.uk/what-we-can-help-with/'),
- dict(id='N3',name='Bridgewater NHS • İnce motor etkinlikler',note='Araç kullanımı ve küçük nesne hareketlerine ilişkin gözlem alanları.',url='https://bridgewater.nhs.uk/wp-content/uploads/2025/04/Fine-motor-General-advice-Childrens-Occupational-Therapy.pdf')] + json.loads(read('data/refs-ek.json'))
-assert len(cards)==len(set(c['name'] for c in cards))==200
-assert len(set(x for c in cards for x in c['phrases']))==400
+ dict(id='N3',name='Bridgewater NHS • İnce motor etkinlikler',note='Araç kullanımı ve küçük nesne hareketlerine ilişkin gözlem alanları.',url='https://bridgewater.nhs.uk/wp-content/uploads/2025/04/Fine-motor-General-advice-Childrens-Occupational-Therapy.pdf')] + json.loads(read('data/refs-ek.json')) + sources
+assert len(cards)==len(set(c['name'] for c in cards))==287
+assert len(set(x for c in cards for x in c['phrases']))==sum(len(c['phrases']) for c in cards)==525
 assert all(set(c['refs'])<={s['id'] for s in lib['refs']} for c in cards)
 cases=[]
 for line in data('cases'):
@@ -45,8 +57,8 @@ for line in data('cases'):
 assert len(cases)==30
 for c in cases:assert c['expected'] in {r['name'] for r in cards},c['expected']
 lib.pop('cases')
-lib['version']='0.6'
-lib['use']='Kurgusal eğitim örnekleri. Kartlar, soru ve cümleler tasarım önerisidir. Uzman doğrulaması yapılmadı.'
+lib['version']='0.7'
+lib['use']='Kurgusal eğitim örnekleri. Raporlardan çevrilen kartlar dışında kart, soru ve cümleler tasarım önerisidir. Uzman doğrulaması yapılmadı.'
 def papers():
  # Sayfaya yalnızca kullanılan alanlar girer. Kanıt türü PubMed yayın türünden gelir.
  kinds=[('Meta-analiz',{'Meta-Analysis'}),('Sistematik derleme',{'Systematic Review'}),('Kılavuz',{'Practice Guideline','Guideline','Consensus Statement'}),('Derleme',{'Review','Scoping Review'}),('Randomize çalışma',{'Randomized Controlled Trial'}),('Olgu sunumu',{'Case Reports'})]

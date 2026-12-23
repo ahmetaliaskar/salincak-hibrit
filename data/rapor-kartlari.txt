@@ -1,0 +1,214 @@
+# Yayımlanmış ergoterapi raporlarından çevrilen kartlar. Cümle uydurmayın: her satırda raporda birebir geçen ifade bulunur.
+# Kart: #Alan|Ad|arama terimleri   Cümle: >KAYNAK|Türkçe not cümlesi|özgün ifade
+#Günlük yaşam|Fermuar ucunu yerleştirme|ucunu tutup yuva,fermuarın ucunu
+>PMC10377904|Fermuarı kapatırken ucunu tutup yuvasına yerleştirmekte zorlandı.|the child struggled to grasp the hook of the zipper and put it in the space provided in the closing phase
+#Günlük yaşam|Giyinme ve soyunma farkı|soyunurken,soyundu,sweatshirt
+>PMC10377904|Fermuarsız sweatshirtü çıkaramadı.|the child could not remove a sweatshirt without a zipper
+>PMC10377904|Giyinirken, soyunurken olduğundan daha çok zorlandı.|The child has greater difficulties dressing than undressing.
+#Günlük yaşam|Ayakkabıyı ayağına geçirme|ayakkabıyı giymek için,ayakkabısını zorlanmadan
+>PMC10377904|Ayakkabıyı giymek için ayağını kaldırınca sık sık dengesini kaybetti.|the child often lost balance, lifting the lower limb and unbalancing backward
+>PMC10377904|Ayakkabısını zorlanmadan, neredeyse tamamen kendisi giydi.|shoe dressing now occurs without difficulty and almost entirely independently
+#Günlük yaşam|Çorap ve ayakkabıda ipucu|çorabını ve ayakkabı,fiziksel ipucu
+>PMC9326240|Çorabını ve ayakkabısını giyemedi.|She was unable to put on socks and shoes
+>PMC9326240|Ayakkabısını tek bir fiziksel ipucuyla giydi.|She was able to put on her shoes with just one physical prompt
+#Günlük yaşam|Bağcık bağlama basamakları|bağcıkları iki,birini alttan
+>DP2033386|Bağcıkları iki eliyle tuttu ama çaprazlayamadı.|Ayakkabı bağcıklarını iki eliyle tutar fakat çaprazlayamaz.
+>DP2033386|Bağcıkları çaprazladı, birini alttan alarak tek aşamalı bağladı.|çaprazlar ve bir bağcığı alttan alarak tek aşamalı bağlama yapar
+#Günlük yaşam|Giyinmede kendine güven|giyinmeyi başar,giyinirken en
+>DP388714|Giyinirken en üst düzeyde yardım aldı.|Giyinme aktivitesinde maksimum yardım alan G
+>DP388714|Giyinmeyi başaramayacağını düşünüyordu.|bu aktiviteyi başaramayacağını düşünüyordu
+#Öz bakım|Sabunluk kullanımı|sabunluğu,sabunu kendisi
+>PMC10377904|Sabunluğu doğru kullanamadı.|his failure to use the soap dispenser correctly
+>PMC10377904|Sabunu kendisi aldı, ara sıra başaramadı.|he started to put soap on independently, although he failed sporadically
+#Öz bakım|Kâğıt havluyla kurulama|kâğıt havlu,kağıt havlu
+>PMC10377904|Kâğıt havluyu buruşturdu ama ellerini kurulamadı.|he initially rolled up the paper without drying his hands
+>PMC10377904|Kâğıt havluyu ıslak yerlere sürerek ellerini kendisi kuruladı.|he began to dry his hands independently, rubbing the paper on the wet areas
+#Öz bakım|El yıkamada sıra ve süre|el yıkama adım,suyla mümkün,suyla kısa
+>PMC10377904|Ellerini yıkarken suyla mümkün olduğunca kısa temas etti.|he tended to want to maintain contact with the water for as little time as possible
+>PMC10377904|El yıkama adımlarının sırasına uymadı.|disregarded the correct sequence for performing the task
+#Öz bakım|Yüz yıkarken gözlük|gözlüğünü
+>PMC10377904|Yüzünü yıkarken gözlüğünü çıkarmayı reddetti.|the child refused to remove his glasses
+#Beslenme|Kendi kendine yeme|parmaklarıyla yiye,çatalla kendisi
+>PMC9002091|Annesi, yalnızca parmaklarıyla yiyebildiğini aktardı.|he was only able to “finger-feed” with inappropriate grasp
+>PMC9002091|Bir öğünün tamamını çatalla kendisi yedi.|has fed himself an entire meal with a fork
+#Beslenme|Yiyeceğe dokunmak istememe|yiyeceklere dokun,çatal kaşık kullan
+>PMC9903040|Ailesi, yiyeceklere dokunmayı reddettiğini ve katı yiyeceklerde seçici olduğunu aktardı.|refusal to touch foods and being a picky eater especially in regard to solid foods
+>PMC9903040|Öğünlerde çatal kaşık kullanmaya başladı.|he started to use utensils at meals
+#Okul|Derste yerinden ayrılma|ders sırasında tekrar,bahçeye koş
+>PMC13102269|Ders sırasında oturmakta zorlandı, sık sık bahçeye koştu.|she experienced difficulty remaining seated during lessons and frequently bolted toward the schoolyard
+>ILOTA|Ders sırasında tekrar tekrar ayağa kalktı.|repeatedly getting up during class
+#Okul|Söz isteme|söz verilmeden,el kaldırmadan
+>ILOTA|El kaldırmadan ve söz verilmeden konuştu.|he frequently talks without raising his hand or being called on
+#Okul|Boya kalemi tutma|boya kalemini tut
+>PMC9326240|Boya kalemini tutmakta ve kullanmakta zorlandı.|presented difficulties in holding or using crayons or other objects
+#Okul|Çizimden yazıya geçiş|çizimi yazıya
+>PMC9326240|Çizmekte ve çizimi yazıya bağlamakta zorlandı.|She also had difficulties with drawing and with linking it to writing.
+#Okul|Kuralları kabul etme|kuralları kabul
+>PMC9326240|Öğretmeni, dikkat süresinin kısa olduğunu ve kuralları kabul etmekte zorlandığını aktardı.|had a limited attention span and struggled to accept rules
+#Oyun|Topu bütün gövdeyle oynama|topu bırak,bütün gövdesini
+>PMC9326240|Top oynarken bedenini sabitlemek yerine bütün gövdesini kullandı.|She was using her whole body rather than stabilising her body when playing with a ball.
+>PMC9326240|Topun gücünü ve topu bırakacağı anı ayarlayamadı.|She could not grade the force or time to release of the ball.
+#Oyun|Top atma ve el-göz uyumu|top atmak,babasıyla top
+>PMC10377904|Top atmak gibi el-göz uyumu isteyen hareketlerde zorlandı.|especially those requiring eye-hand coordination (e.g., throwing a ball)
+>PMC9903040|Babasıyla top oynamaktan keyif aldı.|K now enjoyed ball play with his father
+#Oyun|Oyuncağın parçasıyla ilgilenme|tekerleklerini döndür,oyuncakları sık
+>DP831593|Oyuncakları sık sık fırlattı ve parçalarına odaklandı.|Sık sık oyuncakları fırlattığı ve oyuncakların parçalarına odaklandığı
+#Oyun|İtme ve çekme oyunları|nesneleri itme,çekme ve fırlat
+>PMC9903040|Oyunu nesneleri itme, çekme ve fırlatma gibi etkinliklerle sınırlı kaldı.|His play repertoire was limited to activities such as pushing, pulling, or throwing objects.
+#Oyun|Serbest oyunda fikir üretme|fikir üret,nasıl yapacağını planla
+>DP2033386|Serbest oyunda odadaki malzemelerle neler yapabileceğine dair fikir üretmekte zorlandı.|neler yapabileceği konunda fikir üretmede zorlandığı
+>DP2033386|Alışık olmadığı bir hareket önerilince nasıl yapacağını planlayamadı.|vücudunu bilindik olmayan şekilde kullanması gereken aktiviteler önerildiğinde ise nasıl yapacağını planlayamadığı
+#Oyun|Akranla oyun süresi|akranıyla 10,dakika kesintisiz
+>PMC9326240|Akranıyla 10 dakika kesintisiz oynadı.|she was able to play for 10 minutes without interruptions
+#Hareket|Parkurda emekleme|parkuru geç,parkurdaki,tünel
+>PMC9903040|Minder, tünel ve eğimli yüzeylerden oluşan parkuru geçemedi.|he was not able to navigate an obstacle course of uneven surfaces consisting of big mats, tunnels, and wedges
+>PMC9903040|Parkurdaki çeşitli nesnelerin üzerinden emekledi.|The child was able to crawl over various objects in the obstacle courses
+#Hareket|Zıplama ve tırmanma|zıplama,zıplay,top havuz
+>PMC9326240|Zıplaması istendiğinde zıplayamadı.|When the therapist urged her to jump, she was unable to
+>PMC9326240|Top havuzuna atladı, tırmandı, yuvarlandı ve emekledi.|engaged in jumping into a ball pit, climbing, rolling, and crawling
+#Hareket|Tutunarak yürüme|tutunarak yürü,metre kendisi yürü
+>PMC9903040|Koltuğun kenarına tutunarak yürüdü.|walk by holding on to the edge of the seat
+>PMC4434027|Dengesini kaybetmeden önce yaklaşık 15 metre kendisi yürüdü.|independently for about 15 meters before losing balance
+#Hareket|Parmak ucunda yürüme|parmak ucu
+>DP2033386|Ailesi parmak ucunda yürüdüğünü, el yazısının bozuk olduğunu ve spora katılmakta güçlük çektiğini aktardı.|parmak ucu yürüme, bozuk el yazısı, zayıf özgüven, futbol gibi sportif aktivitelere katılım güçlüğü
+#Hareket|Desteksiz oturma|desteksiz otur,kendini geriye
+>PMC12548156|Desteksiz oturmakta zorlandı, otururken kendini geriye attı.|had difficulty sitting independently and exhibited a behavior of throwing himself backwards while sitting
+#Hareket|Arkadaşlarına çarpma|arkadaşlarına aşırı sık çarp,arkadaşına çarp,arkadaşlarına çarp
+>PMC9326240|Öğretmeni, bahçede arkadaşlarına aşırı sık çarptığını aktardı.|she used to bump into peers excessively on the playground
+>PMC9326240|Bahçede en fazla iki fiziksel ipucuyla dolaştı.|L managed to navigate the playground with no more than two physical cues
+#Hareket|Merdiven ve asansörde tereddüt|asansör,tereddüt
+>PMC10387803|Asansöre binerken, merdiven inip çıkarken tereddüt etti veya korktu.|stepping onto elevator, going up/down stairs
+#Hareket|Mobilyaya tırmanma|mobilya
+>PMC9903040|Ailesi, mobilyalara tırmanmaya ve evi incelemeye ilgi göstermeye başladığını aktardı.|he started to climb on the furniture and to show more interest in exploring places at home
+#Duyusal bağlam|Salıncağa oturma|salıncağa otur,salıncağı salla
+>PMC9903040|Ailesi, salıncağa oturmaya çalışınca gerildiğini aktardı.|got stressed when he tried to sit on swing
+>PMC9903040|Terapist salıncağı sallarken oturdu ve keyif aldı.|He was able to sit and enjoy swings while the swing was moved by the therapist.
+#Duyusal bağlam|Başını dik tutma ve yükseklik|başını dik,yüksek platform
+>PMC9903040|Başını dik konumdan çıkarmaktan ve yüksek platformlarda hareket etmekten kaçındı.|He also avoided moving his head out of a vertical position or moving on high platforms.
+#Duyusal bağlam|Tıraş köpüğü|tıraş köpüğü,elleriyle daha çok
+>PMC9903040|Tıraş köpüğüyle oynamayı reddetti.|rejected participation in messy activities such as playing in shaving cream
+>PMC9903040|Nesneleri elleriyle daha çok incelemeye başladı.|he started to explore objects more with his hands
+#Duyusal bağlam|Dokunulmaya tepki|fiziksel temastan,dokunulunca
+>PMC12548156|Dokunulunca belirgin tepki verdi, fiziksel temastan kaçındı.|exaggerated responses to touch and avoidance of physical contact
+#Duyusal bağlam|Belirli bir sese tepki|ıslık
+>PMC11557304|Islık duyunca kulaklarını kapattı, tanımadığı kişilerden ıslığı kesmelerini istedi.|covering his ears, asking strangers to stop whistling or escape behaviors
+>PMC11557304|Islık hakkında konuştu ve ıslık videoları izledi.|he could talk about whistling and watch videos
+#Duyusal bağlam|Suyla oynama arayışı|su birikinti,muslukla oyna
+>PMC13102269|Muslukla tekrar tekrar oynadı, su birikintisinde oynarken şemsiyelere zarar verdi.|repeated manipulation of faucets and damage to umbrellas when playing in puddles
+#Duyusal bağlam|Başını ritmik sallama|başını ritmik
+>PMC12548156|Başını ritmik biçimde iki yana salladı.|shook his head rhythmically from side to side
+#Duyusal bağlam|Kalabalık koridor|kalabalık koridor
+>PMC10387803|Kalabalık koridorda ilerlerken aşırı tetikteydi.|Hyper-vigilance navigating busy/crowded hallway.
+#Dikkat ve düzenleme|Yeni göreve tepki|alışık olmadığı görev,yeni kişi
+>PMC9326240|Alışık olmadığı görevle karşılaşınca görevi reddetti veya ağladı.|she refused or cried when confronted with unfamiliar tasks
+>PMC9903040|Annesi, yeni bir kişi, nesne veya ortamla karşılaşınca kaygılandığını aktardı.|a child who was anxious when confronted with a new person, object or environment
+#Dikkat ve düzenleme|Zorlanınca ağlama|zorlanınca,engeli aş
+>PMC9326240|Bir engeli aşmakta zorlanınca ağlamaya başladı.|Whenever she felt overwhelmed or struggled to overcome an obstacle, she started crying.
+#Dikkat ve düzenleme|Odadan çıkma ve dönme|odadan çık
+>PMC13102269|Odadan çıktı ama dönmesi eskisinden kısa sürdü.|Even when the child exited the room, the time required for her to return was substantially reduced.
+#Dikkat ve düzenleme|Ortamda dolaşma|ortamda sık,yerinde durma,üzüldüğünde kendini
+>DP831593|Ortamda sık sık dolaştı, yerinde durmadı.|Ortamda sık sık dolaşıyor, yerinde durmuyor
+>DP831593|Üzüldüğünde kendini sakinleştirmekte zorlandı.|üzüldüğü zaman kendini sakinleştirmekte zorlanıyordu
+#Dikkat ve düzenleme|Seçim yapmakta zorlanma|seçim yapmakta
+>PMC9326240|Annesi, seçim yapmakta zorlandığını ve hep hayır dediğini aktardı.|L found it difficult to make choices and was fussy, always saying no
+>PMC9326240|Daha az ipucuyla seçim yapmaya ve etkinliği başlatmaya başladı.|L started making choices, initiating, and participating with far fewer prompts.
+#İletişim ve etkileşim|İstemediğini bedeniyle gösterme|kollarını kavuştur
+>PMC10377904|İstemediğini ses çıkararak ve kollarını kavuşturarak gösterdi.|making a sound of displeasure and crossing his arms
+#İletişim ve etkileşim|Odaya giriş ve ilk yönelme|oyuncaklara yönel,odaya girince
+>DP831593|Odaya girince terapistle göz teması kurmadan oyuncaklara yöneldi.|terapist ile göz teması kurmadan ünite içerisinde bulunan oyuncaklara yöneldi
+#İletişim ve etkileşim|Jestle isteme ve yönergeye uyma|jestle,annesi oyuncağı
+>PMC9903040|Oyuncak getirmeleri için anne babasına jestle anlattı.|used gestures to ask his parents to do something for him such as bring a toy
+>DP831593|Annesi oyuncağı getirmesini isteyince yönergeye uydu.|dediğinde yönergeye uygun davrandı
+#İletişim ve etkileşim|Konuşmayı yönlendirme|konuşmaya hâkim,arkadaşlarıyla konuşurken,arkadaşları onunla
+>ILOTA|Arkadaşlarıyla konuşurken evde yaptıklarını anlatarak konuşmaya hâkim oldu.|he tends to dominate conversations by talking about what he does at home
+>ILOTA|Arkadaşları onunla konuşurken dikkatini vermedi.|does not pay attention when other students are talking to him
+#İletişim ve etkileşim|Arkadaşına çok yakın durma|arkadaşlarına çok yak
+>ILOTA|Konuşurken ve oynarken arkadaşlarına çok yaklaştı.|getting too close to his peers when talking and playing
+#El becerileri|Nesneyi elinde tutma süresi|bir saniyeden,nesneleri kavra
+>PMC10387803|Nesneyi bir saniyeden uzun tutamadı.|Unable to sustain grasp on objects for more than one second
+>PMC9326240|Nesneleri kavraması çok zayıftı.|L demonstrated very poor grasp of objects
+#El becerileri|Cüzdan ve şişe kapağı|cüzdan,şişe kapağı
+>PMC10377904|Cüzdandan bozuk para çıkarmanın zorken kolaylaştığı bildirildi.|the item “get coins from wallet” changed from “difficult” to “easy”
+>PMC10377904|Şişe kapağını açmanın olanaksızken zor düzeyine geldiği bildirildi.|the item “unscrewing the cap of a bottle” changed from “impossible” to “difficult.”
+#Rutin|Aileyle birlikte geç yatma|geç yattı
+>DP388714|Ailesi geç yattığı ve onlarla vakit geçirmek istediği için uyumakta zorlandı.|onlarla birlikte vakit geçirmek istediğinden uyumakta zorlanıyordu
+#Rutin|Okuldan sonra ekran|okuldan gelince,üstünü değiştirmeden,sabah uyanama
+>PMC13553121|Okuldan gelince üstünü değiştirmeden çevrim içi oyuna başladı.|upon returning from school, he would immediately begin playing without changing his clothes
+>PMC13553121|Geç yatmaya alıştığı için sık sık sabah uyanamadı.|often leaving him unable to wake up in the morning
+#Ev ve toplum yaşamı|Tek başına alışveriş|tek başına alışveriş
+>PMC13553121|Tek başına alışveriş yapabildi.|he became able to shop on his own
+#Ev ve toplum yaşamı|Tek başına yüzme korkusu|yüzmekten kork
+>DP388714|Tek başına yüzmekten korkuyordu.|Bağımsız yüzme korkusu olan G
+#Belgeleme|Ailenin öncelik sırası|öncelikleri sırasıyla,önemli gördükleri
+>DP3340475|Annesi öncelikleri sırasıyla denge, giyinme, saç taratma, oyun ve yazı yazma olarak belirtti.|denge kontrolünü sağlama, kıyafet ve çorap giyip çıkarma, saç taratma, oyun planlama-organizasyon ve yazı yazma olmak üzere sıraladı
+>DP463357|Çocuk ve ailesinin önemli gördükleri sırasıyla düğme, fermuar, kemer, saç bağlama ve işitme cihazıydı.|düğme ilikleme, fermuar çekme, kemer takma, saç bağlama ve işitme cihazı takma
+#Duyusal bağlam|Dokulu ve pelüş oyuncaklar|pelüş,dokulu oyuncak,dokulu yeni
+>PMC9903040|Fasulye, stres oyuncağı ve pelüş oyuncak gibi nesnelerin çoğuna dokunmaktan kaçındı.|K avoided touching most of the tactile objects provided such as beans, fidget toys, and plush toys.
+>PMC9903040|Ailesi, özellikle dokulu yeni oyuncakları reddettiğini aktardı.|refused new toys, especially textured materials
+#Duyusal bağlam|Yer değiştirilirken ağlama|oturur konuma,hareket ettirilince,yüksek sesle gül
+>PMC4434027|Annesi onu oturur konuma getirince ağladı ve direndi.|When his mother put him in sitting position or moved him, he cried and was resistant to being moved.
+>PMC4434027|Salıncaklarda ağlamadı, yüksek sesle gülmeye başladı.|not crying, and started to laugh out aloud and babbling
+#Duyusal bağlam|Uyaranı bol ortamda dikkat|uyaranı bol
+>DP831593|Duyusal uyaranı bol ortamda dikkati dağıldı.|duyusal uyaran açısından zengin ortamlarda dikkatinin dağıldığı
+#Duyusal bağlam|Gürültü engelleyici kulaklık|gürültü engelle,havai fişek
+>PMC11557304|Son bir ayda gürültü engelleyici kulaklığı yalnızca bir kez, havai fişek gösterisinde taktığını söyledi.|reported only one instance of wearing noise-canceling headphones in the past month while attending one of several fireworks displays
+#Hareket|Düz zeminde ilk adımlar|düz zeminde emekle,düz zeminde birkaç
+>PMC9903040|Annesi, düz zeminde emekleyebildiğini ve tutunarak ayağa kalktığını aktardı.|he was able to crawl on flat floors, stand up by holding on
+>PMC9903040|Düz zeminde birkaç adımı desteksiz attı.|the child started to take several independent steps on flat ground
+#Hareket|Ayakta elini bırakma|ayaktayken elini,ayaktayken ellerini
+>PMC9903040|Annesi, ayaktayken ellerini bırakmayı reddettiğini aktardı.|he refused to free his hands while standing
+#Hareket|Yerde otururken eller|w oturuş,yerde otururken,ellerine dayan
+>PMC9903040|Yerde otururken iki elini nesnelerle ilgilenmek için kullandı.|K sits on floor with both hands free to manipulate objects.
+>PMC4434027|Ellerine dayanarak 30 saniye oturdu.|only being able to maintain a ring-sit position using his hands to prop himself up for 30 seconds
+#Hareket|Motor etkinlikten kaçınma|tanıdığı nesne,motor etkinlik
+>PMC9326240|Çoğu zaman tanıdığı nesneyi seçti ve motor etkinliklerden kaçındı.|L would often choose a familiar object and avoid motor activities.
+#Hareket|Koşmayı tercih etme|koşturmayı
+>DP831593|Oyun odasında sıklıkla koşturmayı tercih etti.|Ünite içerisinde sıklıkla koşturmayı
+#Hareket|Amaçsız dolaşma|belirli bir amaç
+>PMC10377904|Alanda çoğu zaman belirli bir amacı olmadan dolaştı.|often moves through ambulatory spaces without having a goal
+#Hareket|Kısa mesafe yürüme|kısa mesafe,birkaç adım sonra
+>PMC9903040|Ev içinde kısa mesafeleri kendisi yürüdü.|K walks independently for short distances indoor.
+>PMC10387803|Yürürken birkaç adım sonra durdu.|She walks (dysrhythmic and stops after a few steps)
+#Oyun|Şarkı ve yapı blokları|yapı blok,şarkı söylemeyi
+>PMC9326240|Şarkı söylemeyi ve yapı bloklarıyla oynamayı seviyor.|loves to sing and play with building blocks
+#Oyun|İlgi alanları|çizgi roman,kurabiye,büyükannesi
+>ILOTA|Dışarıda oynamayı, büyükannesiyle tatlı yapmayı ve çizgi roman hazırlamayı seviyor.|He enjoys playing outside, watching cartoon TV and movies, baking desserts with his grandma, and creating his own comic book stories.
+#Okul|Boya kalemiyle çizim süresi|aralıksız çiz,boya kalemini uygun
+>PMC9326240|Boya kalemini uygun biçimde kullanarak 10 dakika aralıksız çizim yaptı.|L was able to draw using the crayon appropriately for 10 minutes without interruptions
+#Okul|Ödevi hatırlatmayla yapma|ödevlerine,ödevlerini kendisi
+>PMC13553121|Hatırlatılınca ödevlerine çalışmaya başladı.|began working on his academic assignments when prompted
+>PMC13553121|Ödevlerini kendisi tamamladı.|he was able to complete assignments independently
+#Okul|Arkadaşlarına hikâye okuma|arkadaşlarına hikâye,hikâye okudu
+>PMC13102269|Malzemeleri kendisi hazırladı ve arkadaşlarına sesli hikâye okudu.|She gradually began preparing the materials independently and reading stories aloud to her peers.
+#Öz bakım|Okul öncesi yıkanma|yıkanmadan,yıkanıp
+>PMC13553121|Okula sık sık yıkanmadan ve kişisel bakımını yapmadan gitti.|often going to school without bathing or grooming
+>PMC13553121|Okula gitmeden önce yıkanıp kişisel bakımını yaptı.|He also became able to bathe and groom himself before going to school.
+#Öz bakım|Lavaboya kendiliğinden yönelme|lavaboya kendi,basamağı gör
+>PMC10377904|Basamağı görünce yönlendirme olmadan lavaboya kendisi yöneldi.|he began to head independently and without prompting to the sink
+#Dikkat ve düzenleme|Kural değişince tepki|kural değiş,kuralların değiş
+>PMC9326240|Kuralların değişmesi onu hayal kırıklığına uğrattı.|Any changes to rules were perceived as frustrating
+>PMC9326240|Değerlendirmede bir şeyden rahatsız olunca öfke nöbeti geçirdi.|she threw tantrums during the assessment whenever she felt uncomfortable with something
+#Dikkat ve düzenleme|Yeni ortama uyum|ortama uyum
+>PMC12548156|Ortama uyum sağlamakta zorlandı, huzursuzdu ve dikkat süresi çok kısaydı.|the child had difficulty adapting to the environment, exhibited significant restlessness and had a very short attention span
+#Dikkat ve düzenleme|Kendi uyarılma düzeyini söyleme|uyarılma düzey
+>PMC11557304|Uyarılma düzeyinin çok yüksek, çok düşük veya uygun olduğunu doğru belirtti.|he could consistently and accurately identify his arousal level as too high, too low, or just right
+#Dikkat ve düzenleme|Göreve isteksizlik|verilen görev
+>DP388714|Ailesi, verilen görevleri çoğu zaman yapmak istemediğini aktardı.|verilen görevleri ciddiye almamakta ve çoğu zaman yapmak istememekteydi
+#Dikkat ve düzenleme|Kapanış toplantısına katılma|kapanış toplantı
+>PMC13102269|Daha önce kaçındığı kapanış toplantısına katılmaya daha istekliydi.|including the closing meeting, which she had previously avoided
+#İletişim ve etkileşim|Eşyasını jestle isteme|şapkasını jest,şapkasını iste
+>PMC10377904|Ceketini giydikten sonra şapkasını jestle istedi.|the patient began to use gestures to ask for his hat
+#İletişim ve etkileşim|Yüz ifadesi ve sesle anlatma|yüz ifadesiyle
+>PMC10387803|Kendini yüz ifadesiyle ve ses çıkararak anlattı.|She expresses herself using facial expression and vocalization.
+#İletişim ve etkileşim|Sözcük ve basit yönerge|5-10 sözcük,basit yönerge
+>PMC9903040|5-10 basit sözcüğü var, bunları cümlede kullanamadı ve yalnızca basit yönergeleri anladı.|He had 5 to 10 simple words, however, he was not able to use them in a sentence and he could only understand simple instructions.
+#İletişim ve etkileşim|Küçük çocuklarla ilgilenme|küçük çocuklarla
+>PMC13102269|Kendinden küçük çocuklarla ilgilenmekten keyif aldı.|the child showed enjoyment in caring for younger children
+#İletişim ve etkileşim|Oyunda sesli sohbet|oyunun sohbet,sohbetinde
+>PMC13553121|Arkadaşlarıyla oyunun sesli sohbetinde sık sık konuştu.|he interacted often with friends through game voice chat
+#İletişim ve etkileşim|İlk görüşmede çekingenlik|çekingen
+>DP2033386|Müdahale öncesi gözlemde sakin, çekingen ve uyumluydu.|vaka sakin, çekingen ve uyumlu davranışlar sergilemiştir
+#Rutin|Akşam ödev ve aile desteği|akşam ödev
+>ILOTA|Akşam ödevini anne babasının veya büyükanne ve büyükbabasının yardımıyla yapıyor.|completing homework in the evening with the help of his parents or grandparents
+#Rutin|Terapi rutinini tanıma|terapi rutin
+>PMC10377904|Terapi rutinini tanımaya başladı.|he became able to recognize the therapeutic routine

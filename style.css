@@ -238,3 +238,6 @@ label small,summary small{font-weight:400;color:var(--sub);margin-left:4px;font-
 #cardPapers{margin-top:14px}
 @media(max-width:560px){.menu>div{right:auto;left:0}.finish{padding:14px 13px 16px}.filters select{flex:1 1 100%}.pagehead .actions{justify-content:flex-start}}
 @media print{#library,.finish,.savebar{display:none!important}}
+
+.card b small{flex:none;font-size:12px;font-weight:500;color:var(--sub)}
+.quote{margin:4px 2px 14px;overflow-wrap:anywhere}
